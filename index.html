@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Deutsch</title>
+  <meta name="theme-color" content="#f7f6f3" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#111111" media="(prefers-color-scheme: dark)">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="Deutsch">
+  <link rel="manifest" href="manifest.json">
+  <link rel="apple-touch-icon" href="icons/icon-180.png">
+  <link rel="icon" href="icons/icon-192.png">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <main id="view" class="view"><p class="muted center">Loading…</p></main>
+
+  <nav class="tabbar" aria-label="Main">
+    <button type="button" data-tab="today" class="active"><span class="ti">◐</span>Today</button>
+    <button type="button" data-tab="path"><span class="ti">☰</span>Path</button>
+    <button type="button" data-tab="library"><span class="ti">⌕</span>Library</button>
+    <button type="button" data-tab="progress"><span class="ti">▥</span>Progress</button>
+  </nav>
+
+  <div id="overlay" hidden></div>
+  <div id="sheet" class="sheet" hidden role="dialog" aria-modal="true"></div>
+
+  <script src="js/storage.js"></script>
+  <script src="js/checker.js"></script>
+  <script src="js/srs.js"></script>
+  <script src="js/content.js"></script>
+  <script src="js/exercises.js"></script>
+  <script src="js/search.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/session.js"></script>
+  <script src="js/views.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,4161 @@
+{
+ "level": "A2",
+ "units": [
+  {
+   "id": "a2-u1",
+   "title": "Work and reasons",
+   "goal": "Explain reasons and report what people say",
+   "lessons": [
+    {
+     "id": "a2-u1-l1",
+     "title": "Because: weil",
+     "grammar": "g-weil",
+     "source": "Aber Hallo! A2: 1.1 · Wortschatz & Grammatik A2 (Nebensätze)",
+     "words": [
+      {
+       "type": "conjunction",
+       "de": "weil",
+       "en": "because (verb at the end)",
+       "exDe": "Ich komme später, weil der Zug Verspätung hat.",
+       "exEn": "I'll be late because the train is delayed.",
+       "id": "w-weil-because-verb-at"
+      },
+      {
+       "type": "adverb",
+       "de": "deshalb",
+       "en": "therefore / that's why",
+       "exDe": "Ich bin krank, deshalb bleibe ich zu Hause.",
+       "exEn": "I'm ill, that's why I'm staying at home.",
+       "id": "w-deshalb-therefore"
+      },
+      {
+       "type": "noun",
+       "article": "der",
+       "de": "der Grund",
+       "noun": "Grund",
+       "plural": "die Gründe",
+       "en": "reason",
+       "exDe": "Was ist der Grund?",
+       "exEn": "What is the reason?",
+       "id": "w-der-grund-reason"
+      },
+      {
+       "type": "noun",
+       "article": "die",
+       "de": "die Erkältung",
+       "noun": "Erkältung",
+       "plural": "die Erkältungen",
+       "en": "cold (illness)",
+       "exDe": "Ich habe eine Erkältung.",
+       "exEn": "I have a cold.",
+       "id": "w-die-erkaltung-cold-illness"
+      },
+      {
+       "type": "noun",
+       "article": "der",
+       "de": "der Stau",
+       "noun": "Stau",
+       "plural": "die Staus",
+       "en": "traffic jam",
+       "exDe": "Ich stehe im Stau.",
+       "exEn": "I'm stuck in a traffic jam.",
+       "id": "w-der-stau-traffic-jam"
+      },
+      {
+       "type": "noun",
+       "article": "die",
+       "de": "die Krankmeldung",
+       "noun": "Krankmeldung",
+       "plural": "die Krankmeldungen",
+       "en": "sick note",
+       "exDe": "Ich schicke die Krankmeldung.",
+       "exEn": "I'll send the sick note.",
+       "id": "w-die-krankmeldung-sick-note"
+      },
+      {
+       "type": "verb",
+       "de": "sich krankmelden",
+       "en": "to call in sick",
+       "present3": "meldet sich krank",
+       "perfekt": "hat sich krankgemeldet",
+       "separable": true,
+       "irregular": false,
+       "exDe": "Ich melde mich heute krank.",
+       "exEn": "I'm calling in sick today.",
+       "id": "w-sich-krankmelden-to-call-in-sick"
+      },
+      {
+       "type": "verb",
+       "de": "verpassen",
+       "en": "to miss (a train, a meeting)",
+       "present3": "verpasst",
+       "perfekt": "hat verpasst",
+       "separable": false,
+       "irregular": false,
+       "exDe": "Ich habe den Bus verpasst.",
+       "exEn": "I missed the bus.",
+       "id": "w-verpassen-to-miss-a-train"
+      },
+      {
+       "type": "adjective",
+       "de": "müde",
+       "en": "tired",
+       "exDe": "Ich bin müde, weil ich wenig geschlafen habe.",
+       "exEn": "I'm tired because I slept little.",
+       "id": "w-mude-tired"
+      },
+      {
+       "type": "adjective",
+       "de": "spät",
+       "en": "late",
+       "exDe": "Es ist schon spät.",
+       "exEn": "It's already late.",
+       "id": "w-spat-late"
+      }
+     ],
+     "drills": [
+      {
+       "kind": "gap",
+       "q": "Ich komme nicht, weil ich krank ___. (sein)",
+       "answers": [
+        "bin"
+       ],
+       "en": "I'm not coming because I'm ill.",
+       "why": "In a weil-clause the conjugated verb goes to the END.",
+       "id": "a2-u1-l1-d1"
+      },
+      {
+       "kind": "gap",
+       "q": "Er bleibt zu Hause, ___ er eine Erkältung hat.",
+       "answers": [
+        "weil"
+       ],
+       "en": "He stays at home because he has a cold.",
+       "why": "weil + verb at the end; denn + normal order.",
+       "id": "a2-u1-l1-d2"
+      },
+      {
+       "kind": "gap",
+       "q": "Sie hat wenig geschlafen, ___ ist sie müde. (weil / deshalb)",
+       "answers": [
+        "deshalb"
+       ],
+       "en": "She slept little, that's why she's tired.",
+       "why": "deshalb takes position 1, so the verb follows directly: deshalb ist sie …",
+       "id": "a2-u1-l1-d3"
+      },
+      {
+       "kind": "order",
+       "answer": "Ich komme später, weil ich den Bus verpasst habe.",
+       "en": "I'm coming later because I missed the bus.",
+       "why": "weil-clause: the conjugated verb (habe) is last.",
+       "alts": [],
+       "id": "a2-u1-l1-d4"
+      },
+      {
+       "kind": "order",
+       "answer": "Weil der Zug Verspätung hat, komme ich später.",
+       "en": "Because the train is late, I'm coming later.",
+       "why": "If the weil-clause comes first, the main clause starts with the verb.",
+       "alts": [
+        "Ich komme später, weil der Zug Verspätung hat."
+       ],
+       "id": "a2-u1-l1-d5"
+      },
+      {
+       "kind": "spot",
+       "wrong": "Ich lerne Deutsch, weil ich wohne in Deutschland.",
+       "answer": "Ich lerne Deutsch, weil ich in Deutschland wohne.",
+       "why": "weil sends the conjugated verb to the end.",
+       "id": "a2-u1-l1-d6"
+      },
+      {
+       "kind": "spot",
+       "wrong": "Ich bin krank, deshalb ich bleibe zu Hause.",
+       "answer": "Ich bin krank, deshalb bleibe ich zu Hause.",
+       "why": "deshalb is in position 1 → the verb comes next.",
+       "id": "a2-u1-l1-d7"
+      },
+      {
+       "kind": "mc",
+       "q": "\"denn\" vs \"weil\": which sends the verb to the end?",
+       "answer": "weil",
+       "options": [
+        "denn",
+        "both"
+       ],
+       "why": "weil = subordinating (verb last); denn = position 0 (normal order).",
+       "id": "a2-u1-l1-d8"
+      }
+     ]
+    },
+    {
+     "id": "a2-u1-l2",
+     "title": "That: dass",
+     "grammar": "g-dass",
+     "source": "Aber Hallo! A2: 3.1 · Wortschatz & Grammatik A2 (Nebensätze)",
+     "words": [
+      {
+       "type": "conjunction",
+       "de": "dass",
+       "en": "that (verb at the end)",
+       "exDe": "Ich glaube, dass er recht hat.",
+       "exEn": "I think that he's right.",
+       "id": "w-dass-that-verb-at-th"
+      },
+      {
+       "type": "verb",
+       "de": "glauben",
+       "en": "to believe / to think",
+       "present3": "glaubt",
+       "perfekt": "hat geglaubt",
+       "separable": false,
+       "irregular": false,
+       "exDe": "Ich glaube, das stimmt.",
+       "exEn": "I think that's right.",
+       "id": "w-glauben-to-believe"
+      },
+      {
+       "type": "verb",
+       "de": "wissen",
+       "en": "to know (a fact)",
+       "present3": "weiß",
+       "perfekt": "hat gewusst",
+       "separable": false,
+       "irregular": true,
+       "exDe": "Ich weiß, dass du viel zu tun hast.",
+       "exEn": "I know that you have a lot to do.",
+       "id": "w-wissen-to-know-a-fact"
+      },
+      {
+       "type": "verb",
+       "de": "hoffen",
+       "en": "to hope",
+       "present3": "hofft",
+       "perfekt": "hat gehofft",
+       "separable": false,
+       "irregular": false,
+       "exDe": "Ich hoffe, dass es klappt.",
+       "exEn": "I hope it works out.",
+       "id": "w-hoffen-to-hope"
+      },
+      {
+       "type": "verb",
+       "de": "meinen",
+       "en": "to think / to mean (opinion)",
+       "present3": "meint",
+       "perfekt": "hat gemeint",
+       "separable": false,
+       "irregular": false,
+       "exDe": "Was meinst du?",
+       "exEn": "What do you think?",
+       "id": "w-meinen-to-think"
+      },
+      {
+       "type": "verb",
+       "de": "vergessen",
+       "en": "to forget",
+       "present3": "vergisst",
+       "perfekt": "hat vergessen",
+       "separable": false,
+       "irregular": true,
+       "exDe": "Ich habe vergessen, dass heute Feiertag ist.",
+       "exEn": "I forgot that today is a holiday.",
+       "id": "w-vergessen-to-forget"
+      },
+      {
+       "type": "phrase",
+       "de": "Es tut mir leid, dass …",
+       "en": "I'm sorry that …",
+       "exDe": "Es tut mir leid, dass ich zu spät komme.",
+       "exEn": "I'm sorry that I'm late.",
+       "id": "w-es-tut-mir-leid-dass-i-m-sorry-that"
+      },
+      {
+       "type": "phrase",
+       "de": "recht haben",
+       "en": "to be right",
+       "exDe": "Du hast recht.",
+       "exEn": "You're right.",
+       "id": "w-recht-haben-to-be-right"
+      },
+      {
+       "type": "noun",
+       "article": "die",
+       "de": "die Meinung",
+       "noun": "Meinung",
+       "plural": "die Meinungen",
+       "en": "opinion",
+       "exDe": "Meiner Meinung nach ist das gut.",
+       "exEn": "In my opinion that's good.",
+       "id": "w-die-meinung-opinion"
+      },
+      {
+       "type": "noun",
+       "article": "der",
+       "de": "der Feiertag",
+       "noun": "Feiertag",
+       "plural": "die Feiertage",
+       "en": "public holiday",
+       "exDe": "Morgen ist ein Feiertag.",
+       "exEn": "Tomorrow is a public holiday.",
+       "id": "w-der-feiertag-public-holiday"
+      }
+     ],
+     "drills": [
+      {
+       "kind": "gap",
+       "q": "Ich hoffe, dass du morgen Zeit ___. (haben)",
+       "answers": [
+        "hast"
+       ],
+       "en": "I hope you have time tomorrow.",
+       "why": "dass-clause: verb at the end.",
+       "id": "a2-u1-l2-d1"
+      },
+      {
+       "kind": "gap",
+       "q": "Er sagt, dass er heute nicht kommen ___. (können)",
+       "answers": [
+        "kann"
+       ],
+       "en": "He says he can't come today.",
+       "why": "With a modal: infinitive, then the modal last: kommen kann.",
+       "id": "a2-u1-l2-d2"
+      },
+      {
+       "kind": "gap",
+       "q": "Ich weiß, ___ das schwierig ist.",
+       "answers": [
+        "dass"
+       ],
+       "en": "I know that's difficult.",
+       "why": "dass introduces a \"that\"-clause.",
+       "id": "a2-u1-l2-d3"
+      },
+      {
+       "kind": "order",
+       "answer": "Ich glaube, dass der Bericht fertig ist.",
+       "en": "I think that the report is ready.",
+       "why": "dass sends the verb to the end.",
+       "alts": [],
+       "id": "a2-u1-l2-d4"
+      },
+      {
+       "kind": "order",
+       "answer": "Es tut mir leid, dass ich zu spät komme.",
+       "en": "I'm sorry I'm late.",
+       "why": "Fixed phrase + dass-clause.",
+       "alts": [],
+       "id": "a2-u1-l2-d5"
+      },
+      {
+       "kind": "spot",
+       "wrong": "Ich weiß, dass er hat keine Zeit.",
+       "answer": "Ich weiß, dass er keine Zeit hat.",
+       "why": "In a dass-clause the conjugated verb comes last.",
+       "id": "a2-u1-l2-d6"
+      },
+      {
+       "kind": "mc",
+       "q": "\"I know him.\" uses …",
+       "answer": "kennen",
+       "options": [
+        "wissen",
+        "können"
+       ],
+       "why": "kennen = know a person/place; wissen = know a fact.",
+       "id": "a2-u1-l2-d7"
+      },
+      {
+       "kind": "gap",
+       "q": "Weißt du, dass Anna morgen Geburtstag ___? (haben)",
+       "answers": [
+        "hat"
+       ],
+       "en": "Do you know it's Anna's birthday tomorrow?",
+       "why": "Verb at the end of the dass-clause.",
+       "id": "a2-u1-l2-d8"
+      }
+     ]
+    },
+    {
+     "id": "a2-u1-l3",
+     "title": "Past of modal verbs",
+     "grammar": "g-modal-past",
+     "source": "Aber Hallo! A2: 1.3 · Wortschatz & Grammatik A2 (Präteritum)",
+     "words": [
+      {
+       "type": "verb",
+       "de": "können",
+       "en": "could / was able to (Präteritum: konnte)",
+       "present3": "kann",
+       "perfekt": "hat gekonnt",
+       "separable": false,
+       "irregular": true,
+       "exDe": "Ich konnte gestern nicht kommen.",
+       "exEn": "I couldn't come yesterday.",
+       "id": "w-konnen-could"
+      },
+      {
+       "type": "verb",
+       "de": "müssen",
+       "en": "had to (Präteritum: musste)",
+       "present3": "muss",
+       "perfekt": "hat gemusst",
+       "separable": false,
+       "irregular": true,
+       "exDe": "Ich musste lange arbeiten.",
+       "exEn": "I had to work for a long time.",
+       "id": "w-mussen-had-to-praterit"
+      },
+      {
+       "type": "verb",
+       "de": "wollen",
+       "en": "wanted to (Präteritum: wollte)",
+       "present3": "will",
+       "perfekt": "hat gewollt",
+       "separable": false,
+       "irregular": true,
+       "exDe": "Ich wollte dich anrufen.",
+       "exEn": "I wanted to call you.",
+       "id": "w-wollen-wanted-to-prate"
+      },
+      {
+       "type": "verb",
+       "de": "dürfen",
+       "en": "was allowed to (Präteritum: durfte)",
+       "present3": "darf",
+       "perfekt": "hat gedurft",
+       "separable": false,
+       "irregular": true,
+       "exDe": "Wir durften früher gehen.",
+       "exEn": "We were allowed to leave earlier.",
+       "id": "w-durfen-was-allowed-to-"
+      },
+      {
+       "type": "verb",
+       "de": "sollen",
+       "en": "was supposed to (Präteritum: sollte)",
+       "present3": "soll",
+       "perfekt": "hat gesollt",
+       "separable": false,
+       "irregular": true,
+       "exDe": "Ich sollte den Bericht schicken.",
+       "exEn": "I was supposed to send the report.",
+       "id": "w-sollen-was-supposed-to"
+      },
+      {
+       "type": "noun",
+       "article": "die",
+       "de": "die Frist",
+       "noun": "Frist",
+       "plural": "die Fristen",
+       "en": "deadline",
+       "exDe": "Die Frist endet am Freitag.",
+       "exEn": "The deadline is on Friday.",
+       "id": "w-die-frist-deadline"
+      },
+      {
+       "type": "noun",
+       "article": "die",
+       "de": "die Aufgabe",
+       "noun": "Aufgabe",
+       "plural": "die Aufgaben",
+       "en": "task",
+       "exDe": "Das ist eine schwierige Aufgabe.",
+       "exEn": "That's a difficult task.",
+       "id": "w-die-aufgabe-task"
+      },
+      {
+       "type": "noun",
+       "article": "das",
+       "de": "das Projekt",
+       "noun": "Projekt",
+       "plural": "die Projekte",
+       "en": "project",
+       "exDe": "Das Projekt läuft gut.",
+       "exEn": "The project is going well.",
+       "id": "w-das-projekt-project"
+      },
+      {
+       "type": "adjective",
+       "de": "fertig",
+       "en": "ready / finished",
+       "exDe": "Ich bin fertig.",
+       "exEn": "I'm finished.",
+       "id": "w-fertig-ready"
+      },
+      {
+       "type": "adverb",
+       "de": "früher",
+       "en": "earlier / in the past",
+       "exDe": "Früher wohnte ich in Italien.",
+       "exEn": "I used to live in Italy.",
+       "id": "w-fruher-earlier"
+      }
+     ],
+     "drills": [
+      {
+       "kind": "gap",
+       "q": "Gestern ___ ich nicht kommen. (können)",
+       "answers": [
+        "konnte"
+       ],
+       "en": "I couldn't come yesterday.",
+       "why": "Modal past: no umlaut + -te: konnte.",
+       "id": "a2-u1-l3-d1"
+      },
+      {
+       "kind": "gap",
+       "q": "Wir ___ lange warten. (müssen)",
+       "answers": [
+        "mussten"
+       ],
+       "en": "We had to wait a long time.",
+       "why": "müssen → mussten.",
+       "id": "a2-u1-l3-d2"
+      },
+      {
+       "kind": "gap",
+       "q": "Du ___ doch anrufen! (sollen)",
+       "answers": [
+        "solltest"
+       ],
+       "en": "You were supposed to call!",
+       "why": "du → -test.",
+       "id": "a2-u1-l3-d3"
+      },
+      {
+       "kind": "gap",
+       "q": "Als Kind ___ ich Pilot werden. (wollen)",
+       "answers": [
+        "wollte"
+       ],
+       "en": "As a child I wanted to become a pilot.",
+       "why": "ich/er: -te, no extra ending.",
+       "id": "a2-u1-l3-d4"
+      },
+      {
+       "kind": "gap",
+       "q": "Er ___ nicht rauchen. (dürfen)",
+       "answers": [
+        "durfte"
+       ],
+       "en": "He wasn't allowed to smoke.",
+       "why": "dürfen → durfte (no umlaut).",
+       "id": "a2-u1-l3-d5"
+      },
+      {
+       "kind": "spot",
+       "wrong": "Ich müsste gestern arbeiten.",
+       "answer": "Ich musste gestern arbeiten.",
+       "why": "Past = musste (no umlaut). müsste is Konjunktiv II (would have to).",
+       "id": "a2-u1-l3-d6"
+      },
+      {
+       "kind": "mc",
+       "q": "Past of \"ich kann\"",
+       "answer": "ich konnte",
+       "options": [
+        "ich könnte",
+        "ich kannte"
+       ],
+       "why": "konnte = past; könnte = could (polite/hypothetical).",
+       "id": "a2-u1-l3-d7"
+      },
+      {
+       "kind": "order",
+       "answer": "Ich wollte dich gestern anrufen.",
+       "en": "I wanted to call you yesterday.",
+       "why": "Modal in position 2, infinitive at the end.",
+       "alts": [],
+       "id": "a2-u1-l3-d8"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a2-u2",
+   "title": "Comparing and describing",
+   "goal": "Compare things and describe them precisely",
+   "lessons": [
+    {
+     "id": "a2-u2-l1",
+     "title": "Comparing",
+     "grammar": "g-comparison",
+     "source": "Aber Hallo! A2: 3.2 · Your notes: Important adjectives",
+     "words": [
+      {
+       "type": "adjective",
+       "de": "schnell",
+       "en": "fast",
+       "exDe": "Der Zug ist schneller als der Bus.",
+       "exEn": "The train is faster than the bus.",
+       "id": "w-schnell-fast"
+      },
+      {
+       "type": "adjective",
+       "de": "gut",
+       "en": "good (besser, am besten)",
+       "exDe": "Das ist die beste Lösung.",
+       "exEn": "That's the best solution.",
+       "id": "w-gut-good-besser-am-"
+      },
+      {
+       "type": "adjective",
+       "de": "viel",
+       "en": "much / a lot (mehr, am meisten)",
+       "exDe": "Ich arbeite mehr als früher.",
+       "exEn": "I work more than before.",
+       "id": "w-viel-much"
+      },
+      {
+       "type": "adjective",
+       "de": "gern",
+       "en": "gladly (lieber, am liebsten)",
+       "exDe": "Ich trinke lieber Tee.",
+       "exEn": "I prefer tea.",
+       "id": "w-gern-gladly-lieber-a"
+      },
+      {
+       "type": "adjective",
+       "de": "hoch",
+       "en": "high (höher, am höchsten)",
+       "exDe": "Die Kosten sind höher als geplant.",
+       "exEn": "The costs are higher than planned.",
+       "id": "w-hoch-high-hoher-am-h"
+      },
+      {
+       "type": "adjective",
+       "de": "nah",
+       "en": "near (näher, am nächsten)",
+       "exDe": "Die Bank ist näher als die Post.",
+       "exEn": "The bank is closer than the post office.",
+       "id": "w-nah-near-naher-am-n"
+      },
+      {
+       "type": "adjective",
+       "de": "günstig",
+       "en": "reasonably priced / good value",
+       "exDe": "Das Angebot ist günstiger.",
+       "exEn": "The offer is cheaper.",
+       "id": "w-gunstig-reasonably-pric"
+      },
+      {
+       "type": "adjective",
+       "de": "lang",
+       "en": "long",
+       "exDe": "Der Winter ist hier länger.",
+       "exEn": "Winter is longer here.",
+       "id": "w-lang-long"
+      },
+      {
+       "type": "conjunction",
+       "de": "als",
+       "en": "than (comparison)",
+       "exDe": "Er ist älter als ich.",
+       "exEn": "He's older than me.",
+       "id": "w-als-than-comparison"
+      },
+      {
+       "type": "phrase",
+       "de": "so … wie",
+       "en": "as … as",
+       "exDe": "Er ist so groß wie ich.",
+       "exEn": "He's as tall as me.",
+       "id": "w-so-wie-as-as"
+      },
+      {
+       "type": "noun",
+       "article": "das",
+       "de": "das Angebot",
+       "noun": "Angebot",
+       "plural": "die Angebote",
+       "en": "offer / quote",
+       "exDe": "Das Angebot ist gut.",
+       "exEn": "The offer is good.",
+       "id": "w-das-angebot-offer"
+      }
+     ],
+     "drills": [
+      {
+       "kind": "gap",
+       "q": "Der Zug ist ___ als das Auto. (schnell)",
+       "answers": [
+        "schneller"
+       ],
+       "en": "The train is faster than the car.",
+       "why": "Comparative: + -er.",
+       "id": "a2-u2-l1-d1"
+      },
+      {
+       "kind": "gap",
+       "q": "Ich trinke ___ Tee als Kaffee. (gern)",
+       "answers": [
+        "lieber"
+       ],
+       "en": "I prefer tea to coffee.",
+       "why": "gern → lieber → am liebsten (irregular).",
+       "id": "a2-u2-l1-d2"
+      },
+      {
+       "kind": "gap",
+       "q": "Das ist ___ Lösung. (the best)",
+       "answers": [
+        "die beste"
+       ],
+       "en": "That's the best solution.",
+       "why": "gut → besser → best-.",
+       "id": "a2-u2-l1-d3"
+      },
+      {
+       "kind": "gap",
+       "q": "Berlin ist ___ als Dortmund. (groß)",
+       "answers": [
+        "größer"
+       ],
+       "en": "Berlin is bigger than Dortmund.",
+       "why": "Short adjectives with a/o/u often add an umlaut: größer.",
+       "id": "a2-u2-l1-d4"
+      },
+      {
+       "kind": "gap",
+       "q": "Er ist so alt ___ ich.",
+       "answers": [
+        "wie"
+       ],
+       "en": "He's as old as me.",
+       "why": "Equality: so … wie. Difference: -er als.",
+       "id": "a2-u2-l1-d5"
+      },
+      {
+       "kind": "spot",
+       "wrong": "Mein Bruder ist älter wie ich.",
+       "answer": "Mein Bruder ist älter als ich.",
+       "why": "After a comparative use \"als\", not \"wie\".",
+       "id": "a2-u2-l1-d6"
+      },
+      {
+       "kind": "mc",
+       "q": "Superlative of \"viel\"",
+       "answer": "am meisten",
+       "options": [
+        "am vielsten",
+        "am mehrsten"
+       ],
+       "why": "viel → mehr → am meisten.",
+       "id": "a2-u2-l1-d7"
+      },
+      {
+       "kind": "order",
+       "answer": "Im Winter arbeite ich am liebsten im Büro.",
+       "en": "In winter I like working in the office best.",
+       "why": "Time first, verb in position 2.",
+       "alts": [],
+       "id": "a2-u2-l1-d8"
+      }
+     ]
+    },
+    {
+     "id": "a2-u2-l2",
+     "title": "Adjective endings (der / die / das)",
+     "grammar": "g-adj-def",
+     "source": "Aber Hallo! A2: 2.3 · Wortschatz & Grammatik A2 (Adjektivdeklination)",
+     "words": [
+      {
+       "type": "noun",
+       "article": "das",
+       "de": "das Hemd",
+       "noun": "Hemd",
+       "plural": "die Hemden",
+       "en": "shirt",
+       "exDe": "Das weiße Hemd ist neu.",
+       "exEn": "The white shirt is new.",
+       "id": "w-das-hemd-shirt"
+      },
+      {
+       "type": "noun",
+       "article": "die",
+       "de": "die Hose",
+       "noun": "Hose",
+       "plural": "die Hosen",
+       "en": "trousers / pants",
+       "exDe": "Die schwarze Hose passt gut.",
+       "exEn": "The black trousers fit well.",
+       "id": "w-die-hose-trousers"
+      },
+      {
+       "type": "noun",
+       "article": "der",
+       "de": "der Mantel",
+       "noun": "Mantel",
+       "plural": "die Mäntel",
+       "en": "coat",
+       "exDe": "Der warme Mantel ist teuer.",
+       "exEn": "The warm coat is expensive.",
+       "id": "w-der-mantel-coat"
+      },
+      {
+       "type": "noun",
+       "article": "der",
+       "de": "der Schuh",
+       "noun": "Schuh",
+       "plural": "die Schuhe",
+       "en": "shoe",
+       "exDe": "Die neuen Schuhe sind bequem.",
+       "exEn": "The new shoes are comfortable.",
+       "id": "w-der-schuh-shoe"
+      },
+      {
+       "type": "noun",
+       "article": "die",
+       "de": "die Größe",
+       "noun": "Größe",
+       "plural": "die Größen",
+       "en": "size",
+       "exDe": "Welche Größe haben Sie?",
+       "exEn": "What size are you?",
+       "id": "w-die-grosse-size"
+      },
+      {
+       "type": "adjective",
+       "de": "weiß",
+       "en": "white",
+       "exDe": "Ich nehme das weiße Hemd.",
+       "exEn": "I'll take the white shirt.",
+       "id": "w-weiss-white"
+      },
+      {
+       "type": "adjective",
+       "de": "schwarz",
+       "en": "black",
+       "exDe": "Die schwarze Tasche gehört mir.",
+       "exEn": "The black bag is mine.",
+       "id": "w-schwarz-black"
+      },
+      {
+       "type": "adjective",
+       "de": "warm",
+       "en": "warm",
+       "exDe": "Der warme Mantel ist praktisch.",
+       "exEn": "The warm coat is practical.",
+       "id": "w-warm-warm"
+      },
+      {
+       "type": "adjective",
+       "de": "kalt",
+       "en": "cold",
+       "exDe": "Das kalte Wasser ist gut.",
+       "exEn": "The cold water is good.",
+       "id": "w-kalt-cold"
+      },
+      {
+       "type": "verb",
+       "de": "passen",
+       "en": "to fit / to suit",
+       "present3": "passt",
+       "perfekt": "hat gepasst",
+       "separable": false,
+       "irregular": false,
+       "exDe": "Die Hose passt mir nicht.",
+       "exEn": "The trousers don't fit me.",
+       "id": "w-passen-to-fit"
+      },
+      {
+       "type": "verb",
+       "de": "anprobieren",
+       "en": "to try on",
+       "present3": "probiert an",
+       "perfekt": "hat anprobiert",
+       "separable": true,
+       "irregular": false,
+       "exDe": "Kann ich das anprobieren?",
+       "exEn": "Can I try this on?",
+       "id": "w-anprobieren-to-try-on"
+      }
+     ],
+     "drills": [
+      {
+       "kind": "gap",
+       "q": "Der neu___ Kollege ist nett.",
+       "answers": [
+        "e"
+       ],
+       "en": "The new colleague is nice.",
+       "why": "After der/die/das in the nominative singular: -e.",
+       "id": "a2-u2-l2-d1"
+      },
+      {
+       "kind": "gap",
+       "q": "Ich nehme den schwarz___ Mantel.",
+       "answers": [
+        "en"
+       ],
+       "en": "I'll take the black coat.",
+       "why": "Masculine accusative after \"den\": -en.",
+       "id": "a2-u2-l2-d2"
+      },
+      {
+       "kind": "gap",
+       "q": "Mit dem neu___ Computer geht es schneller.",
+       "answers": [
+        "en"
+       ],
+       "en": "With the new computer it's faster.",
+       "why": "Dative after definite article: always -en.",
+       "id": "a2-u2-l2-d3"
+      },
+      {
+       "kind": "gap",
+       "q": "Die neu___ Schuhe sind bequem.",
+       "answers": [
+        "en"
+       ],
+       "en": "The new shoes are comfortable.",
+       "why": "Plural after \"die\": -en.",
+       "id": "a2-u2-l2-d4"
+      },
+      {
+       "kind": "gap",
+       "q": "Ich kaufe die weiß___ Hose.",
+       "answers": [
+        "e"
+       ],
+       "en": "I'm buying the white trousers.",
+       "why": "Feminine accusative after \"die\": -e.",
+       "id": "a2-u2-l2-d5"
+      },
+      {
+       "kind": "gap",
+       "q": "Das klein___ Büro ist hell.",
+       "answers": [
+        "e"
+       ],
+       "en": "The small office is bright.",
+       "why": "Neuter nominative after \"das\": -e.",
+       "id": "a2-u2-l2-d6"
+      },
+      {
+       "kind": "spot",
+       "wrong": "Ich mag den neue Kollegen.",
+       "answer": "Ich mag den neuen Kollegen.",
+       "why": "Masculine accusative after \"den\" → -en.",
+       "id": "a2-u2-l2-d7"
+      },
+      {
+       "kind": "mc",
+       "q": "Rule of thumb after der/die/das",
+       "answer": "-e in 5 places, otherwise -en",
+       "options": [
+        "always -e",
+        "always -en"
+       ],
+       "why": "Nom. sg (all), acc. fem/neut → -e. Everything else → -en.",
+       "id": "a2-u2-l2-d8"
+      }
+     ]
+    },
+    {
+     "id": "a2-u2-l3",
+     "title": "Adjective endings (ein / kein / mein)",
+     "grammar": "g-adj-indef",
+     "source": "Aber Hallo! A2: 2.3 · Wortschatz & Grammatik A2 (Adjektivdeklination)",
+     "words": [
+      {
+       "type": "noun",
+       "article": "der",
+       "de": "der Vertrag",
+       "noun": "Vertrag",
+       "plural": "die Verträge",
+       "en": "contract",
+       "exDe": "Ich habe einen neuen Vertrag.",
+       "exEn": "I have a new contract.",
+       "id": "w-der-vertrag-contract"
+      },
+      {
+       "type": "noun",
+       "article": "die",
+       "de": "die Stelle",
+       "noun": "Stelle",
+       "plural": "die Stellen",
+       "en": "job / position",
+       "exDe": "Sie sucht eine neue Stelle.",
+       "exEn": "She's looking for a new job.",
+       "id": "w-die-stelle-job"
+      },
+      {
+       "type": "noun",
+       "article": "das",
+       "de": "das Gehalt",
+       "noun": "Gehalt",
+       "plural": "die Gehälter",
+       "en": "salary",
+       "exDe": "Er hat ein gutes Gehalt.",
+       "exEn": "He has a good salary.",
+       "id": "w-das-gehalt-salary"
+      },
+      {
+       "type": "noun",
+       "article": "die",
+       "de": "die Erfahrung",
+       "noun": "Erfahrung",
+       "plural": "die Erfahrungen",
+       "en": "experience",
+       "exDe": "Sie hat viel Erfahrung.",
+       "exEn": "She has a lot of experience.",
+       "id": "w-die-erfahrung-experience"
+      },
+      {
+       "type": "noun",
+       "article": "die",
+       "de": "die Bewerbung",
+       "noun": "Bewerbung",
+       "plural": "die Bewerbungen",
+       "en": "application (job)",
+       "exDe": "Ich schreibe eine Bewerbung.",
+       "exEn": "I'm writing an application.",
+       "id": "w-die-bewerbung-application-job"
+      },
+      {
+       "type": "adjective",
+       "de": "interessant",
+       "en": "interesting",
+       "exDe": "Das ist eine interessante Stelle.",
+       "exEn": "That's an interesting job.",
+       "id": "w-interessant-interesting"
+      },
+      {
+       "type": "adjective",
+       "de": "unbefristet",
+       "en": "permanent (contract)",
+       "exDe": "Ich habe einen unbefristeten Vertrag.",
+       "exEn": "I have a permanent contract.",
+       "id": "w-unbefristet-permanent-contr"
+      },
+      {
+       "type": "adjective",
+       "de": "flexibel",
+       "en": "flexible",
+       "exDe": "Wir haben flexible Arbeitszeiten.",
+       "exEn": "We have flexible working hours.",
+       "id": "w-flexibel-flexible"
+      },
+      {
+       "type": "noun",
+       "article": "die",
+       "de": "die Arbeitszeit",
+       "noun": "Arbeitszeit",
+       "plural": "die Arbeitszeiten",
+       "en": "working hours",
+       "exDe": "Die Arbeitszeit ist flexibel.",
+       "exEn": "The working hours are flexible.",
+       "id": "w-die-arbeitszeit-working-hours"
+      },
+      {
+       "type": "adjective",
+       "de": "erfolgreich",
+       "en": "successful",
+       "exDe": "Das war ein erfolgreiches Jahr.",
+       "exEn": "That was a successful year.",
+       "id": "w-erfolgreich-successful"
+      }
+     ],
+     "drills": [
+      {
+       "kind": "gap",
+       "q": "Das ist ein gut___ Vertrag.",
+       "answers": [
+        "er"
+       ],
+       "en": "That's a good contract.",
+       "why": "After ein (masc. nom.) the adjective shows the gender: -er.",
+       "id": "a2-u2-l3-d1"
+      },
+      {
+       "kind": "gap",
+       "q": "Er hat ein gut___ Gehalt.",
+       "answers": [
+        "es"
+       ],
+       "en": "He has a good salary.",
+       "why": "After ein (neuter) the adjective shows the gender: -es.",
+       "id": "a2-u2-l3-d2"
+      },
+      {
+       "kind": "gap",
+       "q": "Sie sucht eine neu___ Stelle.",
+       "answers": [
+        "e"
+       ],
+       "en": "She's looking for a new job.",
+       "why": "Feminine nom./acc.: -e.",
+       "id": "a2-u2-l3-d3"
+      },
+      {
+       "kind": "gap",
+       "q": "Ich habe einen neu___ Vertrag.",
+       "answers": [
+        "en"
+       ],
+       "en": "I have a new contract.",
+       "why": "Masculine accusative: -en.",
+       "id": "a2-u2-l3-d4"
+      },
+      {
+       "kind": "gap",
+       "q": "Mit einem neu___ Laptop arbeite ich besser.",
+       "answers": [
+        "en"
+       ],
+       "en": "With a new laptop I work better.",
+       "why": "Dative: always -en.",
+       "id": "a2-u2-l3-d5"
+      },
+      {
+       "kind": "gap",
+       "q": "Wir haben keine flexibl___ Arbeitszeiten.",
+       "answers": [
+        "en"
+       ],
+       "en": "We don't have flexible working hours.",
+       "why": "Plural after kein/mein: -en.",
+       "id": "a2-u2-l3-d6"
+      },
+      {
+       "kind": "spot",
+       "wrong": "Das ist ein interessante Projekt.",
+       "answer": "Das ist ein interessantes Projekt.",
+       "why": "ein + neuter → the adjective takes -es.",
+       "id": "a2-u2-l3-d7"
+      },
+      {
+       "kind": "mc",
+       "q": "\"mein ___ Kollege\" (new, nom.)",
+       "answer": "neuer",
+       "options": [
+        "neue",
+        "neuen"
+       ],
+       "why": "mein has no ending → the adjective shows masculine: -er.",
+       "id": "a2-u2-l3-d8"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a2-u3",
+   "title": "Daily life and feelings",
+   "goal": "Talk about routines, feelings and interests",
+   "lessons": [
+    {
+     "id": "a2-u3-l1",
+     "title": "Reflexive verbs",
+     "grammar": "g-reflexive",
+     "source": "Aber Hallo! A2: 3.3 · Your notes: most important verbs",
+     "words": [
+      {
+       "type": "verb",
+       "de": "sich freuen",
+       "en": "to be happy / to be glad",
+       "present3": "freut sich",
+       "perfekt": "hat sich gefreut",
+       "separable": false,
+       "irregular": false,
+       "exDe": "Ich freue mich.",
+       "exEn": "I'm happy.",
+       "id": "w-sich-freuen-to-be-happy"
+      },
+      {
+       "type": "verb",
+       "de": "sich fühlen",
+       "en": "to feel",
+       "present3": "fühlt sich",
+       "perfekt": "hat sich gefühlt",
+       "separable": false,
+       "irregular": false,
+       "exDe": "Wie fühlst du dich?",
+       "exEn": "How do you feel?",
+       "id": "w-sich-fuhlen-to-feel"
+      },
+      {
+       "type": "verb",
+       "de": "sich beeilen",
+       "en": "to hurry",
+       "present3": "beeilt sich",
+       "perfekt": "hat sich beeilt",
+       "separable": false,
+       "irregular": false,
+       "exDe": "Wir müssen uns beeilen.",
+       "exEn": "We have to hurry.",
+       "id": "w-sich-beeilen-to-hurry"
+      },
+      {
+       "type": "verb",
+       "de": "sich treffen",
+       "en": "to meet (up)",
+       "present3": "trifft sich",
+       "perfekt": "hat sich getroffen",
+       "separable": false,
+       "irregular": true,
+       "exDe": "Wir treffen uns um 8.",
+       "exEn": "We're meeting at 8.",
+       "id": "w-sich-treffen-to-meet-up"
+      },
+      {
+       "type": "verb",
+       "de": "sich ausruhen",
+       "en": "to rest",
+       "present3": "ruht sich aus",
+       "perfekt": "hat sich ausgeruht",
+       "separable": true,
+       "irregular": false,
+       "exDe": "Am Wochenende ruhe ich mich aus.",
+       "exEn": "At the weekend I rest.",
+       "id": "w-sich-ausruhen-to-rest"
+      },
+      {
+       "type": "verb",
+       "de": "sich anziehen",
+       "en": "to get dressed",
+       "present3": "zieht sich an",
+       "perfekt": "hat sich angezogen",
+       "separable": true,
+       "irregular": true,
+       "exDe": "Ich ziehe mich schnell an.",
+       "exEn": "I get dressed quickly.",
+       "id": "w-sich-anziehen-to-get-dressed"
+      },
+      {
+       "type": "verb",
+       "de": "sich entschuldigen",
+       "en": "to apologise",
+       "present3": "entschuldigt sich",
+       "perfekt": "hat sich entschuldigt",
+       "separable": false,
+       "irregular": false,
+       "exDe": "Er entschuldigt sich.",
+       "exEn": "He apologises.",
+       "id": "w-sich-entschuldigen-to-apologise"
+      },
+      {
+       "type": "verb",
+       "de": "sich vorstellen",
+       "en": "to introduce oneself / to imagine (dat.)",
+       "present3": "stellt sich vor",
+       "perfekt": "hat sich vorgestellt",
+       "separable": true,
+       "irregular": false,
+       "exDe": "Darf ich mich vorstellen?",
+       "exEn": "May I introduce myself?",
+       "id": "w-sich-vorstellen-to-introduce-on"
+      },
+      {
+       "type": "verb",
+       "de": "sich erinnern",
+       "en": "to remember",
+       "present3": "erinnert sich",
+       "perfekt": "hat sich erinnert",
+       "separable": false,
+       "irregular": false,
+       "exDe": "Ich erinnere mich gut.",
+       "exEn": "I remember well.",
+       "id": "w-sich-erinnern-to-remember"
+      },
+      {
+       "type": "verb",
+       "de": "sich die Hände waschen",
+       "en": "to wash one's hands",
+       "present3": "wäscht sich die Hände",
+       "perfekt": "hat sich die Hände gewaschen",
+       "separable": false,
+       "irregular": true,
+       "exDe": "Ich wasche mir die Hände.",
+       "exEn": "I wash my hands.",
+       "id": "w-sich-die-hande-waschen-to-wash-one-s-h"
+      }
+     ],
+     "drills": [
+      {
+       "kind": "gap",
+       "q": "Ich freue ___ auf das Wochenende.",
+       "answers": [
+        "mich"
+       ],
+       "en": "I'm looking forward to the weekend.",
+       "why": "ich → mich.",
+       "id": "a2-u3-l1-d1"
+      },
+      {
+       "kind": "gap",
+       "q": "Wie fühlst du ___?",
+       "answers": [
+        "dich"
+       ],
+       "en": "How do you feel?",
+       "why": "du → dich.",
+       "id": "a2-u3-l1-d2"
+      },
+      {
+       "kind": "gap",
+       "q": "Wir müssen ___ beeilen.",
+       "answers": [
+        "uns"
+       ],
+       "en": "We have to hurry.",
+       "why": "wir → uns.",
+       "id": "a2-u3-l1-d3"
+      },
+      {
+       "kind": "gap",
+       "q": "Er entschuldigt ___.",
+       "answers": [
+        "sich"
+       ],
+       "en": "He apologises.",
+       "why": "er/sie/es/sie/Sie → sich.",
+       "id": "a2-u3-l1-d4"
+      },
+      {
+       "kind": "gap",
+       "q": "Ich wasche ___ die Hände.",
+       "answers": [
+        "mir"
+       ],
+       "en": "I wash my hands.",
+       "why": "If there is another accusative object, ich → mir (dative).",
+       "id": "a2-u3-l1-d5"
+      },
+      {
+       "kind": "gap",
+       "q": "Ihr trefft ___ morgen, oder?",
+       "answers": [
+        "euch"
+       ],
+       "en": "You're meeting tomorrow, right?",
+       "why": "ihr → euch.",
+       "id": "a2-u3-l1-d6"
+      },
+      {
+       "kind": "spot",
+       "wrong": "Ich freue sich.",
+       "answer": "Ich freue mich.",
+       "why": "The reflexive pronoun matches the subject: ich → mich.",
+       "id": "a2-u3-l1-d7"
+      },
+      {
+       "kind": "order",
+       "answer": "Am Wochenende ruhe ich mich aus.",
+       "en": "At the weekend I rest.",
+       "why": "The reflexive pronoun follows the verb (and subject); prefix at the end.",
+       "alts": [],
+       "id": "a2-u3-l1-d8"
+      }
+     ]
+    },
+    {
+     "id": "a2-u3-l2",
+     "title": "Verbs with prepositions",
+     "grammar": "g-verb-prep",
+     "source": "Aber Hallo! A2: 4.1 · Wortschatz & Grammatik A2 (Verben mit Präpositionen)",
+     "words": [
+      {
+       "type": "verb",
+       "de": "warten auf (+ Akk.)",
+       "en": "to wait for",
+       "present3": "wartet",
+       "perfekt": "hat gewartet",
+       "separable": false,
+       "irregular": false,
+       "exDe": "Ich warte auf den Bus.",
+       "exEn": "I'm waiting for the bus.",
+       "id": "w-warten-auf-akk-to-wait-for"
+      },
+      {
+       "type": "verb",
+       "de": "sich freuen auf (+ Akk.)",
+       "en": "to look forward to",
+       "present3": "freut sich",
+       "perfekt": "hat sich gefreut",
+       "separable": false,
+       "irregular": false,
+       "exDe": "Ich freue mich auf den Urlaub.",
+       "exEn": "I'm looking forward to the holiday.",
+       "id": "w-sich-freuen-auf-akk-to-look-forward"
+      },
+      {
+       "type": "verb",
+       "de": "sich freuen über (+ Akk.)",
+       "en": "to be pleased about",
+       "present3": "freut sich",
+       "perfekt": "hat sich gefreut",
+       "separable": false,
+       "irregular": false,
+       "exDe": "Ich freue mich über das Geschenk.",
+       "exEn": "I'm pleased about the present.",
+       "id": "w-sich-freuen-uber-akk-to-be-pleased-a"
+      },
+      {
+       "type": "verb",
+       "de": "sich interessieren für (+ Akk.)",
+       "en": "to be interested in",
+       "present3": "interessiert sich",
+       "perfekt": "hat sich interessiert",
+       "separable": false,
+       "irregular": false,
+       "exDe": "Ich interessiere mich für Musik.",
+       "exEn": "I'm interested in music.",
+       "id": "w-sich-interessieren-fur-akk-to-be-intereste"
+      },
+      {
+       "type": "verb",
+       "de": "denken an (+ Akk.)",
+       "en": "to think of / about",
+       "present3": "denkt",
+       "perfekt": "hat gedacht",
+       "separable": false,
+       "irregular": true,
+       "exDe": "Ich denke oft an meine Familie.",
+       "exEn": "I often think of my family.",
+       "id": "w-denken-an-akk-to-think-of"
+      },
+      {
+       "type": "verb",
+       "de": "sprechen über (+ Akk.)",
+       "en": "to talk about",
+       "present3": "spricht",
+       "perfekt": "hat gesprochen",
+       "separable": false,
+       "irregular": true,
+       "exDe": "Ich spreche mit dem Chef über das Projekt.",
+       "exEn": "I'm talking to the boss about the project.",
+       "id": "w-sprechen-uber-akk-to-talk-about"
+      },
+      {
+       "type": "verb",
+       "de": "sich kümmern um (+ Akk.)",
+       "en": "to take care of",
+       "present3": "kümmert sich",
+       "perfekt": "hat sich gekümmert",
+       "separable": false,
+       "irregular": false,
+       "exDe": "Ich kümmere mich um die Rechnungen.",
+       "exEn": "I take care of the invoices.",
+       "id": "w-sich-kummern-um-akk-to-take-care-of"
+      },
+      {
+       "type": "verb",
+       "de": "teilnehmen an (+ Dat.)",
+       "en": "to take part in",
+       "present3": "nimmt teil",
+       "perfekt": "hat teilgenommen",
+       "separable": true,
+       "irregular": true,
+       "exDe": "Ich nehme an der Besprechung teil.",
+       "exEn": "I'm taking part in the meeting.",
+       "id": "w-teilnehmen-an-dat-to-take-part-in"
+      },
+      {
+       "type": "verb",
+       "de": "sich ärgern über (+ Akk.)",
+       "en": "to be annoyed about",
+       "present3": "ärgert sich",
+       "perfekt": "hat sich geärgert",
+       "separable": false,
+       "irregular": false,
+       "exDe": "Er ärgert sich über den Stau.",
+       "exEn": "He's annoyed about the traffic jam.",
+       "id": "w-sich-argern-uber-akk-to-be-annoyed-a"
+      },
+      {
+       "type": "verb",
+       "de": "fragen nach (+ Dat.)",
+       "en": "to ask about / for",
+       "present3": "fragt",
+       "perfekt": "hat gefragt",
+       "separable": false,
+       "irregular": false,
+       "exDe": "Der Kunde fragt nach dem Preis.",
+       "exEn": "The customer asks about the price.",
+       "id": "w-fragen-nach-dat-to-ask-about"
+      }
+     ],
+     "drills": [
+      {
+       "kind": "gap",
+       "q": "Ich warte ___ den Bus.",
+       "answers": [
+        "auf"
+       ],
+       "en": "I'm waiting for the bus.",
+       "why": "warten auf + accusative.",
+       "id": "a2-u3-l2-d1"
+      },
+      {
+       "kind": "gap",
+       "q": "Ich interessiere mich ___ Politik.",
+       "answers": [
+        "für"
+       ],
+       "en": "I'm interested in politics.",
+       "why": "sich interessieren für.",
+       "id": "a2-u3-l2-d2"
+      },
+      {
+       "kind": "gap",
+       "q": "Ich freue mich ___ den Urlaub. (future)",
+       "answers": [
+        "auf"
+       ],
+       "en": "I'm looking forward to the holiday.",
+       "why": "freuen auf = future; freuen über = present/past.",
+       "id": "a2-u3-l2-d3"
+      },
+      {
+       "kind": "gap",
+       "q": "Ich kümmere mich ___ die Kinder.",
+       "answers": [
+        "um"
+       ],
+       "en": "I take care of the children.",
+       "why": "sich kümmern um.",
+       "id": "a2-u3-l2-d4"
+      },
+      {
+       "kind": "gap",
+       "q": "Wir nehmen ___ dem Kurs teil.",
+       "answers": [
+        "an"
+       ],
+       "en": "We take part in the course.",
+       "why": "teilnehmen an + dative.",
+       "id": "a2-u3-l2-d5"
+      },
+      {
+       "kind": "gap",
+       "q": "Ich denke oft ___ dich.",
+       "answers": [
+        "an"
+       ],
+       "en": "I often think of you.",
+       "why": "denken an + accusative.",
+       "id": "a2-u3-l2-d6"
+      },
+      {
+       "kind": "spot",
+       "wrong": "Ich warte für den Bus.",
+       "answer": "Ich warte auf den Bus.",
+       "why": "warten auf, not \"für\" (don't translate \"wait for\" literally).",
+       "id": "a2-u3-l2-d7"
+      },
+      {
+       "kind": "mc",
+       "q": "\"to be pleased about a present (received)\"",
+       "answer": "sich freuen über",
+       "options": [
+        "sich freuen auf",
+        "sich freuen für"
+       ],
+       "why": "über = something already here; auf = something coming.",
+       "id": "a2-u3-l2-d8"
+      }
+     ]
+    },
+    {
+     "id": "a2-u3-l3",
+     "title": "What for? – Wofür? Dafür!",
+     "grammar": "g-wo-da",
+     "source": "Aber Hallo! A2: 4.2 · Wortschatz & Grammatik A2 (Pronominaladverbien)",
+     "words": [
+      {
+       "type": "adverb",
+       "de": "darauf",
+       "en": "for it / on it (da + auf)",
+       "exDe": "Ich freue mich darauf.",
+       "exEn": "I'm looking forward to it.",
+       "id": "w-darauf-for-it"
+      },
+      {
+       "type": "adverb",
+       "de": "dafür",
+       "en": "for it (da + für)",
+       "exDe": "Ich interessiere mich dafür.",
+       "exEn": "I'm interested in it.",
+       "id": "w-dafur-for-it-da-fur"
+      },
+      {
+       "type": "adverb",
+       "de": "daran",
+       "en": "of it / about it (da + an)",
+       "exDe": "Ich denke daran.",
+       "exEn": "I'll think of it / I'll remember.",
+       "id": "w-daran-of-it"
+      },
+      {
+       "type": "adverb",
+       "de": "darüber",
+       "en": "about it (da + über)",
+       "exDe": "Wir sprechen darüber.",
+       "exEn": "We'll talk about it.",
+       "id": "w-daruber-about-it-da-ube"
+      },
+      {
+       "type": "adverb",
+       "de": "damit",
+       "en": "with it (da + mit)",
+       "exDe": "Ich bin damit zufrieden.",
+       "exEn": "I'm satisfied with it.",
+       "id": "w-damit-with-it-da-mit"
+      },
+      {
+       "type": "question word",
+       "de": "worauf",
+       "en": "what … for / on what",
+       "exDe": "Worauf wartest du?",
+       "exEn": "What are you waiting for?",
+       "id": "w-worauf-what-for"
+      },
+      {
+       "type": "question word",
+       "de": "wofür",
+       "en": "what … for",
+       "exDe": "Wofür interessierst du dich?",
+       "exEn": "What are you interested in?",
+       "id": "w-wofur-what-for"
+      },
+      {
+       "type": "question word",
+       "de": "woran",
+       "en": "what … of / about",
+       "exDe": "Woran denkst du?",
+       "exEn": "What are you thinking about?",
+       "id": "w-woran-what-of"
+      },
+      {
+       "type": "question word",
+       "de": "worüber",
+       "en": "what … about",
+       "exDe": "Worüber sprecht ihr?",
+       "exEn": "What are you talking about?",
+       "id": "w-woruber-what-about"
+      },
+      {
+       "type": "adjective",
+       "de": "zufrieden",
+       "en": "satisfied / content",
+       "exDe": "Der Kunde ist zufrieden.",
+       "exEn": "The customer is satisfied.",
+       "id": "w-zufrieden-satisfied"
+      }
+     ],
+     "drills": [
+      {
+       "kind": "gap",
+       "q": "Worauf wartest du? – Ich warte ___. (for it)",
+       "answers": [
+        "darauf"
+       ],
+       "en": "What are you waiting for? – For it.",
+       "why": "Thing → da(r) + preposition. Add -r- before a vowel.",
+       "id": "a2-u3-l3-d1"
+      },
+      {
+       "kind": "gap",
+       "q": "___ interessierst du dich? – Für Fußball.",
+       "answers": [
+        "Wofür"
+       ],
+       "en": "What are you interested in? – Football.",
+       "why": "Question about a thing: wo(r) + preposition.",
+       "id": "a2-u3-l3-d2"
+      },
+      {
+       "kind": "gap",
+       "q": "Auf wen wartest du? – ___ meinen Kollegen.",
+       "answers": [
+        "Auf"
+       ],
+       "en": "Who are you waiting for? – My colleague.",
+       "why": "For PEOPLE use preposition + wen/wem, not wo-/da-.",
+       "id": "a2-u3-l3-d3"
+      },
+      {
+       "kind": "gap",
+       "q": "Bist du mit dem Ergebnis zufrieden? – Ja, ich bin ___ zufrieden.",
+       "answers": [
+        "damit"
+       ],
+       "en": "Are you happy with the result? – Yes.",
+       "why": "mit → damit.",
+       "id": "a2-u3-l3-d4"
+      },
+      {
+       "kind": "gap",
+       "q": "___ denkst du? – An den Urlaub.",
+       "answers": [
+        "Woran"
+       ],
+       "en": "What are you thinking about? – The holiday.",
+       "why": "an → woran (-r- before a vowel).",
+       "id": "a2-u3-l3-d5"
+      },
+      {
+       "kind": "spot",
+       "wrong": "Ich freue mich dafür.",
+       "answer": "Ich freue mich darauf.",
+       "why": "sich freuen AUF → darauf.",
+       "id": "a2-u3-l3-d6"
+      },
+      {
+       "kind": "mc",
+       "q": "\"Denkst du an den Termin?\" – \"Ja, ich denke …\"",
+       "answer": "daran",
+       "options": [
+        "an ihn",
+        "dafür"
+       ],
+       "why": "For things use da(r)- + preposition: daran.",
+       "id": "a2-u3-l3-d7"
+      },
+      {
+       "kind": "order",
+       "answer": "Wir sprechen morgen darüber.",
+       "en": "We'll talk about it tomorrow.",
+       "why": "darüber replaces \"über + thing\".",
+       "alts": [],
+       "id": "a2-u3-l3-d8"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a2-u4",
+   "title": "Plans, conditions and wishes",
+   "goal": "Talk about conditions, ask politely and express wishes",
+   "lessons": [
+    {
+     "id": "a2-u4-l1",
+     "title": "If: wenn",
+     "grammar": "g-wenn",
+     "source": "Aber Hallo! A2: 4.3 · Wortschatz & Grammatik A2 (Nebensätze)",
+     "words": [
+      {
+       "type": "conjunction",
+       "de": "wenn",
+       "en": "if / whenever (verb at the end)",
+       "exDe": "Wenn ich Zeit habe, rufe ich dich an.",
+       "exEn": "If I have time, I'll call you.",
+       "id": "w-wenn-if"
+      },
+      {
+       "type": "noun",
+       "article": "das",
+       "de": "das Wetter",
+       "noun": "Wetter",
+       "plural": "",
+       "en": "weather",
+       "exDe": "Wie ist das Wetter?",
+       "exEn": "What's the weather like?",
+       "id": "w-das-wetter-weather"
+      },
+      {
+       "type": "noun",
+       "article": "der",
+       "de": "der Regen",
+       "noun": "Regen",
+       "plural": "",
+       "en": "rain",
+       "exDe": "Bei Regen bleibe ich zu Hause.",
+       "exEn": "When it rains I stay at home.",
+       "id": "w-der-regen-rain"
+      },
+      {
+       "type": "noun",
+       "article": "die",
+       "de": "die Sonne",
+       "noun": "Sonne",
+       "plural": "",
+       "en": "sun",
+       "exDe": "Die Sonne scheint.",
+       "exEn": "The sun is shining.",
+       "id": "w-die-sonne-sun"
+      },
+      {
+       "type": "verb",
+       "de": "regnen",
+       "en": "to rain",
+       "present3": "regnet",
+       "perfekt": "hat geregnet",
+       "separable": false,
+       "irregular": false,
+       "exDe": "Es regnet schon wieder.",
+       "exEn": "It's raining again.",
+       "id": "w-regnen-to-rain"
+      },
+      {
+       "type": "verb",
+       "de": "scheinen",
+       "en": "to shine / to seem",
+       "present3": "scheint",
+       "perfekt": "hat geschienen",
+       "separable": false,
+       "irregular": true,
+       "exDe": "Die Sonne scheint.",
+       "exEn": "The sun is shining.",
+       "id": "w-scheinen-to-shine"
+      },
+      {
+       "type": "verb",
+       "de": "klappen",
+       "en": "to work out (informal)",
+       "present3": "klappt",
+       "perfekt": "hat geklappt",
+       "separable": false,
+       "irregular": false,
+       "exDe": "Hat alles geklappt?",
+       "exEn": "Did everything work out?",
+       "id": "w-klappen-to-work-out-inf"
+      },
+      {
+       "type": "verb",
+       "de": "ausfallen",
+       "en": "to be cancelled",
+       "present3": "fällt aus",
+       "perfekt": "ist ausgefallen",
+       "separable": true,
+       "irregular": true,
+       "exDe": "Der Zug fällt aus.",
+       "exEn": "The train is cancelled.",
+       "id": "w-ausfallen-to-be-cancelled"
+      },
+      {
+       "type": "adverb",
+       "de": "sonst",
+       "en": "otherwise / or else",
+       "exDe": "Beeil dich, sonst verpassen wir den Zug.",
+       "exEn": "Hurry, otherwise we'll miss the train.",
+       "id": "w-sonst-otherwise"
+      },
+      {
+       "type": "adverb",
+       "de": "vielleicht",
+       "en": "maybe / perhaps",
+       "exDe": "Vielleicht komme ich später.",
+       "exEn": "Maybe I'll come later.",
+       "id": "w-vielleicht-maybe"
+      }
+     ],
+     "drills": [
+      {
+       "kind": "gap",
+       "q": "___ es regnet, fahre ich mit dem Bus.",
+       "answers": [
+        "Wenn"
+       ],
+       "en": "If it rains, I'll take the bus.",
+       "why": "Condition → wenn + verb at the end.",
+       "id": "a2-u4-l1-d1"
+      },
+      {
+       "kind": "gap",
+       "q": "Wenn du Fragen ___, ruf mich an. (haben)",
+       "answers": [
+        "hast"
+       ],
+       "en": "If you have questions, call me.",
+       "why": "Verb at the end of the wenn-clause.",
+       "id": "a2-u4-l1-d2"
+      },
+      {
+       "kind": "gap",
+       "q": "Wenn ich Zeit habe, ___ ich dich an. (anrufen)",
+       "answers": [
+        "rufe"
+       ],
+       "en": "If I have time, I'll call you.",
+       "why": "After the wenn-clause, the main clause starts with the verb.",
+       "id": "a2-u4-l1-d3"
+      },
+      {
+       "kind": "order",
+       "answer": "Wenn der Zug ausfällt, nehme ich das Auto.",
+       "en": "If the train is cancelled, I'll take the car.",
+       "why": "wenn-clause first → verb + verb at the comma.",
+       "alts": [
+        "Ich nehme das Auto, wenn der Zug ausfällt."
+       ],
+       "id": "a2-u4-l1-d4"
+      },
+      {
+       "kind": "order",
+       "answer": "Ich komme mit, wenn ich früher fertig bin.",
+       "en": "I'll come along if I finish earlier.",
+       "why": "Main clause first, then the wenn-clause (verb last).",
+       "alts": [],
+       "id": "a2-u4-l1-d5"
+      },
+      {
+       "kind": "spot",
+       "wrong": "Wenn ich habe Zeit, komme ich.",
+       "answer": "Wenn ich Zeit habe, komme ich.",
+       "why": "In a wenn-clause the verb goes to the end.",
+       "id": "a2-u4-l1-d6"
+      },
+      {
+       "kind": "spot",
+       "wrong": "Wenn es regnet, ich bleibe zu Hause.",
+       "answer": "Wenn es regnet, bleibe ich zu Hause.",
+       "why": "The wenn-clause counts as position 1 → the verb comes next.",
+       "id": "a2-u4-l1-d7"
+      },
+      {
+       "kind": "mc",
+       "q": "\"If I have time\" in German",
+       "answer": "Wenn ich Zeit habe",
+       "options": [
+        "Ob ich Zeit habe",
+        "Als ich Zeit habe"
+       ],
+       "why": "Real condition → wenn. \"ob\" = whether.",
+       "id": "a2-u4-l1-d8"
+      }
+     ]
+    },
+    {
+     "id": "a2-u4-l2",
+     "title": "Polite requests and wishes",
+     "grammar": "g-konj2",
+     "source": "Aber Hallo! A2: 5.1 · Wortschatz & Grammatik A2 (Konjunktiv II)",
+     "words": [
+      {
+       "type": "phrase",
+       "de": "Könnten Sie …?",
+       "en": "could you …? (polite)",
+       "exDe": "Könnten Sie mir bitte helfen?",
+       "exEn": "Could you help me, please?",
+       "id": "w-konnten-sie-could-you-polit"
+      },
+      {
+       "type": "phrase",
+       "de": "Ich hätte gern …",
+       "en": "I would like … (ordering)",
+       "exDe": "Ich hätte gern einen Kaffee.",
+       "exEn": "I'd like a coffee.",
+       "id": "w-ich-hatte-gern-i-would-like-or"
+      },
+      {
+       "type": "phrase",
+       "de": "Würden Sie …?",
+       "en": "would you …?",
+       "exDe": "Würden Sie bitte das Fenster schließen?",
+       "exEn": "Would you close the window, please?",
+       "id": "w-wurden-sie-would-you"
+      },
+      {
+       "type": "phrase",
+       "de": "Ich würde gern …",
+       "en": "I would like to …",
+       "exDe": "Ich würde gern mehr reisen.",
+       "exEn": "I'd like to travel more.",
+       "id": "w-ich-wurde-gern-i-would-like-to"
+      },
+      {
+       "type": "phrase",
+       "de": "Wie wäre es mit …?",
+       "en": "how about …?",
+       "exDe": "Wie wäre es mit Montag?",
+       "exEn": "How about Monday?",
+       "id": "w-wie-ware-es-mit-how-about"
+      },
+      {
+       "type": "phrase",
+       "de": "Du solltest …",
+       "en": "you should … (advice)",
+       "exDe": "Du solltest zum Arzt gehen.",
+       "exEn": "You should go to the doctor.",
+       "id": "w-du-solltest-you-should-advi"
+      },
+      {
+       "type": "phrase",
+       "de": "An deiner Stelle würde ich …",
+       "en": "if I were you, I would …",
+       "exDe": "An deiner Stelle würde ich das Angebot annehmen.",
+       "exEn": "If I were you, I'd accept the offer.",
+       "id": "w-an-deiner-stelle-wurde-ich-if-i-were-you-i"
+      },
+      {
+       "type": "verb",
+       "de": "vorschlagen",
+       "en": "to suggest",
+       "present3": "schlägt vor",
+       "perfekt": "hat vorgeschlagen",
+       "separable": true,
+       "irregular": true,
+       "exDe": "Ich schlage Dienstag vor.",
+       "exEn": "I suggest Tuesday.",
+       "id": "w-vorschlagen-to-suggest"
+      },
+      {
+       "type": "noun",
+       "article": "der",
+       "de": "der Vorschlag",
+       "noun": "Vorschlag",
+       "plural": "die Vorschläge",
+       "en": "suggestion / proposal",
+       "exDe": "Das ist ein guter Vorschlag.",
+       "exEn": "That's a good suggestion.",
+       "id": "w-der-vorschlag-suggestion"
+      },
+      {
+       "type": "noun",
+       "article": "der",
+       "de": "der Wunsch",
+       "noun": "Wunsch",
+       "plural": "die Wünsche",
+       "en": "wish",
+       "exDe": "Haben Sie noch einen Wunsch?",
+       "exEn": "Would you like anything else?",
+       "id": "w-der-wunsch-wish"
+      }
+     ],
+     "drills": [
+      {
+       "kind": "gap",
+       "q": "___ Sie mir bitte helfen? (could)",
+       "answers": [
+        "Könnten"
+       ],
+       "en": "Could you please help me?",
+       "why": "Polite request: könnten.",
+       "id": "a2-u4-l2-d1"
+      },
+      {
+       "kind": "gap",
+       "q": "Ich ___ gern ein Wasser. (would have)",
+       "answers": [
+        "hätte"
+       ],
+       "en": "I'd like a water.",
+       "why": "Polite order: Ich hätte gern …",
+       "id": "a2-u4-l2-d2"
+      },
+      {
+       "kind": "gap",
+       "q": "Wenn ich mehr Zeit ___, würde ich reisen. (haben)",
+       "answers": [
+        "hätte"
+       ],
+       "en": "If I had more time, I would travel.",
+       "why": "Unreal condition: wenn + hätte/wäre, main clause with würde.",
+       "id": "a2-u4-l2-d3"
+      },
+      {
+       "kind": "gap",
+       "q": "Wenn ich reich ___, würde ich nicht arbeiten. (sein)",
+       "answers": [
+        "wäre"
+       ],
+       "en": "If I were rich, I wouldn't work.",
+       "why": "sein → wäre.",
+       "id": "a2-u4-l2-d4"
+      },
+      {
+       "kind": "gap",
+       "q": "Du ___ weniger arbeiten. (advice: should)",
+       "answers": [
+        "solltest"
+       ],
+       "en": "You should work less.",
+       "why": "Advice → solltest.",
+       "id": "a2-u4-l2-d5"
+      },
+      {
+       "kind": "gap",
+       "q": "Ich ___ gern mehr Deutsch sprechen. (would)",
+       "answers": [
+        "würde"
+       ],
+       "en": "I'd like to speak more German.",
+       "why": "würde + infinitive at the end.",
+       "id": "a2-u4-l2-d6"
+      },
+      {
+       "kind": "spot",
+       "wrong": "Können Sie mir bitte hilfen?",
+       "answer": "Könnten Sie mir bitte helfen?",
+       "why": "Use könnten for politeness; the infinitive is helfen.",
+       "id": "a2-u4-l2-d7"
+      },
+      {
+       "kind": "mc",
+       "q": "Most polite way to ask a colleague",
+       "answer": "Könnten Sie mir das schicken?",
+       "options": [
+        "Schicken Sie mir das!",
+        "Sie schicken mir das."
+       ],
+       "why": "Konjunktiv II (könnten/würden) sounds polite.",
+       "id": "a2-u4-l2-d8"
+      }
+     ]
+    },
+    {
+     "id": "a2-u4-l3",
+     "title": "Indirect questions: ob / wo / wann",
+     "grammar": "g-indirect",
+     "source": "Aber Hallo! A2: 7.3 · Wortschatz & Grammatik A2 (Nebensätze)",
+     "words": [
+      {
+       "type": "conjunction",
+       "de": "ob",
+       "en": "whether / if (yes/no)",
+       "exDe": "Ich weiß nicht, ob er kommt.",
+       "exEn": "I don't know if he's coming.",
+       "id": "w-ob-whether"
+      },
+      {
+       "type": "phrase",
+       "de": "Wissen Sie, …?",
+       "en": "do you know …?",
+       "exDe": "Wissen Sie, wo das Büro ist?",
+       "exEn": "Do you know where the office is?",
+       "id": "w-wissen-sie-do-you-know"
+      },
+      {
+       "type": "phrase",
+       "de": "Können Sie mir sagen, …?",
+       "en": "can you tell me …?",
+       "exDe": "Können Sie mir sagen, wann der Zug fährt?",
+       "exEn": "Can you tell me when the train leaves?",
+       "id": "w-konnen-sie-mir-sagen-can-you-tell-me"
+      },
+      {
+       "type": "phrase",
+       "de": "Ich möchte wissen, …",
+       "en": "I would like to know …",
+       "exDe": "Ich möchte wissen, ob das möglich ist.",
+       "exEn": "I'd like to know whether that's possible.",
+       "id": "w-ich-mochte-wissen-i-would-like-to"
+      },
+      {
+       "type": "adjective",
+       "de": "möglich",
+       "en": "possible",
+       "exDe": "Ist das möglich?",
+       "exEn": "Is that possible?",
+       "id": "w-moglich-possible"
+      },
+      {
+       "type": "noun",
+       "article": "die",
+       "de": "die Auskunft",
+       "noun": "Auskunft",
+       "plural": "die Auskünfte",
+       "en": "information (enquiry)",
+       "exDe": "Ich brauche eine Auskunft.",
+       "exEn": "I need some information.",
+       "id": "w-die-auskunft-information-enq"
+      },
+      {
+       "type": "noun",
+       "article": "die",
+       "de": "die Abteilung",
+       "noun": "Abteilung",
+       "plural": "die Abteilungen",
+       "en": "department",
+       "exDe": "In welcher Abteilung arbeiten Sie?",
+       "exEn": "Which department do you work in?",
+       "id": "w-die-abteilung-department"
+      },
+      {
+       "type": "noun",
+       "article": "die",
+       "de": "die Antwort",
+       "noun": "Antwort",
+       "plural": "die Antworten",
+       "en": "answer",
+       "exDe": "Ich warte auf eine Antwort.",
+       "exEn": "I'm waiting for an answer.",
+       "id": "w-die-antwort-answer"
+      },
+      {
+       "type": "verb",
+       "de": "fragen",
+       "en": "to ask",
+       "present3": "fragt",
+       "perfekt": "hat gefragt",
+       "separable": false,
+       "irregular": false,
+       "exDe": "Darf ich etwas fragen?",
+       "exEn": "May I ask something?",
+       "id": "w-fragen-to-ask"
+      },
+      {
+       "type": "verb",
+       "de": "antworten",
+       "en": "to answer / to reply",
+       "present3": "antwortet",
+       "perfekt": "hat geantwortet",
+       "separable": false,
+       "irregular": false,
+       "exDe": "Er hat noch nicht geantwortet.",
+       "exEn": "He hasn't replied yet.",
+       "id": "w-antworten-to-answer"
+      }
+     ],
+     "drills": [
+      {
+       "kind": "gap",
+       "q": "Ich weiß nicht, ___ er heute kommt. (whether)",
+       "answers": [
+        "ob"
+       ],
+       "en": "I don't know whether he's coming today.",
+       "why": "Yes/no question → ob.",
+       "id": "a2-u4-l3-d1"
+      },
+      {
+       "kind": "gap",
+       "q": "Können Sie mir sagen, ___ der Zug fährt? (when)",
+       "answers": [
+        "wann"
+       ],
+       "en": "Can you tell me when the train leaves?",
+       "why": "W-question → keep the question word.",
+       "id": "a2-u4-l3-d2"
+      },
+      {
+       "kind": "gap",
+       "q": "Wissen Sie, wo das Büro ___? (sein)",
+       "answers": [
+        "ist"
+       ],
+       "en": "Do you know where the office is?",
+       "why": "Indirect question: verb at the end.",
+       "id": "a2-u4-l3-d3"
+      },
+      {
+       "kind": "order",
+       "answer": "Weißt du, ob Anna morgen im Büro ist?",
+       "en": "Do you know whether Anna is in the office tomorrow?",
+       "why": "ob-clause: verb at the end.",
+       "alts": [],
+       "id": "a2-u4-l3-d4"
+      },
+      {
+       "kind": "order",
+       "answer": "Können Sie mir sagen, wie viel das kostet?",
+       "en": "Can you tell me how much that costs?",
+       "why": "wie viel + subject … verb at the end.",
+       "alts": [],
+       "id": "a2-u4-l3-d5"
+      },
+      {
+       "kind": "spot",
+       "wrong": "Wissen Sie, wo ist der Bahnhof?",
+       "answer": "Wissen Sie, wo der Bahnhof ist?",
+       "why": "Indirect question → verb at the end.",
+       "id": "a2-u4-l3-d6"
+      },
+      {
+       "kind": "spot",
+       "wrong": "Ich frage, wenn er Zeit hat.",
+       "answer": "Ich frage, ob er Zeit hat.",
+       "why": "\"if\" = whether → ob, not wenn.",
+       "id": "a2-u4-l3-d7"
+      },
+      {
+       "kind": "mc",
+       "q": "\"Ist das möglich?\" → indirect",
+       "answer": "Ich möchte wissen, ob das möglich ist.",
+       "options": [
+        "Ich möchte wissen, ob ist das möglich.",
+        "Ich möchte wissen, wenn das möglich ist."
+       ],
+       "why": "ob + verb at the end.",
+       "id": "a2-u4-l3-d8"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a2-u5",
+   "title": "Telling stories",
+   "goal": "Tell what happened, in writing and in conversation",
+   "lessons": [
+    {
+     "id": "a2-u5-l1",
+     "title": "Simple past (Präteritum)",
+     "grammar": "g-praeteritum",
+     "source": "Aber Hallo! A2: 6.1 · Wortschatz & Grammatik A2 (Präteritum)",
+     "words": [
+      {
+       "type": "verb",
+       "de": "gehen",
+       "en": "to go (Präteritum: ging)",
+       "present3": "geht",
+       "perfekt": "ist gegangen",
+       "separable": false,
+       "irregular": true,
+       "exDe": "Er ging nach Hause.",
+       "exEn": "He went home.",
+       "id": "w-gehen-to-go-prateritu"
+      },
+      {
+       "type": "verb",
+       "de": "kommen",
+       "en": "to come (Präteritum: kam)",
+       "present3": "kommt",
+       "perfekt": "ist gekommen",
+       "separable": false,
+       "irregular": true,
+       "exDe": "Sie kam zu spät.",
+       "exEn": "She came late.",
+       "id": "w-kommen-to-come-prateri"
+      },
+      {
+       "type": "verb",
+       "de": "sehen",
+       "en": "to see (Präteritum: sah)",
+       "present3": "sieht",
+       "perfekt": "hat gesehen",
+       "separable": false,
+       "irregular": true,
+       "exDe": "Ich sah ihn gestern.",
+       "exEn": "I saw him yesterday.",
+       "id": "w-sehen-to-see-praterit"
+      },
+      {
+       "type": "verb",
+       "de": "geben",
+       "en": "to give (Präteritum: gab)",
+       "present3": "gibt",
+       "perfekt": "hat gegeben",
+       "separable": false,
+       "irregular": true,
+       "exDe": "Es gab ein Problem.",
+       "exEn": "There was a problem.",
+       "id": "w-geben-to-give-prateri"
+      },
+      {
+       "type": "verb",
+       "de": "finden",
+       "en": "to find (Präteritum: fand)",
+       "present3": "findet",
+       "perfekt": "hat gefunden",
+       "separable": false,
+       "irregular": true,
+       "exDe": "Ich fand den Fehler.",
+       "exEn": "I found the mistake.",
+       "id": "w-finden-to-find-prateri"
+      },
+      {
+       "type": "verb",
+       "de": "denken",
+       "en": "to think (Präteritum: dachte)",
+       "present3": "denkt",
+       "perfekt": "hat gedacht",
+       "separable": false,
+       "irregular": true,
+       "exDe": "Ich dachte, du bist im Urlaub.",
+       "exEn": "I thought you were on holiday.",
+       "id": "w-denken-to-think-prater"
+      },
+      {
+       "type": "verb",
+       "de": "wissen",
+       "en": "to know (Präteritum: wusste)",
+       "present3": "weiß",
+       "perfekt": "hat gewusst",
+       "separable": false,
+       "irregular": true,
+       "exDe": "Das wusste ich nicht.",
+       "exEn": "I didn't know that.",
+       "id": "w-wissen-to-know-prateri"
+      },
+      {
+       "type": "verb",
+       "de": "stehen",
+       "en": "to stand (Präteritum: stand)",
+       "present3": "steht",
+       "perfekt": "hat gestanden",
+       "separable": false,
+       "irregular": true,
+       "exDe": "Er stand vor der Tür.",
+       "exEn": "He was standing at the door.",
+       "id": "w-stehen-to-stand-prater"
+      },
+      {
+       "type": "noun",
+       "article": "der",
+       "de": "der Fehler",
+       "noun": "Fehler",
+       "plural": "die Fehler",
+       "en": "mistake / error",
+       "exDe": "Das war mein Fehler.",
+       "exEn": "That was my mistake.",
+       "id": "w-der-fehler-mistake"
+      },
+      {
+       "type": "noun",
+       "article": "die",
+       "de": "die Geschichte",
+       "noun": "Geschichte",
+       "plural": "die Geschichten",
+       "en": "story / history",
+       "exDe": "Das ist eine lange Geschichte.",
+       "exEn": "That's a long story.",
+       "id": "w-die-geschichte-story"
+      }
+     ],
+     "drills": [
+      {
+       "kind": "gap",
+       "q": "Gestern ___ es ein Problem. (geben)",
+       "answers": [
+        "gab"
+       ],
+       "en": "There was a problem yesterday.",
+       "why": "geben → gab.",
+       "id": "a2-u5-l1-d1"
+      },
+      {
+       "kind": "gap",
+       "q": "Er ___ um 8 Uhr ins Büro. (kommen)",
+       "answers": [
+        "kam"
+       ],
+       "en": "He came into the office at 8.",
+       "why": "kommen → kam (no ending for ich/er).",
+       "id": "a2-u5-l1-d2"
+      },
+      {
+       "kind": "gap",
+       "q": "Ich ___ in Italien. (wohnen, Präteritum)",
+       "answers": [
+        "wohnte"
+       ],
+       "en": "I lived in Italy.",
+       "why": "Regular verbs: stem + -te.",
+       "id": "a2-u5-l1-d3"
+      },
+      {
+       "kind": "gap",
+       "q": "Wir ___ lange. (arbeiten, Präteritum)",
+       "answers": [
+        "arbeiteten"
+       ],
+       "en": "We worked for a long time.",
+       "why": "Stem ends in -t → -ete-: arbeiteten.",
+       "id": "a2-u5-l1-d4"
+      },
+      {
+       "kind": "gap",
+       "q": "Das ___ ich nicht. (wissen, Präteritum)",
+       "answers": [
+        "wusste"
+       ],
+       "en": "I didn't know that.",
+       "why": "wissen → wusste (mixed verb).",
+       "id": "a2-u5-l1-d5"
+      },
+      {
+       "kind": "gap",
+       "q": "Du ___ mich an. (rufen → anrufen, Präteritum)",
+       "answers": [
+        "riefst"
+       ],
+       "en": "You called me.",
+       "why": "anrufen → rief an; du riefst.",
+       "id": "a2-u5-l1-d6"
+      },
+      {
+       "kind": "spot",
+       "wrong": "Er gehte nach Hause.",
+       "answer": "Er ging nach Hause.",
+       "why": "gehen is irregular: ging.",
+       "id": "a2-u5-l1-d7"
+      },
+      {
+       "kind": "mc",
+       "q": "Where is Präteritum mostly used?",
+       "answer": "in writing and with sein/haben/modal verbs in speech",
+       "options": [
+        "only in speech",
+        "only in questions"
+       ],
+       "why": "In speech, Germans use Perfekt – except war, hatte and modals.",
+       "id": "a2-u5-l1-d8"
+      }
+     ]
+    },
+    {
+     "id": "a2-u5-l2",
+     "title": "When: als or wenn?",
+     "grammar": "g-als-wenn",
+     "source": "Aber Hallo! A2: 6.3 · Wortschatz & Grammatik A2 (Temporale Nebensätze)",
+     "words": [
+      {
+       "type": "conjunction",
+       "de": "als",
+       "en": "when (one time in the past)",
+       "exDe": "Als ich nach Deutschland kam, sprach ich kein Deutsch.",
+       "exEn": "When I came to Germany, I spoke no German.",
+       "id": "w-als-when-one-time-i"
+      },
+      {
+       "type": "conjunction",
+       "de": "bevor",
+       "en": "before (verb at the end)",
+       "exDe": "Bevor ich gehe, schreibe ich die E-Mail.",
+       "exEn": "Before I leave, I'll write the email.",
+       "id": "w-bevor-before-verb-at-"
+      },
+      {
+       "type": "conjunction",
+       "de": "nachdem",
+       "en": "after (verb at the end)",
+       "exDe": "Nachdem ich gegessen hatte, ging ich spazieren.",
+       "exEn": "After I had eaten, I went for a walk.",
+       "id": "w-nachdem-after-verb-at-t"
+      },
+      {
+       "type": "conjunction",
+       "de": "während",
+       "en": "while / during",
+       "exDe": "Während ich arbeite, höre ich Musik.",
+       "exEn": "While I work I listen to music.",
+       "id": "w-wahrend-while"
+      },
+      {
+       "type": "conjunction",
+       "de": "seitdem",
+       "en": "since (then)",
+       "exDe": "Seitdem ich hier wohne, lerne ich Deutsch.",
+       "exEn": "Since I've lived here I've been learning German.",
+       "id": "w-seitdem-since-then"
+      },
+      {
+       "type": "conjunction",
+       "de": "bis",
+       "en": "until",
+       "exDe": "Ich warte, bis du kommst.",
+       "exEn": "I'll wait until you come.",
+       "id": "w-bis-until"
+      },
+      {
+       "type": "noun",
+       "article": "die",
+       "de": "die Kindheit",
+       "noun": "Kindheit",
+       "plural": "",
+       "en": "childhood",
+       "exDe": "In meiner Kindheit lebte ich in Rom.",
+       "exEn": "In my childhood I lived in Rome.",
+       "id": "w-die-kindheit-childhood"
+      },
+      {
+       "type": "noun",
+       "article": "der",
+       "de": "der Umzug",
+       "noun": "Umzug",
+       "plural": "die Umzüge",
+       "en": "move (house)",
+       "exDe": "Der Umzug war anstrengend.",
+       "exEn": "The move was exhausting.",
+       "id": "w-der-umzug-move-house"
+      },
+      {
+       "type": "adjective",
+       "de": "anstrengend",
+       "en": "tiring / exhausting",
+       "exDe": "Die Woche war anstrengend.",
+       "exEn": "The week was exhausting.",
+       "id": "w-anstrengend-tiring"
+      },
+      {
+       "type": "adverb",
+       "de": "damals",
+       "en": "back then / at that time",
+       "exDe": "Damals wohnte ich in Italien.",
+       "exEn": "Back then I lived in Italy.",
+       "id": "w-damals-back-then"
+      }
+     ],
+     "drills": [
+      {
+       "kind": "gap",
+       "q": "___ ich ein Kind war, wohnte ich in Rom.",
+       "answers": [
+        "Als"
+       ],
+       "en": "When I was a child, I lived in Rome.",
+       "why": "One event/period in the past → als.",
+       "id": "a2-u5-l2-d1"
+      },
+      {
+       "kind": "gap",
+       "q": "Immer ___ ich in Rom bin, esse ich Pizza.",
+       "answers": [
+        "wenn"
+       ],
+       "en": "Whenever I'm in Rome I eat pizza.",
+       "why": "Repeated (immer/jedes Mal) → wenn.",
+       "id": "a2-u5-l2-d2"
+      },
+      {
+       "kind": "gap",
+       "q": "___ ich gestern nach Hause kam, war niemand da.",
+       "answers": [
+        "Als"
+       ],
+       "en": "When I came home yesterday, nobody was there.",
+       "why": "One time in the past → als.",
+       "id": "a2-u5-l2-d3"
+      },
+      {
+       "kind": "gap",
+       "q": "Nachdem er gegessen ___, ging er ins Büro. (haben)",
+       "answers": [
+        "hatte"
+       ],
+       "en": "After he had eaten, he went to the office.",
+       "why": "nachdem + Plusquamperfekt (hatte/war + participle).",
+       "id": "a2-u5-l2-d4"
+      },
+      {
+       "kind": "gap",
+       "q": "Ich warte, ___ du fertig bist.",
+       "answers": [
+        "bis"
+       ],
+       "en": "I'll wait until you're finished.",
+       "why": "bis = until.",
+       "id": "a2-u5-l2-d5"
+      },
+      {
+       "kind": "spot",
+       "wrong": "Wenn ich 2025 nach Dortmund kam, war alles neu.",
+       "answer": "Als ich 2025 nach Dortmund kam, war alles neu.",
+       "why": "One-time event in the past → als.",
+       "id": "a2-u5-l2-d6"
+      },
+      {
+       "kind": "mc",
+       "q": "\"Every time I called…\" (past, repeated)",
+       "answer": "Jedes Mal, wenn ich anrief, …",
+       "options": [
+        "Jedes Mal, als ich anrief, …",
+        "Jedes Mal, ob ich anrief, …"
+       ],
+       "why": "Repeated in the past → wenn.",
+       "id": "a2-u5-l2-d7"
+      },
+      {
+       "kind": "order",
+       "answer": "Bevor ich nach Hause gehe, schicke ich den Bericht.",
+       "en": "Before I go home, I'll send the report.",
+       "why": "Subordinate clause first → main clause starts with the verb.",
+       "alts": [],
+       "id": "a2-u5-l2-d8"
+      }
+     ]
+    },
+    {
+     "id": "a2-u5-l3",
+     "title": "Genitive and n-nouns",
+     "grammar": "g-genitive",
+     "source": "Aber Hallo! A2: 2.1, 2.2 · Wortschatz & Grammatik A2 (Genitiv, n-Deklination)",
+     "words": [
+      {
+       "type": "preposition",
+       "de": "wegen",
+       "en": "because of",
+       "exDe": "Wegen des Staus komme ich später.",
+       "exEn": "Because of the traffic jam I'm coming later.",
+       "case": "Genitiv",
+       "id": "w-wegen-because-of"
+      },
+      {
+       "type": "preposition",
+       "de": "trotz",
+       "en": "despite / in spite of",
+       "exDe": "Trotz des Regens gehen wir spazieren.",
+       "exEn": "Despite the rain we're going for a walk.",
+       "case": "Genitiv",
+       "id": "w-trotz-despite"
+      },
+      {
+       "type": "preposition",
+       "de": "während",
+       "en": "during",
+       "exDe": "Während der Besprechung bitte keine Handys.",
+       "exEn": "No phones during the meeting, please.",
+       "case": "Genitiv",
+       "id": "w-wahrend-during"
+      },
+      {
+       "type": "preposition",
+       "de": "innerhalb",
+       "en": "within",
+       "exDe": "Bitte zahlen Sie innerhalb einer Woche.",
+       "exEn": "Please pay within one week.",
+       "case": "Genitiv",
+       "id": "w-innerhalb-within"
+      },
+      {
+       "type": "noun",
+       "article": "der",
+       "de": "der Herr",
+       "noun": "Herr",
+       "plural": "die Herren",
+       "en": "gentleman / Mr",
+       "exDe": "Ich habe mit Herrn Weber gesprochen.",
+       "exEn": "I spoke to Mr Weber.",
+       "id": "w-der-herr-gentleman"
+      },
+      {
+       "type": "noun",
+       "article": "der",
+       "de": "der Mensch",
+       "noun": "Mensch",
+       "plural": "die Menschen",
+       "en": "person / human",
+       "exDe": "Ich kenne den Menschen nicht.",
+       "exEn": "I don't know the person.",
+       "id": "w-der-mensch-person"
+      },
+      {
+       "type": "noun",
+       "article": "der",
+       "de": "der Nachbar",
+       "noun": "Nachbar",
+       "plural": "die Nachbarn",
+       "en": "neighbour",
+       "exDe": "Ich helfe dem Nachbarn.",
+       "exEn": "I help the neighbour.",
+       "id": "w-der-nachbar-neighbour"
+      },
+      {
+       "type": "noun",
+       "article": "der",
+       "de": "der Praktikant",
+       "noun": "Praktikant",
+       "plural": "die Praktikanten",
+       "en": "intern",
+       "exDe": "Wir haben einen neuen Praktikanten.",
+       "exEn": "We have a new intern.",
+       "id": "w-der-praktikant-intern"
+      },
+      {
+       "type": "noun",
+       "article": "der",
+       "de": "der Name",
+       "noun": "Name",
+       "plural": "die Namen",
+       "en": "name",
+       "exDe": "Wie ist der Name des Kunden?",
+       "exEn": "What's the customer's name?",
+       "id": "w-der-name-name"
+      },
+      {
+       "type": "noun",
+       "article": "das",
+       "de": "das Ende",
+       "noun": "Ende",
+       "plural": "die Enden",
+       "en": "end",
+       "exDe": "Am Ende des Monats ist Abschluss.",
+       "exEn": "At the end of the month is closing.",
+       "id": "w-das-ende-end"
+      }
+     ],
+     "drills": [
+      {
+       "kind": "gap",
+       "q": "Das ist das Büro ___ Chefs. (of the)",
+       "answers": [
+        "des"
+       ],
+       "en": "That's the boss's office.",
+       "why": "Genitive masculine/neuter: des + noun -(e)s.",
+       "id": "a2-u5-l3-d1"
+      },
+      {
+       "kind": "gap",
+       "q": "Das ist das Auto ___ Kollegin. (of the)",
+       "answers": [
+        "der"
+       ],
+       "en": "That's the colleague's car.",
+       "why": "Genitive feminine: der.",
+       "id": "a2-u5-l3-d2"
+      },
+      {
+       "kind": "gap",
+       "q": "___ des Wetters bleiben wir zu Hause. (because of)",
+       "answers": [
+        "Wegen"
+       ],
+       "en": "Because of the weather we're staying home.",
+       "why": "wegen + genitive.",
+       "id": "a2-u5-l3-d3"
+      },
+      {
+       "kind": "gap",
+       "q": "Ich spreche mit dem Kunde___.",
+       "answers": [
+        "n"
+       ],
+       "en": "I'm talking to the customer.",
+       "why": "n-nouns (der Kunde) take -n in every case except the nominative singular.",
+       "id": "a2-u5-l3-d4"
+      },
+      {
+       "kind": "gap",
+       "q": "Kennst du den Praktikant___?",
+       "answers": [
+        "en"
+       ],
+       "en": "Do you know the intern?",
+       "why": "n-declension: -ant, -ent, -ist → -en.",
+       "id": "a2-u5-l3-d5"
+      },
+      {
+       "kind": "gap",
+       "q": "Ich habe mit Herr___ Weber telefoniert.",
+       "answers": [
+        "n"
+       ],
+       "en": "I phoned Mr Weber.",
+       "why": "Herr is an n-noun: Herrn.",
+       "id": "a2-u5-l3-d6"
+      },
+      {
+       "kind": "spot",
+       "wrong": "Ich habe den Kollege gefragt.",
+       "answer": "Ich habe den Kollegen gefragt.",
+       "why": "Kollege is an n-noun → accusative den Kollegen.",
+       "id": "a2-u5-l3-d7"
+      },
+      {
+       "kind": "mc",
+       "q": "\"am Ende ___ Monats\"",
+       "answer": "des",
+       "options": [
+        "dem",
+        "der"
+       ],
+       "why": "der Monat → genitive: des Monats.",
+       "id": "a2-u5-l3-d8"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a2-u6",
+   "title": "Office and bureaucracy",
+   "goal": "Handle official matters and describe processes",
+   "lessons": [
+    {
+     "id": "a2-u6-l1",
+     "title": "Infinitive with zu",
+     "grammar": "g-zu-inf",
+     "source": "Wortschatz & Grammatik A2 (Infinitiv mit zu) · Aber Hallo! B1 (zu + Infinitiv)",
+     "words": [
+      {
+       "type": "phrase",
+       "de": "Ich habe keine Zeit, … zu …",
+       "en": "I have no time to …",
+       "exDe": "Ich habe keine Zeit, den Bericht zu lesen.",
+       "exEn": "I have no time to read the report.",
+       "id": "w-ich-habe-keine-zeit-zu-i-have-no-time-"
+      },
+      {
+       "type": "phrase",
+       "de": "Es ist wichtig, … zu …",
+       "en": "it is important to …",
+       "exDe": "Es ist wichtig, pünktlich zu sein.",
+       "exEn": "It's important to be on time.",
+       "id": "w-es-ist-wichtig-zu-it-is-important"
+      },
+      {
+       "type": "phrase",
+       "de": "Ich habe vor, … zu …",
+       "en": "I plan to …",
+       "exDe": "Ich habe vor, einen Kurs zu machen.",
+       "exEn": "I plan to do a course.",
+       "id": "w-ich-habe-vor-zu-i-plan-to"
+      },
+      {
+       "type": "verb",
+       "de": "beginnen",
+       "en": "to begin",
+       "present3": "beginnt",
+       "perfekt": "hat begonnen",
+       "separable": false,
+       "irregular": true,
+       "exDe": "Ich beginne, Deutsch zu verstehen.",
+       "exEn": "I'm beginning to understand German.",
+       "id": "w-beginnen-to-begin"
+      },
+      {
+       "type": "verb",
+       "de": "vergessen",
+       "en": "to forget",
+       "present3": "vergisst",
+       "perfekt": "hat vergessen",
+       "separable": false,
+       "irregular": true,
+       "exDe": "Vergiss nicht, die Tür abzuschließen.",
+       "exEn": "Don't forget to lock the door.",
+       "id": "w-vergessen-to-forget-2"
+      },
+      {
+       "type": "verb",
+       "de": "versprechen",
+       "en": "to promise",
+       "present3": "verspricht",
+       "perfekt": "hat versprochen",
+       "separable": false,
+       "irregular": true,
+       "exDe": "Ich verspreche, pünktlich zu sein.",
+       "exEn": "I promise to be on time.",
+       "id": "w-versprechen-to-promise"
+      },
+      {
+       "type": "verb",
+       "de": "abschließen",
+       "en": "to lock / to complete",
+       "present3": "schließt ab",
+       "perfekt": "hat abgeschlossen",
+       "separable": true,
+       "irregular": true,
+       "exDe": "Bitte schließ die Tür ab.",
+       "exEn": "Please lock the door.",
+       "id": "w-abschliessen-to-lock"
+      },
+      {
+       "type": "verb",
+       "de": "aufhören",
+       "en": "to stop",
+       "present3": "hört auf",
+       "perfekt": "hat aufgehört",
+       "separable": true,
+       "irregular": false,
+       "exDe": "Er hat aufgehört zu rauchen.",
+       "exEn": "He has stopped smoking.",
+       "id": "w-aufhoren-to-stop"
+      },
+      {
+       "type": "noun",
+       "article": "die",
+       "de": "die Lust",
+       "noun": "Lust",
+       "plural": "",
+       "en": "desire / feeling like",
+       "exDe": "Ich habe Lust, ins Kino zu gehen.",
+       "exEn": "I feel like going to the cinema.",
+       "id": "w-die-lust-desire"
+      },
+      {
+       "type": "noun",
+       "article": "die",
+       "de": "die Möglichkeit",
+       "noun": "Möglichkeit",
+       "plural": "die Möglichkeiten",
+       "en": "possibility / option",
+       "exDe": "Es gibt die Möglichkeit, im Homeoffice zu arbeiten.",
+       "exEn": "It's possible to work from home.",
+       "id": "w-die-moglichkeit-possibility"
+      }
+     ],
+     "drills": [
+      {
+       "kind": "gap",
+       "q": "Ich habe keine Lust, heute ___ kochen.",
+       "answers": [
+        "zu"
+       ],
+       "en": "I don't feel like cooking today.",
+       "why": "After expressions like \"Lust haben\": zu + infinitive.",
+       "id": "a2-u6-l1-d1"
+      },
+      {
+       "kind": "gap",
+       "q": "Vergiss nicht, die Tür ___. (abschließen)",
+       "answers": [
+        "abzuschließen"
+       ],
+       "en": "Don't forget to lock the door.",
+       "why": "Separable verbs: zu goes between prefix and verb.",
+       "id": "a2-u6-l1-d2"
+      },
+      {
+       "kind": "gap",
+       "q": "Es ist wichtig, die Frist ___ beachten.",
+       "answers": [
+        "zu"
+       ],
+       "en": "It's important to meet the deadline.",
+       "why": "Es ist + adjective + zu + infinitive.",
+       "id": "a2-u6-l1-d3"
+      },
+      {
+       "kind": "mc",
+       "q": "\"I have to work.\"",
+       "answer": "Ich muss arbeiten.",
+       "options": [
+        "Ich muss zu arbeiten.",
+        "Ich zu muss arbeiten."
+       ],
+       "why": "Modal verbs never take zu.",
+       "id": "a2-u6-l1-d4"
+      },
+      {
+       "kind": "gap",
+       "q": "Ich habe vor, mehr Sport ___ machen.",
+       "answers": [
+        "zu"
+       ],
+       "en": "I plan to do more sport.",
+       "why": "vorhaben + zu + infinitive.",
+       "id": "a2-u6-l1-d5"
+      },
+      {
+       "kind": "spot",
+       "wrong": "Ich kann gut zu kochen.",
+       "answer": "Ich kann gut kochen.",
+       "why": "No zu after modal verbs.",
+       "id": "a2-u6-l1-d6"
+      },
+      {
+       "kind": "spot",
+       "wrong": "Er hat vergessen, mich zu anrufen.",
+       "answer": "Er hat vergessen, mich anzurufen.",
+       "why": "Separable: an-zu-rufen.",
+       "id": "a2-u6-l1-d7"
+      },
+      {
+       "kind": "mc",
+       "q": "\"to get up\" with zu",
+       "answer": "aufzustehen",
+       "options": [
+        "zu aufstehen",
+        "aufstehenzu"
+       ],
+       "why": "Separable: auf-zu-stehen.",
+       "id": "a2-u6-l1-d8"
+      }
+     ]
+    },
+    {
+     "id": "a2-u6-l2",
+     "title": "In order to: um … zu / damit",
+     "grammar": "g-um-zu",
+     "source": "Aber Hallo! A2: 7.1 · Wortschatz & Grammatik A2 (Finalsätze)",
+     "words": [
+      {
+       "type": "conjunction",
+       "de": "um … zu",
+       "en": "in order to (same subject)",
+       "exDe": "Ich lerne Deutsch, um besser zu arbeiten.",
+       "exEn": "I'm learning German in order to work better.",
+       "id": "w-um-zu-in-order-to-sam"
+      },
+      {
+       "type": "conjunction",
+       "de": "damit",
+       "en": "so that (different subject possible)",
+       "exDe": "Ich erkläre es langsam, damit du es verstehst.",
+       "exEn": "I explain it slowly so that you understand.",
+       "id": "w-damit-so-that-differe"
+      },
+      {
+       "type": "noun",
+       "article": "das",
+       "de": "das Ziel",
+       "noun": "Ziel",
+       "plural": "die Ziele",
+       "en": "goal / aim",
+       "exDe": "Mein Ziel ist B1.",
+       "exEn": "My goal is B1.",
+       "id": "w-das-ziel-goal"
+      },
+      {
+       "type": "noun",
+       "article": "die",
+       "de": "die Prüfung",
+       "noun": "Prüfung",
+       "plural": "die Prüfungen",
+       "en": "exam",
+       "exDe": "Ich lerne für die Prüfung.",
+       "exEn": "I'm studying for the exam.",
+       "id": "w-die-prufung-exam"
+      },
+      {
+       "type": "noun",
+       "article": "die",
+       "de": "die Weiterbildung",
+       "noun": "Weiterbildung",
+       "plural": "die Weiterbildungen",
+       "en": "further training",
+       "exDe": "Ich mache eine Weiterbildung.",
+       "exEn": "I'm doing further training.",
+       "id": "w-die-weiterbildung-further-trainin"
+      },
+      {
+       "type": "verb",
+       "de": "bestehen",
+       "en": "to pass (an exam)",
+       "present3": "besteht",
+       "perfekt": "hat bestanden",
+       "separable": false,
+       "irregular": true,
+       "exDe": "Ich habe die Prüfung bestanden.",
+       "exEn": "I passed the exam.",
+       "id": "w-bestehen-to-pass-an-exam"
+      },
+      {
+       "type": "verb",
+       "de": "sparen",
+       "en": "to save (money, time)",
+       "present3": "spart",
+       "perfekt": "hat gespart",
+       "separable": false,
+       "irregular": false,
+       "exDe": "Wir sparen Geld.",
+       "exEn": "We save money.",
+       "id": "w-sparen-to-save-money-t"
+      },
+      {
+       "type": "verb",
+       "de": "sich verbessern",
+       "en": "to improve",
+       "present3": "verbessert sich",
+       "perfekt": "hat sich verbessert",
+       "separable": false,
+       "irregular": false,
+       "exDe": "Mein Deutsch hat sich verbessert.",
+       "exEn": "My German has improved.",
+       "id": "w-sich-verbessern-to-improve"
+      },
+      {
+       "type": "verb",
+       "de": "erreichen",
+       "en": "to reach / to achieve",
+       "present3": "erreicht",
+       "perfekt": "hat erreicht",
+       "separable": false,
+       "irregular": false,
+       "exDe": "Wir haben das Ziel erreicht.",
+       "exEn": "We reached the goal.",
+       "id": "w-erreichen-to-reach"
+      },
+      {
+       "type": "adjective",
+       "de": "fließend",
+       "en": "fluent",
+       "exDe": "Sie spricht fließend Deutsch.",
+       "exEn": "She speaks German fluently.",
+       "id": "w-fliessend-fluent"
+      }
+     ],
+     "drills": [
+      {
+       "kind": "gap",
+       "q": "Ich lerne viel, ___ die Prüfung zu bestehen.",
+       "answers": [
+        "um"
+       ],
+       "en": "I study a lot in order to pass the exam.",
+       "why": "Same subject → um … zu.",
+       "id": "a2-u6-l2-d1"
+      },
+      {
+       "kind": "gap",
+       "q": "Ich spreche langsam, ___ alle mich verstehen.",
+       "answers": [
+        "damit"
+       ],
+       "en": "I speak slowly so that everyone understands me.",
+       "why": "Different subjects (ich / alle) → damit.",
+       "id": "a2-u6-l2-d2"
+      },
+      {
+       "kind": "gap",
+       "q": "Wir fahren mit dem Zug, um Geld zu ___. (sparen)",
+       "answers": [
+        "sparen"
+       ],
+       "en": "We take the train to save money.",
+       "why": "um … zu + infinitive at the end.",
+       "id": "a2-u6-l2-d3"
+      },
+      {
+       "kind": "order",
+       "answer": "Ich mache einen Kurs, um mein Deutsch zu verbessern.",
+       "en": "I'm doing a course to improve my German.",
+       "why": "um at the start, zu + infinitive at the end.",
+       "alts": [],
+       "id": "a2-u6-l2-d4"
+      },
+      {
+       "kind": "order",
+       "answer": "Ich schicke dir die Datei, damit du sie prüfen kannst.",
+       "en": "I'll send you the file so that you can check it.",
+       "why": "damit-clause: verb at the end.",
+       "alts": [],
+       "id": "a2-u6-l2-d5"
+      },
+      {
+       "kind": "spot",
+       "wrong": "Ich lerne, für die Prüfung zu bestehen.",
+       "answer": "Ich lerne, um die Prüfung zu bestehen.",
+       "why": "Purpose with a verb → um … zu (not \"für\").",
+       "id": "a2-u6-l2-d6"
+      },
+      {
+       "kind": "mc",
+       "q": "\"Ich arbeite viel, ___ meine Kinder studieren können.\"",
+       "answer": "damit",
+       "options": [
+        "um",
+        "dass zu"
+       ],
+       "why": "Different subject (meine Kinder) → damit.",
+       "id": "a2-u6-l2-d7"
+      },
+      {
+       "kind": "gap",
+       "q": "Wozu lernst du Deutsch? – ___ in Deutschland zu arbeiten.",
+       "answers": [
+        "Um"
+       ],
+       "en": "Why are you learning German? – To work in Germany.",
+       "why": "Answer to \"wozu?\" → um … zu.",
+       "id": "a2-u6-l2-d8"
+      }
+     ]
+    },
+    {
+     "id": "a2-u6-l3",
+     "title": "Describing processes: the passive",
+     "grammar": "g-passive",
+     "source": "Wortschatz & Grammatik A2 (Passiv) · Aber Hallo! B1 (Passiv)",
+     "words": [
+      {
+       "type": "verb",
+       "de": "produzieren",
+       "en": "to produce",
+       "present3": "produziert",
+       "perfekt": "hat produziert",
+       "separable": false,
+       "irregular": false,
+       "exDe": "Hier werden Verschlüsse produziert.",
+       "exEn": "Closures are produced here.",
+       "id": "w-produzieren-to-produce"
+      },
+      {
+       "type": "verb",
+       "de": "liefern",
+       "en": "to deliver",
+       "present3": "liefert",
+       "perfekt": "hat geliefert",
+       "separable": false,
+       "irregular": false,
+       "exDe": "Die Ware wird morgen geliefert.",
+       "exEn": "The goods will be delivered tomorrow.",
+       "id": "w-liefern-to-deliver"
+      },
+      {
+       "type": "verb",
+       "de": "prüfen",
+       "en": "to check / to examine",
+       "present3": "prüft",
+       "perfekt": "hat geprüft",
+       "separable": false,
+       "irregular": false,
+       "exDe": "Die Rechnung wird geprüft.",
+       "exEn": "The invoice is being checked.",
+       "id": "w-prufen-to-check"
+      },
+      {
+       "type": "verb",
+       "de": "reparieren",
+       "en": "to repair",
+       "present3": "repariert",
+       "perfekt": "hat repariert",
+       "separable": false,
+       "irregular": false,
+       "exDe": "Die Maschine wird repariert.",
+       "exEn": "The machine is being repaired.",
+       "id": "w-reparieren-to-repair"
+      },
+      {
+       "type": "verb",
+       "de": "erledigen",
+       "en": "to take care of / to get done",
+       "present3": "erledigt",
+       "perfekt": "hat erledigt",
+       "separable": false,
+       "irregular": false,
+       "exDe": "Das wird heute erledigt.",
+       "exEn": "That will be done today.",
+       "id": "w-erledigen-to-take-care-of"
+      },
+      {
+       "type": "verb",
+       "de": "genehmigen",
+       "en": "to approve",
+       "present3": "genehmigt",
+       "perfekt": "hat genehmigt",
+       "separable": false,
+       "irregular": false,
+       "exDe": "Der Antrag wird genehmigt.",
+       "exEn": "The application is approved.",
+       "id": "w-genehmigen-to-approve"
+      },
+      {
+       "type": "noun",
+       "article": "die",
+       "de": "die Ware",
+       "noun": "Ware",
+       "plural": "die Waren",
+       "en": "goods / merchandise",
+       "exDe": "Die Ware ist angekommen.",
+       "exEn": "The goods have arrived.",
+       "id": "w-die-ware-goods"
+      },
+      {
+       "type": "noun",
+       "article": "die",
+       "de": "die Maschine",
+       "noun": "Maschine",
+       "plural": "die Maschinen",
+       "en": "machine",
+       "exDe": "Die Maschine steht still.",
+       "exEn": "The machine has stopped.",
+       "id": "w-die-maschine-machine"
+      },
+      {
+       "type": "noun",
+       "article": "der",
+       "de": "der Antrag",
+       "noun": "Antrag",
+       "plural": "die Anträge",
+       "en": "application (form) / request",
+       "exDe": "Ich stelle einen Antrag.",
+       "exEn": "I'm submitting an application.",
+       "id": "w-der-antrag-application-for"
+      },
+      {
+       "type": "noun",
+       "article": "die",
+       "de": "die Lieferung",
+       "noun": "Lieferung",
+       "plural": "die Lieferungen",
+       "en": "delivery",
+       "exDe": "Die Lieferung kommt am Montag.",
+       "exEn": "The delivery arrives on Monday.",
+       "id": "w-die-lieferung-delivery"
+      }
+     ],
+     "drills": [
+      {
+       "kind": "gap",
+       "q": "Die Rechnung ___ heute geprüft. (werden)",
+       "answers": [
+        "wird"
+       ],
+       "en": "The invoice is being checked today.",
+       "why": "Passive: werden + participle at the end.",
+       "id": "a2-u6-l3-d1"
+      },
+      {
+       "kind": "gap",
+       "q": "Die Maschinen ___ repariert. (werden)",
+       "answers": [
+        "werden"
+       ],
+       "en": "The machines are being repaired.",
+       "why": "Plural → werden.",
+       "id": "a2-u6-l3-d2"
+      },
+      {
+       "kind": "gap",
+       "q": "Die Ware wird morgen ___. (liefern)",
+       "answers": [
+        "geliefert"
+       ],
+       "en": "The goods will be delivered tomorrow.",
+       "why": "Participle at the end.",
+       "id": "a2-u6-l3-d3"
+      },
+      {
+       "kind": "gap",
+       "q": "Der Antrag wurde gestern ___. (genehmigen)",
+       "answers": [
+        "genehmigt"
+       ],
+       "en": "The application was approved yesterday.",
+       "why": "Past passive: wurde + participle. -igen verbs → genehmigt.",
+       "id": "a2-u6-l3-d4"
+      },
+      {
+       "kind": "order",
+       "answer": "In Dortmund werden Verschlüsse produziert.",
+       "en": "Closures are produced in Dortmund.",
+       "why": "werden in position 2, participle last.",
+       "alts": [
+        "Verschlüsse werden in Dortmund produziert."
+       ],
+       "id": "a2-u6-l3-d5"
+      },
+      {
+       "kind": "spot",
+       "wrong": "Die Ware ist morgen geliefert.",
+       "answer": "Die Ware wird morgen geliefert.",
+       "why": "The process passive uses werden, not sein.",
+       "id": "a2-u6-l3-d6"
+      },
+      {
+       "kind": "mc",
+       "q": "\"The report is being written by the intern.\"",
+       "answer": "Der Bericht wird vom Praktikanten geschrieben.",
+       "options": [
+        "Der Bericht schreibt vom Praktikanten.",
+        "Der Bericht wird von dem Praktikant geschreibt."
+       ],
+       "why": "werden + participle; agent with von + dative.",
+       "id": "a2-u6-l3-d7"
+      },
+      {
+       "kind": "gap",
+       "q": "Die E-Mail ___ gestern geschickt. (Präteritum of werden)",
+       "answers": [
+        "wurde"
+       ],
+       "en": "The email was sent yesterday.",
+       "why": "Past: wurde.",
+       "id": "a2-u6-l3-d8"
+      }
+     ]
+    },
+    {
+     "id": "a2-u6-l4",
+     "title": "Relative clauses",
+     "grammar": "g-relative",
+     "source": "Aber Hallo! A2: 6.2 · Wortschatz & Grammatik A2 (Relativsätze)",
+     "words": [
+      {
+       "type": "noun",
+       "article": "der",
+       "de": "der Lieferant",
+       "noun": "Lieferant",
+       "plural": "die Lieferanten",
+       "en": "supplier",
+       "exDe": "Der Lieferant, der uns beliefert, ist zuverlässig.",
+       "exEn": "The supplier who delivers to us is reliable.",
+       "id": "w-der-lieferant-supplier"
+      },
+      {
+       "type": "noun",
+       "article": "der",
+       "de": "der Kunde",
+       "noun": "Kunde",
+       "plural": "die Kunden",
+       "en": "customer",
+       "exDe": "Das ist der Kunde, den ich gestern getroffen habe.",
+       "exEn": "That's the customer I met yesterday.",
+       "id": "w-der-kunde-customer"
+      },
+      {
+       "type": "noun",
+       "article": "die",
+       "de": "die Kollegin",
+       "noun": "Kollegin",
+       "plural": "die Kolleginnen",
+       "en": "colleague (female)",
+       "exDe": "Die Kollegin, der ich geholfen habe, ist neu.",
+       "exEn": "The colleague I helped is new.",
+       "id": "w-die-kollegin-colleague-femal"
+      },
+      {
+       "type": "noun",
+       "article": "das",
+       "de": "das Team",
+       "noun": "Team",
+       "plural": "die Teams",
+       "en": "team",
+       "exDe": "Das Team, mit dem ich arbeite, ist super.",
+       "exEn": "The team I work with is great.",
+       "id": "w-das-team-team"
+      },
+      {
+       "type": "noun",
+       "article": "der",
+       "de": "der Standort",
+       "noun": "Standort",
+       "plural": "die Standorte",
+       "en": "site / location",
+       "exDe": "Der Standort, an dem ich arbeite, ist in Menden.",
+       "exEn": "The site where I work is in Menden.",
+       "id": "w-der-standort-site"
+      },
+      {
+       "type": "noun",
+       "article": "die",
+       "de": "die Lösung",
+       "noun": "Lösung",
+       "plural": "die Lösungen",
+       "en": "solution",
+       "exDe": "Das ist eine Lösung, die funktioniert.",
+       "exEn": "That's a solution that works.",
+       "id": "w-die-losung-solution"
+      },
+      {
+       "type": "adjective",
+       "de": "zuverlässig",
+       "en": "reliable",
+       "exDe": "Er ist sehr zuverlässig.",
+       "exEn": "He's very reliable.",
+       "id": "w-zuverlassig-reliable"
+      },
+      {
+       "type": "adjective",
+       "de": "verantwortlich",
+       "en": "responsible",
+       "exDe": "Wer ist dafür verantwortlich?",
+       "exEn": "Who is responsible for that?",
+       "id": "w-verantwortlich-responsible"
+      },
+      {
+       "type": "pronoun",
+       "de": "der / die / das",
+       "en": "who / which / that (relative pronoun)",
+       "exDe": "Der Mann, der dort steht, ist mein Chef.",
+       "exEn": "The man who's standing there is my boss.",
+       "id": "w-der-die-das-who"
+      }
+     ],
+     "drills": [
+      {
+       "kind": "gap",
+       "q": "Das ist der Kollege, ___ aus Italien kommt.",
+       "answers": [
+        "der"
+       ],
+       "en": "That's the colleague who comes from Italy.",
+       "why": "Subject of the clause, masculine → der.",
+       "id": "a2-u6-l4-d1"
+      },
+      {
+       "kind": "gap",
+       "q": "Das ist der Kunde, ___ ich angerufen habe.",
+       "answers": [
+        "den"
+       ],
+       "en": "That's the customer I called.",
+       "why": "Object (accusative), masculine → den.",
+       "id": "a2-u6-l4-d2"
+      },
+      {
+       "kind": "gap",
+       "q": "Die Kollegin, ___ ich geholfen habe, ist neu.",
+       "answers": [
+        "der"
+       ],
+       "en": "The colleague I helped is new.",
+       "why": "helfen + dative, feminine → der.",
+       "id": "a2-u6-l4-d3"
+      },
+      {
+       "kind": "gap",
+       "q": "Das Team, mit ___ ich arbeite, ist super.",
+       "answers": [
+        "dem"
+       ],
+       "en": "The team I work with is great.",
+       "why": "mit + dative, neuter → dem.",
+       "id": "a2-u6-l4-d4"
+      },
+      {
+       "kind": "gap",
+       "q": "Die Kollegen, ___ hier arbeiten, sind nett.",
+       "answers": [
+        "die"
+       ],
+       "en": "The colleagues who work here are nice.",
+       "why": "Plural nominative → die.",
+       "id": "a2-u6-l4-d5"
+      },
+      {
+       "kind": "gap",
+       "q": "Die Kunden, ___ wir helfen, sind zufrieden.",
+       "answers": [
+        "denen"
+       ],
+       "en": "The customers we help are satisfied.",
+       "why": "Plural dative → denen.",
+       "id": "a2-u6-l4-d6"
+      },
+      {
+       "kind": "spot",
+       "wrong": "Das ist der Kunde, der ich angerufen habe.",
+       "answer": "Das ist der Kunde, den ich angerufen habe.",
+       "why": "\"ich\" is the subject → the customer is the object → den.",
+       "id": "a2-u6-l4-d7"
+      },
+      {
+       "kind": "order",
+       "answer": "Das ist der Bericht, den ich geschrieben habe.",
+       "en": "That's the report I wrote.",
+       "why": "Relative clause: verb at the end.",
+       "alts": [],
+       "id": "a2-u6-l4-d8"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a2-u7",
+   "title": "Future and connecting ideas",
+   "goal": "Talk about plans and link your ideas",
+   "lessons": [
+    {
+     "id": "a2-u7-l1",
+     "title": "Future and plans",
+     "grammar": "g-future",
+     "source": "Aber Hallo! A2: 8.2 · Wortschatz & Grammatik A2 (Futur I)",
+     "words": [
+      {
+       "type": "verb",
+       "de": "werden",
+       "en": "will (future) / to become",
+       "present3": "wird",
+       "perfekt": "ist geworden",
+       "separable": false,
+       "irregular": true,
+       "exDe": "Ich werde nächstes Jahr B1 machen.",
+       "exEn": "I'll do B1 next year.",
+       "id": "w-werden-will-future"
+      },
+      {
+       "type": "verb",
+       "de": "planen",
+       "en": "to plan",
+       "present3": "plant",
+       "perfekt": "hat geplant",
+       "separable": false,
+       "irregular": false,
+       "exDe": "Wir planen ein neues Projekt.",
+       "exEn": "We're planning a new project.",
+       "id": "w-planen-to-plan"
+      },
+      {
+       "type": "verb",
+       "de": "sich bewerben",
+       "en": "to apply (for a job)",
+       "present3": "bewirbt sich",
+       "perfekt": "hat sich beworben",
+       "separable": false,
+       "irregular": true,
+       "exDe": "Ich bewerbe mich um die Stelle.",
+       "exEn": "I'm applying for the job.",
+       "id": "w-sich-bewerben-to-apply-for-a-"
+      },
+      {
+       "type": "verb",
+       "de": "kündigen",
+       "en": "to resign / to give notice",
+       "present3": "kündigt",
+       "perfekt": "hat gekündigt",
+       "separable": false,
+       "irregular": false,
+       "exDe": "Er hat gekündigt.",
+       "exEn": "He has resigned.",
+       "id": "w-kundigen-to-resign"
+      },
+      {
+       "type": "verb",
+       "de": "verdienen",
+       "en": "to earn / to deserve",
+       "present3": "verdient",
+       "perfekt": "hat verdient",
+       "separable": false,
+       "irregular": false,
+       "exDe": "Sie verdient gut.",
+       "exEn": "She earns well.",
+       "id": "w-verdienen-to-earn"
+      },
+      {
+       "type": "noun",
+       "article": "die",
+       "de": "die Zukunft",
+       "noun": "Zukunft",
+       "plural": "",
+       "en": "future",
+       "exDe": "In Zukunft arbeite ich mehr im Homeoffice.",
+       "exEn": "In future I'll work from home more.",
+       "id": "w-die-zukunft-future"
+      },
+      {
+       "type": "noun",
+       "article": "die",
+       "de": "die Beförderung",
+       "noun": "Beförderung",
+       "plural": "die Beförderungen",
+       "en": "promotion",
+       "exDe": "Ich hoffe auf eine Beförderung.",
+       "exEn": "I'm hoping for a promotion.",
+       "id": "w-die-beforderung-promotion"
+      },
+      {
+       "type": "noun",
+       "article": "die",
+       "de": "die Karriere",
+       "noun": "Karriere",
+       "plural": "die Karrieren",
+       "en": "career",
+       "exDe": "Er macht Karriere.",
+       "exEn": "He's building a career.",
+       "id": "w-die-karriere-career"
+      },
+      {
+       "type": "adverb",
+       "de": "bald",
+       "en": "soon",
+       "exDe": "Ich bin bald fertig.",
+       "exEn": "I'll be finished soon.",
+       "id": "w-bald-soon"
+      },
+      {
+       "type": "adverb",
+       "de": "wahrscheinlich",
+       "en": "probably",
+       "exDe": "Er kommt wahrscheinlich später.",
+       "exEn": "He'll probably come later.",
+       "id": "w-wahrscheinlich-probably"
+      }
+     ],
+     "drills": [
+      {
+       "kind": "gap",
+       "q": "Ich ___ nächstes Jahr nach Berlin ziehen. (future)",
+       "answers": [
+        "werde"
+       ],
+       "en": "I will move to Berlin next year.",
+       "why": "Future: werden + infinitive at the end.",
+       "id": "a2-u7-l1-d1"
+      },
+      {
+       "kind": "gap",
+       "q": "Es ___ morgen regnen. (future)",
+       "answers": [
+        "wird"
+       ],
+       "en": "It will rain tomorrow.",
+       "why": "es wird.",
+       "id": "a2-u7-l1-d2"
+      },
+      {
+       "kind": "gap",
+       "q": "Wir ___ das Projekt bald abschließen. (future)",
+       "answers": [
+        "werden"
+       ],
+       "en": "We'll complete the project soon.",
+       "why": "wir werden.",
+       "id": "a2-u7-l1-d3"
+      },
+      {
+       "kind": "gap",
+       "q": "Er wird wahrscheinlich später ___. (kommen)",
+       "answers": [
+        "kommen"
+       ],
+       "en": "He'll probably come later.",
+       "why": "Infinitive at the end.",
+       "id": "a2-u7-l1-d4"
+      },
+      {
+       "kind": "order",
+       "answer": "Ich werde mich um die Stelle bewerben.",
+       "en": "I will apply for the job.",
+       "why": "werden in position 2, infinitive at the end.",
+       "alts": [],
+       "id": "a2-u7-l1-d5"
+      },
+      {
+       "kind": "spot",
+       "wrong": "Ich werde morgen anrufe dich.",
+       "answer": "Ich werde dich morgen anrufen.",
+       "why": "Future: infinitive (anrufen) at the very end.",
+       "id": "a2-u7-l1-d6"
+      },
+      {
+       "kind": "mc",
+       "q": "In everyday speech, \"I'll call you tomorrow\" is usually …",
+       "answer": "Ich rufe dich morgen an.",
+       "options": [
+        "Ich werde dich morgen anrufen.",
+        "Ich rief dich morgen an."
+       ],
+       "why": "Germans often use the present tense + time word for the future.",
+       "id": "a2-u7-l1-d7"
+      },
+      {
+       "kind": "gap",
+       "q": "Du ___ das schaffen! (future, encouragement)",
+       "answers": [
+        "wirst"
+       ],
+       "en": "You'll manage it!",
+       "why": "du wirst.",
+       "id": "a2-u7-l1-d8"
+      }
+     ]
+    },
+    {
+     "id": "a2-u7-l2",
+     "title": "Connecting ideas: trotzdem, deshalb, entweder … oder",
+     "grammar": "g-connectors",
+     "source": "Aber Hallo! A2: 8.3 · Wortschatz & Grammatik A2 (Konnektoren)",
+     "words": [
+      {
+       "type": "adverb",
+       "de": "trotzdem",
+       "en": "nevertheless / anyway",
+       "exDe": "Es regnet, trotzdem gehe ich spazieren.",
+       "exEn": "It's raining; I'm going for a walk anyway.",
+       "id": "w-trotzdem-nevertheless"
+      },
+      {
+       "type": "adverb",
+       "de": "deswegen",
+       "en": "that's why / therefore",
+       "exDe": "Ich war krank, deswegen bin ich nicht gekommen.",
+       "exEn": "I was ill, that's why I didn't come.",
+       "id": "w-deswegen-that-s-why"
+      },
+      {
+       "type": "adverb",
+       "de": "außerdem",
+       "en": "besides / in addition",
+       "exDe": "Außerdem brauche ich mehr Zeit.",
+       "exEn": "Besides, I need more time.",
+       "id": "w-ausserdem-besides"
+      },
+      {
+       "type": "conjunction",
+       "de": "obwohl",
+       "en": "although (verb at the end)",
+       "exDe": "Obwohl ich müde bin, arbeite ich weiter.",
+       "exEn": "Although I'm tired I keep working.",
+       "id": "w-obwohl-although-verb-a"
+      },
+      {
+       "type": "conjunction",
+       "de": "entweder … oder",
+       "en": "either … or",
+       "exDe": "Entweder komme ich heute oder morgen.",
+       "exEn": "I'm coming either today or tomorrow.",
+       "id": "w-entweder-oder-either-or"
+      },
+      {
+       "type": "conjunction",
+       "de": "sowohl … als auch",
+       "en": "both … and",
+       "exDe": "Ich spreche sowohl Italienisch als auch Englisch.",
+       "exEn": "I speak both Italian and English.",
+       "id": "w-sowohl-als-auch-both-and"
+      },
+      {
+       "type": "conjunction",
+       "de": "weder … noch",
+       "en": "neither … nor",
+       "exDe": "Ich habe weder Zeit noch Lust.",
+       "exEn": "I have neither time nor desire.",
+       "id": "w-weder-noch-neither-nor"
+      },
+      {
+       "type": "conjunction",
+       "de": "nicht nur … sondern auch",
+       "en": "not only … but also",
+       "exDe": "Er ist nicht nur nett, sondern auch kompetent.",
+       "exEn": "He's not only nice but also competent.",
+       "id": "w-nicht-nur-sondern-auch-not-only-but-al"
+      },
+      {
+       "type": "adverb",
+       "de": "zuerst",
+       "en": "first",
+       "exDe": "Zuerst prüfe ich die Daten.",
+       "exEn": "First I check the data.",
+       "id": "w-zuerst-first"
+      },
+      {
+       "type": "adverb",
+       "de": "danach",
+       "en": "after that / afterwards",
+       "exDe": "Danach schreibe ich den Bericht.",
+       "exEn": "After that I write the report.",
+       "id": "w-danach-after-that"
+      }
+     ],
+     "drills": [
+      {
+       "kind": "gap",
+       "q": "Ich bin müde, ___ arbeite ich weiter. (nevertheless)",
+       "answers": [
+        "trotzdem"
+       ],
+       "en": "I'm tired; I keep working anyway.",
+       "why": "trotzdem = position 1 → verb next.",
+       "id": "a2-u7-l2-d1"
+      },
+      {
+       "kind": "gap",
+       "q": "___ ich müde bin, arbeite ich weiter. (although)",
+       "answers": [
+        "Obwohl"
+       ],
+       "en": "Although I'm tired, I keep working.",
+       "why": "obwohl → verb at the end.",
+       "id": "a2-u7-l2-d2"
+      },
+      {
+       "kind": "gap",
+       "q": "Ich habe ___ Zeit noch Geld.",
+       "answers": [
+        "weder"
+       ],
+       "en": "I have neither time nor money.",
+       "why": "weder … noch.",
+       "id": "a2-u7-l2-d3"
+      },
+      {
+       "kind": "gap",
+       "q": "Ich trinke ___ Kaffee oder Tee.",
+       "answers": [
+        "entweder"
+       ],
+       "en": "I drink either coffee or tea.",
+       "why": "entweder … oder.",
+       "id": "a2-u7-l2-d4"
+      },
+      {
+       "kind": "gap",
+       "q": "Zuerst prüfe ich die Zahlen, danach ___ ich den Bericht. (schreiben)",
+       "answers": [
+        "schreibe"
+       ],
+       "en": "First I check the figures, then I write the report.",
+       "why": "danach in position 1 → verb next.",
+       "id": "a2-u7-l2-d5"
+      },
+      {
+       "kind": "spot",
+       "wrong": "Obwohl es regnet, ich gehe spazieren.",
+       "answer": "Obwohl es regnet, gehe ich spazieren.",
+       "why": "The obwohl-clause is position 1 → the verb follows.",
+       "id": "a2-u7-l2-d6"
+      },
+      {
+       "kind": "spot",
+       "wrong": "Es regnet, trotzdem ich gehe spazieren.",
+       "answer": "Es regnet, trotzdem gehe ich spazieren.",
+       "why": "trotzdem takes position 1 → verb next.",
+       "id": "a2-u7-l2-d7"
+      },
+      {
+       "kind": "mc",
+       "q": "\"weil\" vs \"deshalb\": which keeps the verb in position 2?",
+       "answer": "deshalb",
+       "options": [
+        "weil",
+        "both"
+       ],
+       "why": "deshalb is an adverb (verb next); weil is subordinating (verb at the end).",
+       "id": "a2-u7-l2-d8"
+      }
+     ]
+    },
+    {
+     "id": "a2-u7-l3",
+     "title": "Indefinite pronouns and demonstratives",
+     "grammar": "g-indefinite",
+     "source": "Aber Hallo! A2: 7.2, 8.1 · Wortschatz & Grammatik A2 (Pronomen)",
+     "words": [
+      {
+       "type": "pronoun",
+       "de": "jemand",
+       "en": "somebody / someone",
+       "exDe": "Hat jemand angerufen?",
+       "exEn": "Did somebody call?",
+       "id": "w-jemand-somebody"
+      },
+      {
+       "type": "pronoun",
+       "de": "niemand",
+       "en": "nobody / no one",
+       "exDe": "Niemand ist im Büro.",
+       "exEn": "Nobody is in the office.",
+       "id": "w-niemand-nobody"
+      },
+      {
+       "type": "pronoun",
+       "de": "etwas",
+       "en": "something",
+       "exDe": "Ich muss dir etwas sagen.",
+       "exEn": "I need to tell you something.",
+       "id": "w-etwas-something"
+      },
+      {
+       "type": "pronoun",
+       "de": "nichts",
+       "en": "nothing",
+       "exDe": "Ich habe nichts gehört.",
+       "exEn": "I didn't hear anything.",
+       "id": "w-nichts-nothing"
+      },
+      {
+       "type": "pronoun",
+       "de": "alle",
+       "en": "everybody / all",
+       "exDe": "Alle sind da.",
+       "exEn": "Everybody is here.",
+       "id": "w-alle-everybody"
+      },
+      {
+       "type": "pronoun",
+       "de": "man",
+       "en": "one / you / people (general)",
+       "exDe": "Hier darf man nicht parken.",
+       "exEn": "You're not allowed to park here.",
+       "id": "w-man-one"
+      },
+      {
+       "type": "pronoun",
+       "de": "einer / eine / eins",
+       "en": "one (pronoun)",
+       "exDe": "Brauchst du einen Stift? – Ich habe einen.",
+       "exEn": "Do you need a pen? – I have one.",
+       "id": "w-einer-eine-eins-one-pronoun"
+      },
+      {
+       "type": "pronoun",
+       "de": "keiner / keine / keins",
+       "en": "none / not one",
+       "exDe": "Hast du ein Ladekabel? – Nein, ich habe keins.",
+       "exEn": "Do you have a charger? – No, I don't have one.",
+       "id": "w-keiner-keine-keins-none"
+      },
+      {
+       "type": "pronoun",
+       "de": "dieser / diese / dieses",
+       "en": "this / this one",
+       "exDe": "Dieser Laptop ist neu.",
+       "exEn": "This laptop is new.",
+       "id": "w-dieser-diese-dieses-this"
+      },
+      {
+       "type": "pronoun",
+       "de": "welcher / welche / welches",
+       "en": "which",
+       "exDe": "Welches Angebot ist besser?",
+       "exEn": "Which offer is better?",
+       "id": "w-welcher-welche-welches-which"
+      }
+     ],
+     "drills": [
+      {
+       "kind": "gap",
+       "q": "Ist ___ hier? – Nein, niemand. (somebody)",
+       "answers": [
+        "jemand"
+       ],
+       "en": "Is anybody here? – No, nobody.",
+       "why": "jemand ↔ niemand.",
+       "id": "a2-u7-l3-d1"
+      },
+      {
+       "kind": "gap",
+       "q": "Brauchst du einen Stift? – Nein, ich habe ___. (one)",
+       "answers": [
+        "einen"
+       ],
+       "en": "Do you need a pen? – No, I have one.",
+       "why": "Pronoun einen (masculine accusative).",
+       "id": "a2-u7-l3-d2"
+      },
+      {
+       "kind": "gap",
+       "q": "Hast du ein Handy? – Nein, ich habe ___. (none)",
+       "answers": [
+        "keins"
+       ],
+       "en": "Do you have a phone? – No, I don't.",
+       "why": "Neuter pronoun: keins.",
+       "id": "a2-u7-l3-d3"
+      },
+      {
+       "kind": "gap",
+       "q": "___ Angebot nehmen wir? (which)",
+       "answers": [
+        "Welches"
+       ],
+       "en": "Which offer shall we take?",
+       "why": "das Angebot → welches.",
+       "id": "a2-u7-l3-d4"
+      },
+      {
+       "kind": "gap",
+       "q": "___ Woche habe ich Urlaub. (this)",
+       "answers": [
+        "Diese"
+       ],
+       "en": "I'm on holiday this week.",
+       "why": "die Woche → diese.",
+       "id": "a2-u7-l3-d5"
+      },
+      {
+       "kind": "spot",
+       "wrong": "Ich habe nicht nichts gehört.",
+       "answer": "Ich habe nichts gehört.",
+       "why": "German avoids double negation: nichts alone = \"not anything\".",
+       "id": "a2-u7-l3-d6"
+      },
+      {
+       "kind": "mc",
+       "q": "\"Do you need a bag? – No, I have one.\"",
+       "answer": "Nein, ich habe eine.",
+       "options": [
+        "Nein, ich habe ein.",
+        "Nein, ich habe es."
+       ],
+       "why": "die Tasche → pronoun eine.",
+       "id": "a2-u7-l3-d7"
+      },
+      {
+       "kind": "order",
+       "answer": "Hat jemand meinen Schlüssel gesehen?",
+       "en": "Has anyone seen my key?",
+       "why": "jemand is the subject; Perfekt: hat in position 2, participle at the end.",
+       "alts": [],
+       "id": "a2-u7-l3-d8"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

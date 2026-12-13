@@ -1,0 +1,2536 @@
+{
+ "cards": [
+  {
+   "id": "g-sein",
+   "title": "The verb \"sein\" (to be)",
+   "level": "A1",
+   "tags": [
+    "sein",
+    "to be",
+    "essere",
+    "verb",
+    "irregular"
+   ],
+   "text": [
+    "\"sein\" is the most important verb, and it is completely irregular. Learn the forms by heart."
+   ],
+   "italian": "Like \"essere\", it is irregular – and also used to build the Perfekt of movement verbs (like \"sono andato\").",
+   "table": [
+    [
+     "Person",
+     "sein"
+    ],
+    [
+     "ich",
+     "bin"
+    ],
+    [
+     "du",
+     "bist"
+    ],
+    [
+     "er / sie / es",
+     "ist"
+    ],
+    [
+     "wir",
+     "sind"
+    ],
+    [
+     "ihr",
+     "seid"
+    ],
+    [
+     "sie / Sie",
+     "sind"
+    ]
+   ],
+   "examples": [
+    "Ich bin neu hier. = I'm new here.",
+    "Wir sind Kollegen. = We are colleagues."
+   ],
+   "mistakes": [
+    "\"Ihr sind\" → correct: ihr seid."
+   ],
+   "lessonId": "a1-u1-l1",
+   "source": "Wortschatz & Grammatik A1: A1–A3, A9–A10 (pp. 8–13) · Aber Hallo! A1: 1.2"
+  },
+  {
+   "id": "g-present",
+   "title": "Present tense endings",
+   "level": "A1",
+   "tags": [
+    "present",
+    "Präsens",
+    "conjugation",
+    "endings",
+    "verbs"
+   ],
+   "text": [
+    "Take the stem (infinitive minus -en) and add the ending.",
+    "If the stem ends in -t or -d, add an extra -e- (du arbeitest, er arbeitet). If it ends in -s, -ß, -z, du only adds -t (du heißt)."
+   ],
+   "italian": "",
+   "table": [
+    [
+     "Person",
+     "Ending",
+     "wohnen"
+    ],
+    [
+     "ich",
+     "-e",
+     "wohne"
+    ],
+    [
+     "du",
+     "-st",
+     "wohnst"
+    ],
+    [
+     "er / sie / es",
+     "-t",
+     "wohnt"
+    ],
+    [
+     "wir",
+     "-en",
+     "wohnen"
+    ],
+    [
+     "ihr",
+     "-t",
+     "wohnt"
+    ],
+    [
+     "sie / Sie",
+     "-en",
+     "wohnen"
+    ]
+   ],
+   "examples": [
+    "Er arbeitet bei Aptar. = He works at Aptar.",
+    "Wie heißt du? = What's your name?"
+   ],
+   "mistakes": [
+    "\"Sie arbeitest\" → -st is only for du: sie arbeitet."
+   ],
+   "lessonId": "a1-u1-l2",
+   "source": "Wortschatz & Grammatik A1: A6–A9, I1–I2 (pp. 11–13, 70–71) · Aber Hallo! A1: 1.1"
+  },
+  {
+   "id": "g-questions",
+   "title": "Questions and question words",
+   "level": "A1",
+   "tags": [
+    "questions",
+    "W-Fragen",
+    "wer",
+    "was",
+    "wo",
+    "woher",
+    "wann",
+    "word order"
+   ],
+   "text": [
+    "W-question: question word – verb – subject. Yes/no question: verb first."
+   ],
+   "italian": "",
+   "table": [
+    [
+     "Word",
+     "Meaning"
+    ],
+    [
+     "wer",
+     "who"
+    ],
+    [
+     "was",
+     "what"
+    ],
+    [
+     "wo / woher / wohin",
+     "where / from where / where to"
+    ],
+    [
+     "wann",
+     "when"
+    ],
+    [
+     "wie / wie viel",
+     "how / how much"
+    ],
+    [
+     "warum",
+     "why"
+    ]
+   ],
+   "examples": [
+    "Woher kommst du? = Where do you come from?",
+    "Kommst du morgen? = Are you coming tomorrow?"
+   ],
+   "mistakes": [
+    "\"Wo du wohnst?\" → Wo wohnst du?"
+   ],
+   "lessonId": "a1-u1-l3",
+   "source": "Wortschatz & Grammatik A1: N1–N3 (pp. 94–96) · Aber Hallo! A1: 1.3"
+  },
+  {
+   "id": "g-articles-nom",
+   "title": "Articles: der, die, das, ein, eine",
+   "level": "A1",
+   "tags": [
+    "articles",
+    "Artikel",
+    "der die das",
+    "ein eine",
+    "gender",
+    "plural",
+    "nominative"
+   ],
+   "text": [
+    "Every noun has a gender: masculine (der), feminine (die) or neuter (das). In the plural it is always \"die\". Always learn a noun WITH its article and plural."
+   ],
+   "italian": "German has a neuter gender that Italian doesn't – and genders often differ: \"il sole\" but \"die Sonne\".",
+   "table": [
+    [
+     "",
+     "masc.",
+     "fem.",
+     "neut.",
+     "plural"
+    ],
+    [
+     "definite",
+     "der",
+     "die",
+     "das",
+     "die"
+    ],
+    [
+     "indefinite",
+     "ein",
+     "eine",
+     "ein",
+     "–"
+    ],
+    [
+     "negative",
+     "kein",
+     "keine",
+     "kein",
+     "keine"
+    ]
+   ],
+   "examples": [
+    "Das ist ein Kind. = That is a child."
+   ],
+   "mistakes": [
+    "\"eine Bruder\" → ein Bruder (masculine)."
+   ],
+   "lessonId": "a1-u2-l1",
+   "source": "Wortschatz & Grammatik A1: A12–A14, J1–J2 (pp. 15–16, 79–80) · Aber Hallo! A1: 2.2"
+  },
+  {
+   "id": "g-strong-verbs",
+   "title": "Verbs with vowel change (e→i, e→ie, a→ä)",
+   "level": "A1",
+   "tags": [
+    "strong verbs",
+    "irregular",
+    "vowel change",
+    "sprechen",
+    "fahren",
+    "lesen",
+    "nehmen"
+   ],
+   "text": [
+    "Some verbs change the vowel ONLY with du and er/sie/es. All other forms are regular."
+   ],
+   "italian": "",
+   "table": [
+    [
+     "Change",
+     "Example",
+     "du",
+     "er/sie/es"
+    ],
+    [
+     "e → i",
+     "sprechen",
+     "sprichst",
+     "spricht"
+    ],
+    [
+     "e → ie",
+     "lesen",
+     "liest",
+     "liest"
+    ],
+    [
+     "a → ä",
+     "fahren",
+     "fährst",
+     "fährt"
+    ],
+    [
+     "au → äu",
+     "laufen",
+     "läufst",
+     "läuft"
+    ],
+    [
+     "special",
+     "nehmen",
+     "nimmst",
+     "nimmt"
+    ]
+   ],
+   "examples": [
+    "Sie fährt mit dem Auto. = She goes by car."
+   ],
+   "mistakes": [
+    "\"Wir nimmt\" → the change is only for du/er: wir nehmen."
+   ],
+   "lessonId": "a1-u2-l2",
+   "source": "Aber Hallo! A1: 2.1 · Wortschatz & Grammatik A1: I3–I4 (pp. 72–73)"
+  },
+  {
+   "id": "g-du-sie",
+   "title": "du or Sie? (informal and formal \"you\")",
+   "level": "A1",
+   "tags": [
+    "du",
+    "Sie",
+    "formal",
+    "informal",
+    "polite",
+    "ihr"
+   ],
+   "text": [
+    "\"du\" = one friend, family, children, often colleagues if offered. \"ihr\" = several people you say du to. \"Sie\" (capital S) = formal, singular or plural; it uses the same verb form as \"sie\" (they).",
+    "At work: use Sie with customers and new contacts until someone offers \"du\" (das Du anbieten)."
+   ],
+   "italian": "Like \"Lei\" in Italian – but German Sie takes the plural verb form: Sie kommen.",
+   "table": [],
+   "examples": [
+    "Woher kommen Sie? = Where are you from? (formal)",
+    "Woher kommst du? = Where are you from? (informal)"
+   ],
+   "mistakes": [
+    "\"Frau Klein, kommst du?\" → kommen Sie?"
+   ],
+   "lessonId": "a1-u2-l3",
+   "source": "Wortschatz & Grammatik A1: A10, H7–H9 (pp. 13, 66–67) · Aber Hallo! A1: 2.3"
+  },
+  {
+   "id": "g-gender",
+   "title": "Noun gender: rules and endings",
+   "level": "A1",
+   "tags": [
+    "gender",
+    "Genus",
+    "der die das",
+    "endings",
+    "-ung",
+    "-heit",
+    "-chen",
+    "rules",
+    "Artikel Regeln"
+   ],
+   "text": [
+    "Some endings tell you the gender almost always. Use them as shortcuts – but still learn each article."
+   ],
+   "italian": "",
+   "table": [
+    [
+     "Gender",
+     "Endings / groups"
+    ],
+    [
+     "der",
+     "-er (people/tools), -ismus, -ling, -ig, -or",
+     "days, months, seasons, weather"
+    ],
+    [
+     "die",
+     "-ung, -heit, -keit, -schaft, -ion, -tät, -ik, -ur, -ei, -ie",
+     "most nouns in -e"
+    ],
+    [
+     "das",
+     "-chen, -lein (small forms), -ment, -um, -nis (often)",
+     "infinitives as nouns (das Essen)"
+    ]
+   ],
+   "examples": [
+    "die Rechnung, die Freiheit, das Mädchen, der Optimismus"
+   ],
+   "mistakes": [
+    "Careful: der Junge, der Name, der Käse end in -e but are masculine. Das Mädchen is neuter."
+   ],
+   "lessonId": "a1-u3-l1",
+   "source": "Wortschatz & Grammatik A1: C1–C3, C6 (pp. 24–27) · Aber Hallo! A1: 3.1 · Your notes: Artikel Regeln"
+  },
+  {
+   "id": "g-compounds",
+   "title": "Compound nouns",
+   "level": "A1",
+   "tags": [
+    "compound nouns",
+    "Komposita",
+    "Wohnzimmer",
+    "gender",
+    "last word"
+   ],
+   "text": [
+    "German joins words into one noun. The LAST part decides the article and plural; the first part gives the details. Sometimes a linking -s- or -n- appears (Arbeitsplatz, Küchentisch)."
+   ],
+   "italian": "",
+   "table": [],
+   "examples": [
+    "der Kaffee + die Maschine = die Kaffeemaschine = coffee machine",
+    "die Arbeit + der Platz = der Arbeitsplatz = workplace"
+   ],
+   "mistakes": [
+    "\"der Kaffeemaschine\" → die (last part: die Maschine)."
+   ],
+   "lessonId": "a1-u3-l2",
+   "source": "Aber Hallo! A1: 3.2 · Wortschatz & Grammatik A1: C1, C8 (pp. 24, 28)"
+  },
+  {
+   "id": "g-adj-pred",
+   "title": "Adjectives after \"sein\"",
+   "level": "A1",
+   "tags": [
+    "adjectives",
+    "predicative",
+    "sein",
+    "no ending",
+    "opposites"
+   ],
+   "text": [
+    "After sein, werden, bleiben the adjective has NO ending. Learn adjectives in opposite pairs."
+   ],
+   "italian": "",
+   "table": [
+    [
+     "Adjective",
+     "Opposite"
+    ],
+    [
+     "groß",
+     "klein"
+    ],
+    [
+     "neu",
+     "alt"
+    ],
+    [
+     "teuer",
+     "billig / günstig"
+    ],
+    [
+     "hell",
+     "dunkel"
+    ],
+    [
+     "schwierig",
+     "einfach"
+    ],
+    [
+     "schnell",
+     "langsam"
+    ]
+   ],
+   "examples": [
+    "Die Küche ist klein. = The kitchen is small."
+   ],
+   "mistakes": [
+    "\"Die Küche ist kleine\" → klein."
+   ],
+   "lessonId": "a1-u3-l3",
+   "source": "Aber Hallo! A1: 3.3 · Wortschatz & Grammatik A1: K1 (p. 85) · Your notes: Important adjectives"
+  },
+  {
+   "id": "g-separable",
+   "title": "Separable and inseparable verbs",
+   "level": "A1",
+   "tags": [
+    "separable verbs",
+    "trennbare Verben",
+    "prefix",
+    "aufstehen",
+    "anrufen",
+    "inseparable",
+    "ver-",
+    "be-"
+   ],
+   "text": [
+    "Separable prefixes (an, auf, aus, ein, mit, zu, vor, ab, fern, um …) go to the END of a main clause. Stress is on the prefix: AUFstehen.",
+    "Inseparable prefixes (be-, ver-, er-, ent-, emp-, ge-, zer-, miss-) never separate and take no ge- in the Perfekt."
+   ],
+   "italian": "",
+   "table": [
+    [
+     "Form",
+     "aufstehen",
+     "verstehen"
+    ],
+    [
+     "present",
+     "ich stehe … auf",
+     "ich verstehe"
+    ],
+    [
+     "Perfekt",
+     "bin aufgestanden",
+     "habe verstanden"
+    ],
+    [
+     "with modal",
+     "muss aufstehen",
+     "muss verstehen"
+    ]
+   ],
+   "examples": [
+    "Ich stehe um 6 Uhr auf. = I get up at 6.",
+    "Ich verstehe das nicht. = I don't understand that."
+   ],
+   "mistakes": [
+    "\"Ich aufstehe\" → Ich stehe … auf."
+   ],
+   "lessonId": "a1-u4-l1",
+   "source": "Aber Hallo! A1: 4.1 · Wortschatz & Grammatik A1: B7 (p. 22), I4 (p. 73)"
+  },
+  {
+   "id": "g-accusative",
+   "title": "The accusative case (direct object)",
+   "level": "A1",
+   "tags": [
+    "accusative",
+    "Akkusativ",
+    "direct object",
+    "den",
+    "einen",
+    "wen",
+    "was"
+   ],
+   "text": [
+    "The direct object (who/what?) is in the accusative. Only the MASCULINE article changes: der → den, ein → einen, kein → keinen. \"es gibt\" always takes the accusative."
+   ],
+   "italian": "",
+   "table": [
+    [
+     "",
+     "masc.",
+     "fem.",
+     "neut.",
+     "plural"
+    ],
+    [
+     "nominative",
+     "der / ein",
+     "die / eine",
+     "das / ein",
+     "die"
+    ],
+    [
+     "accusative",
+     "den / einen",
+     "die / eine",
+     "das / ein",
+     "die"
+    ]
+   ],
+   "examples": [
+    "Ich kaufe einen Apfel. = I'm buying an apple.",
+    "Es gibt keinen Supermarkt. = There is no supermarket."
+   ],
+   "mistakes": [
+    "\"Ich brauche ein Apfel\" → einen Apfel."
+   ],
+   "lessonId": "a1-u4-l2",
+   "source": "Aber Hallo! A1: 4.2 · Wortschatz & Grammatik A1: F1–F3, F7–F10 (pp. 45–53)"
+  },
+  {
+   "id": "g-pron-acc",
+   "title": "Personal pronouns (nominative and accusative)",
+   "level": "A1",
+   "tags": [
+    "pronouns",
+    "Personalpronomen",
+    "mich",
+    "dich",
+    "ihn",
+    "accusative"
+   ],
+   "text": [
+    "Things also use er/sie/es according to their gender: der Bericht → er / ihn."
+   ],
+   "italian": "",
+   "table": [
+    [
+     "Nominative",
+     "Accusative"
+    ],
+    [
+     "ich",
+     "mich"
+    ],
+    [
+     "du",
+     "dich"
+    ],
+    [
+     "er / sie / es",
+     "ihn / sie / es"
+    ],
+    [
+     "wir",
+     "uns"
+    ],
+    [
+     "ihr",
+     "euch"
+    ],
+    [
+     "sie / Sie",
+     "sie / Sie"
+    ]
+   ],
+   "examples": [
+    "Der Bericht? Ich schreibe ihn heute. = The report? I'm writing it today."
+   ],
+   "mistakes": [
+    "\"Ich brauche er\" → ihn."
+   ],
+   "lessonId": "a1-u4-l3",
+   "source": "Aber Hallo! A1: 4.3 · Wortschatz & Grammatik A1: G3, G6, H12 (pp. 59–68)"
+  },
+  {
+   "id": "g-possessive",
+   "title": "Possessive articles (mein, dein, sein …)",
+   "level": "A1",
+   "tags": [
+    "possessive",
+    "mein",
+    "dein",
+    "sein",
+    "ihr",
+    "unser",
+    "euer",
+    "Ihr"
+   ],
+   "text": [
+    "Possessives take the same endings as \"ein / kein\"."
+   ],
+   "italian": "The possessive depends on the OWNER (like English), and the ending on the noun: Anna sucht ihren Schlüssel.",
+   "table": [
+    [
+     "Person",
+     "Possessive"
+    ],
+    [
+     "ich",
+     "mein"
+    ],
+    [
+     "du",
+     "dein"
+    ],
+    [
+     "er / es",
+     "sein"
+    ],
+    [
+     "sie (she)",
+     "ihr"
+    ],
+    [
+     "wir",
+     "unser"
+    ],
+    [
+     "ihr",
+     "euer"
+    ],
+    [
+     "sie / Sie",
+     "ihr / Ihr"
+    ]
+   ],
+   "examples": [
+    "Ich suche meinen Schlüssel. = I'm looking for my key."
+   ],
+   "mistakes": [
+    "\"Anna sucht sein Handy\" → ihr Handy."
+   ],
+   "lessonId": "a1-u5-l1",
+   "source": "Aber Hallo! A1: 5.1 · Wortschatz & Grammatik A1: A4, A7, J4 (pp. 10–12, 82)"
+  },
+  {
+   "id": "g-past-sein-haben",
+   "title": "Past of sein and haben: war, hatte",
+   "level": "A1",
+   "tags": [
+    "war",
+    "hatte",
+    "Präteritum",
+    "past",
+    "sein",
+    "haben",
+    "time words"
+   ],
+   "text": [
+    "For sein and haben, Germans normally use the simple past (war, hatte) even in speech."
+   ],
+   "italian": "",
+   "table": [
+    [
+     "Person",
+     "sein",
+     "haben"
+    ],
+    [
+     "ich",
+     "war",
+     "hatte"
+    ],
+    [
+     "du",
+     "warst",
+     "hattest"
+    ],
+    [
+     "er / sie / es",
+     "war",
+     "hatte"
+    ],
+    [
+     "wir",
+     "waren",
+     "hatten"
+    ],
+    [
+     "ihr",
+     "wart",
+     "hattet"
+    ],
+    [
+     "sie / Sie",
+     "waren",
+     "hatten"
+    ]
+   ],
+   "examples": [
+    "Gestern war ich krank. = Yesterday I was ill."
+   ],
+   "mistakes": [
+    "\"Gestern ich war\" → verb in position 2: Gestern war ich."
+   ],
+   "lessonId": "a1-u5-l2",
+   "source": "Aber Hallo! A1: 5.2–5.3 · Wortschatz & Grammatik A1: E11, E16–E17 (pp. 41–44)"
+  },
+  {
+   "id": "g-dative",
+   "title": "The dative case (indirect object)",
+   "level": "A1",
+   "tags": [
+    "dative",
+    "Dativ",
+    "indirect object",
+    "dem",
+    "der",
+    "den",
+    "wem"
+   ],
+   "text": [
+    "The dative answers \"to whom? / wem?\" and follows dative prepositions (mit, bei, aus, von, zu, nach, seit) and verbs like helfen, danken, gefallen, gehören. In the dative plural, the noun adds -n."
+   ],
+   "italian": "",
+   "table": [
+    [
+     "",
+     "masc.",
+     "fem.",
+     "neut.",
+     "plural"
+    ],
+    [
+     "dative definite",
+     "dem",
+     "der",
+     "dem",
+     "den (+n)"
+    ],
+    [
+     "dative indefinite",
+     "einem",
+     "einer",
+     "einem",
+     "–"
+    ]
+   ],
+   "examples": [
+    "Ich gebe dem Kunden die Rechnung. = I give the customer the invoice.",
+    "Ich spreche mit den Kollegen. = I'm talking to the colleagues."
+   ],
+   "mistakes": [
+    "\"mit der Zug\" → mit dem Zug."
+   ],
+   "lessonId": "a1-u6-l1",
+   "source": "Aber Hallo! A1: 6.1 · Wortschatz & Grammatik A1: E2, G1–G2 (pp. 35, 57–58)"
+  },
+  {
+   "id": "g-pron-dat",
+   "title": "Dative pronouns and dative verbs",
+   "level": "A1",
+   "tags": [
+    "dative pronouns",
+    "mir",
+    "dir",
+    "ihm",
+    "Ihnen",
+    "helfen",
+    "gefallen",
+    "gehören",
+    "schmecken",
+    "wehtun"
+   ],
+   "text": [
+    "Common dative verbs: helfen, danken, gefallen, gehören, schmecken, passen, wehtun, antworten, gratulieren."
+   ],
+   "italian": "\"Mi piace\" = Es gefällt mir – the thing is the subject, like in Italian!",
+   "table": [
+    [
+     "Nominative",
+     "Dative"
+    ],
+    [
+     "ich",
+     "mir"
+    ],
+    [
+     "du",
+     "dir"
+    ],
+    [
+     "er / sie / es",
+     "ihm / ihr / ihm"
+    ],
+    [
+     "wir",
+     "uns"
+    ],
+    [
+     "ihr",
+     "euch"
+    ],
+    [
+     "sie / Sie",
+     "ihnen / Ihnen"
+    ]
+   ],
+   "examples": [
+    "Kannst du mir helfen? = Can you help me?"
+   ],
+   "mistakes": [
+    "\"Kannst du mich helfen?\" → mir."
+   ],
+   "lessonId": "a1-u6-l2",
+   "source": "Aber Hallo! A1: 6.2 · Wortschatz & Grammatik A1: B1, B5–B6 (pp. 19–21)"
+  },
+  {
+   "id": "g-imperative",
+   "title": "The imperative (instructions)",
+   "level": "A1",
+   "tags": [
+    "imperative",
+    "Imperativ",
+    "instructions",
+    "commands",
+    "bitte"
+   ],
+   "text": [
+    "a→ä verbs lose the umlaut (fahren → Fahr!); e→i verbs keep the change (Nimm!). sein → Sei! / Seid! / Seien Sie!"
+   ],
+   "italian": "",
+   "table": [
+    [
+     "Form",
+     "How",
+     "Example"
+    ],
+    [
+     "Sie",
+     "verb + Sie",
+     "Warten Sie bitte!"
+    ],
+    [
+     "du",
+     "du-form minus -st (no du)",
+     "Warte! Nimm! Sprich!"
+    ],
+    [
+     "ihr",
+     "ihr-form (no ihr)",
+     "Wartet!"
+    ]
+   ],
+   "examples": [
+    "Füllen Sie bitte das Formular aus. = Please fill in the form."
+   ],
+   "mistakes": [
+    "\"Wartest bitte!\" → Warte bitte!"
+   ],
+   "lessonId": "a1-u6-l3",
+   "source": "Aber Hallo! A1: 6.3 · Wortschatz & Grammatik A1: I5 (p. 74), G4 (p. 59)"
+  },
+  {
+   "id": "g-modal",
+   "title": "Modal verbs",
+   "level": "A1",
+   "tags": [
+    "modal verbs",
+    "Modalverben",
+    "können",
+    "müssen",
+    "wollen",
+    "dürfen",
+    "sollen",
+    "möchten",
+    "word order"
+   ],
+   "text": [
+    "The modal verb is in position 2; the infinitive goes to the END. ich and er/sie/es have no ending."
+   ],
+   "italian": "",
+   "table": [
+    [
+     "",
+     "können",
+     "müssen",
+     "wollen",
+     "dürfen",
+     "sollen",
+     "möchten"
+    ],
+    [
+     "ich",
+     "kann",
+     "muss",
+     "will",
+     "darf",
+     "soll",
+     "möchte"
+    ],
+    [
+     "du",
+     "kannst",
+     "musst",
+     "willst",
+     "darfst",
+     "sollst",
+     "möchtest"
+    ],
+    [
+     "er/sie/es",
+     "kann",
+     "muss",
+     "will",
+     "darf",
+     "soll",
+     "möchte"
+    ],
+    [
+     "wir/sie/Sie",
+     "können",
+     "müssen",
+     "wollen",
+     "dürfen",
+     "sollen",
+     "möchten"
+    ],
+    [
+     "ihr",
+     "könnt",
+     "müsst",
+     "wollt",
+     "dürft",
+     "sollt",
+     "möchtet"
+    ]
+   ],
+   "examples": [
+    "Ich muss heute länger arbeiten. = I have to work longer today."
+   ],
+   "mistakes": [
+    "\"nicht müssen\" = don't have to. \"must not\" = nicht dürfen!"
+   ],
+   "lessonId": "a1-u7-l1",
+   "source": "Aber Hallo! A1: 7.2 · Wortschatz & Grammatik A1: I9–I11 (pp. 77–78)"
+  },
+  {
+   "id": "g-prep-dat",
+   "title": "Prepositions with the dative",
+   "level": "A1",
+   "tags": [
+    "prepositions",
+    "Präpositionen",
+    "dative",
+    "aus",
+    "bei",
+    "mit",
+    "nach",
+    "seit",
+    "von",
+    "zu",
+    "zum",
+    "zur"
+   ],
+   "text": [
+    "These ALWAYS take the dative: aus, außer, bei, mit, nach, seit, von, zu, gegenüber."
+   ],
+   "italian": "",
+   "table": [
+    [
+     "Short form",
+     "="
+    ],
+    [
+     "zum",
+     "zu dem"
+    ],
+    [
+     "zur",
+     "zu der"
+    ],
+    [
+     "beim",
+     "bei dem"
+    ],
+    [
+     "vom",
+     "von dem"
+    ]
+   ],
+   "examples": [
+    "Ich gehe zum Arzt. = I'm going to the doctor.",
+    "nach Hause (direction) vs zu Hause (location)"
+   ],
+   "mistakes": [
+    "\"seit zwei Jahre\" → seit zwei Jahren (dative plural +n)."
+   ],
+   "lessonId": "a1-u7-l2",
+   "source": "Your notes: Präpositionen · Aber Hallo! A1: 7.3 · Wortschatz & Grammatik A1: M1–M4 (pp. 89–92)"
+  },
+  {
+   "id": "g-word-order",
+   "title": "Word order: verb in position 2",
+   "level": "A1",
+   "tags": [
+    "word order",
+    "Satzbau",
+    "Wortstellung",
+    "position 2",
+    "TeKaMoLo",
+    "inversion"
+   ],
+   "text": [
+    "In a statement the conjugated verb is ALWAYS element 2. If something else comes first (a time, a place), the subject moves behind the verb.",
+    "Middle field order: Time – Reason – Manner – Place (TeKaMoLo)."
+   ],
+   "italian": "",
+   "table": [
+    [
+     "Position 1",
+     "Verb",
+     "Rest"
+    ],
+    [
+     "Ich",
+     "fahre",
+     "morgen mit dem Zug nach Köln."
+    ],
+    [
+     "Morgen",
+     "fahre",
+     "ich mit dem Zug nach Köln."
+    ]
+   ],
+   "examples": [
+    "Heute arbeite ich zu Hause. = Today I'm working from home."
+   ],
+   "mistakes": [
+    "\"Heute ich arbeite\" → Heute arbeite ich."
+   ],
+   "lessonId": "a1-u7-l3",
+   "source": "Aber Hallo! A1: 7.1 · Wortschatz & Grammatik A1: E1, E6–E7 (pp. 35–38), O1–O4 (pp. 98–100)"
+  },
+  {
+   "id": "g-perfekt-haben",
+   "title": "Perfekt with haben",
+   "level": "A1",
+   "tags": [
+    "Perfekt",
+    "past",
+    "participle",
+    "Partizip",
+    "ge-",
+    "haben",
+    "spoken past"
+   ],
+   "text": [
+    "Perfekt = haben/sein (position 2) + participle (end). It's the normal spoken past."
+   ],
+   "italian": "",
+   "table": [
+    [
+     "Verb type",
+     "Participle",
+     "Example"
+    ],
+    [
+     "regular",
+     "ge- … -t",
+     "gemacht, gearbeitet"
+    ],
+    [
+     "irregular",
+     "ge- … -en (stem may change)",
+     "geschrieben, gefunden"
+    ],
+    [
+     "separable",
+     "prefix + ge + …",
+     "eingekauft, angerufen"
+    ],
+    [
+     "be-/ver-/er- …",
+     "no ge-",
+     "bestellt, vergessen"
+    ],
+    [
+     "-ieren",
+     "no ge-",
+     "telefoniert"
+    ]
+   ],
+   "examples": [
+    "Ich habe den Bericht geschrieben. = I wrote the report."
+   ],
+   "mistakes": [
+    "\"vergesst\" → vergessen."
+   ],
+   "lessonId": "a1-u8-l1",
+   "source": "Aber Hallo! A1: 8.1 · Wortschatz & Grammatik A1: I6–I8 (pp. 75–77) · Your notes: most important verbs"
+  },
+  {
+   "id": "g-perfekt-sein",
+   "title": "Perfekt with sein",
+   "level": "A1",
+   "tags": [
+    "Perfekt",
+    "sein",
+    "movement",
+    "change of state",
+    "bleiben",
+    "passieren"
+   ],
+   "text": [
+    "Use sein when the verb shows movement from A to B (gehen, fahren, fliegen, kommen) or a change of state (aufstehen, einschlafen, werden, sterben), plus sein, bleiben, passieren.",
+    "Everything else (including most reflexive verbs and verbs with an accusative object) uses haben."
+   ],
+   "italian": "Very similar to Italian essere/avere: \"sono andato\" = ich bin gegangen.",
+   "table": [],
+   "examples": [
+    "Ich bin nach Hause gegangen. = I went home.",
+    "Was ist passiert? = What happened?"
+   ],
+   "mistakes": [
+    "\"Ich habe gefahren\" → ich bin gefahren (but: Ich habe das Auto gefahren – with an object)."
+   ],
+   "lessonId": "a1-u8-l2",
+   "source": "Aber Hallo! A1: 8.1 · Aber Hallo! B1: Das Perfekt · Wortschatz & Grammatik A1: I6 (p. 75)"
+  },
+  {
+   "id": "g-prep-acc",
+   "title": "Prepositions with the accusative",
+   "level": "A1",
+   "tags": [
+    "prepositions",
+    "accusative",
+    "durch",
+    "für",
+    "gegen",
+    "ohne",
+    "um",
+    "entlang",
+    "DOGFU"
+   ],
+   "text": [
+    "These ALWAYS take the accusative: durch, für, gegen, ohne, um, bis, entlang. Memory trick: DOGFU (durch, ohne, gegen, für, um)."
+   ],
+   "italian": "",
+   "table": [],
+   "examples": [
+    "Das ist für dich. = That's for you.",
+    "Die Besprechung ist um 14 Uhr. = The meeting is at 2 pm."
+   ],
+   "mistakes": [
+    "\"für dir\" → für dich."
+   ],
+   "lessonId": "a1-u8-l3",
+   "source": "Your notes: Präpositionen · Aber Hallo! A1: 8.3 · Wortschatz & Grammatik A1: M5 (p. 93)"
+  },
+  {
+   "id": "g-conjunctions",
+   "title": "Connecting main clauses: und, aber, oder, denn, sondern",
+   "level": "A1",
+   "tags": [
+    "conjunctions",
+    "und",
+    "aber",
+    "oder",
+    "denn",
+    "sondern",
+    "ADUSO",
+    "position 0"
+   ],
+   "text": [
+    "These five conjunctions (ADUSO: aber, denn, und, sondern, oder) are at \"position 0\": the word order after them does NOT change.",
+    "\"sondern\" corrects after a negative: nicht X, sondern Y."
+   ],
+   "italian": "",
+   "table": [],
+   "examples": [
+    "Ich bleibe zu Hause, denn ich bin krank. = I'm staying home because I'm ill."
+   ],
+   "mistakes": [
+    "\"denn bin ich krank\" → denn ich bin krank."
+   ],
+   "lessonId": "a1-u8-l4",
+   "source": "Aber Hallo! A1: 8.2 · Wortschatz & Grammatik A1: P1–P2 (pp. 101–102)"
+  },
+  {
+   "id": "g-prep-two-way",
+   "title": "Two-way prepositions: wo? or wohin?",
+   "level": "A1",
+   "tags": [
+    "Wechselpräpositionen",
+    "two-way prepositions",
+    "in",
+    "an",
+    "auf",
+    "unter",
+    "über",
+    "vor",
+    "hinter",
+    "neben",
+    "zwischen",
+    "wo",
+    "wohin",
+    "im",
+    "ins",
+    "am"
+   ],
+   "text": [
+    "in, an, auf, unter, über, vor, hinter, neben, zwischen take: ACCUSATIVE for movement/direction (wohin?) and DATIVE for location (wo?).",
+    "Short forms: ins (in das), im (in dem), am (an dem), ans (an das). Time expressions take the dative: am Montag, im Mai, vor einer Woche."
+   ],
+   "italian": "",
+   "table": [
+    [
+     "Question",
+     "Case",
+     "Example"
+    ],
+    [
+     "Wohin?",
+     "Akkusativ",
+     "Ich gehe in den Park."
+    ],
+    [
+     "Wo?",
+     "Dativ",
+     "Ich bin im Park."
+    ]
+   ],
+   "examples": [
+    "Ich lege das Handy auf den Tisch. → Das Handy liegt auf dem Tisch."
+   ],
+   "mistakes": [
+    "\"Ich gehe in dem Park\" → in den Park."
+   ],
+   "lessonId": "a1-u9-l1",
+   "source": "Your notes: Wechselpräpositionen · Aber Hallo! A2: 5.2 · Wortschatz & Grammatik A2: Q3 (p. 105)"
+  },
+  {
+   "id": "g-position-verbs",
+   "title": "liegen/legen, stehen/stellen, sitzen/setzen, hängen",
+   "level": "A1",
+   "tags": [
+    "position verbs",
+    "liegen",
+    "legen",
+    "stehen",
+    "stellen",
+    "sitzen",
+    "setzen",
+    "hängen",
+    "wo",
+    "wohin"
+   ],
+   "text": [
+    "Flat things lie (liegen), upright things stand (stehen) – a bottle \"steht\" in the fridge."
+   ],
+   "italian": "",
+   "table": [
+    [
+     "Position (wo? + Dativ)",
+     "Action (wohin? + Akkusativ)"
+    ],
+    [
+     "liegen (lag, hat gelegen)",
+     "legen (legte, hat gelegt)"
+    ],
+    [
+     "stehen (stand, hat gestanden)",
+     "stellen (stellte, hat gestellt)"
+    ],
+    [
+     "sitzen (saß, hat gesessen)",
+     "(sich) setzen (setzte, hat gesetzt)"
+    ],
+    [
+     "hängen (hing, hat gehangen)",
+     "hängen (hängte, hat gehängt)"
+    ]
+   ],
+   "examples": [
+    "Ich lege das Buch auf den Tisch. Jetzt liegt es auf dem Tisch."
+   ],
+   "mistakes": [
+    "\"Ich liege das Handy auf den Tisch\" → lege."
+   ],
+   "lessonId": "a1-u9-l2",
+   "source": "Aber Hallo! A2: 5.3 (Ähnliche Verben) · Your notes: most important verbs"
+  },
+  {
+   "id": "g-weil",
+   "title": "Subordinate clauses: weil (verb at the end)",
+   "level": "A2",
+   "tags": [
+    "weil",
+    "Nebensatz",
+    "subordinate clause",
+    "verb at the end",
+    "because",
+    "deshalb",
+    "denn"
+   ],
+   "text": [
+    "In a subordinate clause the conjugated verb goes to the END. If the subordinate clause comes first, the main clause starts with the verb (verb, verb at the comma)."
+   ],
+   "italian": "",
+   "table": [
+    [
+     "Word",
+     "Type",
+     "Word order"
+    ],
+    [
+     "weil",
+     "subordinating",
+     "verb at the end"
+    ],
+    [
+     "denn",
+     "position 0",
+     "normal"
+    ],
+    [
+     "deshalb",
+     "adverb (position 1)",
+     "verb next"
+    ]
+   ],
+   "examples": [
+    "Ich komme später, weil ich den Bus verpasst habe.",
+    "Weil der Zug Verspätung hat, komme ich später."
+   ],
+   "mistakes": [
+    "\"weil ich wohne in Deutschland\" → weil ich in Deutschland wohne."
+   ],
+   "lessonId": "a2-u1-l1",
+   "source": "Aber Hallo! A2: 1.1 · Wortschatz & Grammatik A2 (Nebensätze)"
+  },
+  {
+   "id": "g-dass",
+   "title": "dass-clauses",
+   "level": "A2",
+   "tags": [
+    "dass",
+    "that",
+    "Nebensatz",
+    "glauben",
+    "wissen",
+    "hoffen",
+    "meinen"
+   ],
+   "text": [
+    "After verbs of saying, thinking and feeling (sagen, glauben, wissen, hoffen, finden, es tut mir leid …) use dass + verb at the end. With a modal: … kommen kann."
+   ],
+   "italian": "Like \"che\": So che … = Ich weiß, dass …",
+   "table": [],
+   "examples": [
+    "Ich hoffe, dass es klappt. = I hope it works out."
+   ],
+   "mistakes": [
+    "\"das\" (article/pronoun) vs \"dass\" (conjunction, double s)."
+   ],
+   "lessonId": "a2-u1-l2",
+   "source": "Aber Hallo! A2: 3.1 · Wortschatz & Grammatik A2 (Nebensätze)"
+  },
+  {
+   "id": "g-modal-past",
+   "title": "Simple past of modal verbs",
+   "level": "A2",
+   "tags": [
+    "konnte",
+    "musste",
+    "wollte",
+    "durfte",
+    "sollte",
+    "Präteritum",
+    "modal past"
+   ],
+   "text": [
+    "Modal verbs use the simple past in speech. Drop the umlaut and add -te. No ending for ich and er/sie/es."
+   ],
+   "italian": "",
+   "table": [
+    [
+     "",
+     "können",
+     "müssen",
+     "dürfen",
+     "wollen",
+     "sollen"
+    ],
+    [
+     "ich / er",
+     "konnte",
+     "musste",
+     "durfte",
+     "wollte",
+     "sollte"
+    ],
+    [
+     "du",
+     "konntest",
+     "musstest",
+     "durftest",
+     "wolltest",
+     "solltest"
+    ],
+    [
+     "wir / sie",
+     "konnten",
+     "mussten",
+     "durften",
+     "wollten",
+     "sollten"
+    ]
+   ],
+   "examples": [
+    "Ich konnte gestern nicht kommen. = I couldn't come yesterday."
+   ],
+   "mistakes": [
+    "könnte / müsste (with umlaut) = Konjunktiv II (\"could / would have to\"), not past."
+   ],
+   "lessonId": "a2-u1-l3",
+   "source": "Aber Hallo! A2: 1.3 · Wortschatz & Grammatik A2 (Präteritum)"
+  },
+  {
+   "id": "g-comparison",
+   "title": "Comparative and superlative",
+   "level": "A2",
+   "tags": [
+    "comparison",
+    "Komparativ",
+    "Superlativ",
+    "als",
+    "wie",
+    "besser",
+    "am besten",
+    "mehr",
+    "lieber"
+   ],
+   "text": [
+    "Comparative: + -er (… als). Superlative: am …-sten, or der/die/das …-ste. Many short adjectives add an umlaut (alt → älter)."
+   ],
+   "italian": "",
+   "table": [
+    [
+     "Base",
+     "Comparative",
+     "Superlative"
+    ],
+    [
+     "gut",
+     "besser",
+     "am besten"
+    ],
+    [
+     "viel",
+     "mehr",
+     "am meisten"
+    ],
+    [
+     "gern",
+     "lieber",
+     "am liebsten"
+    ],
+    [
+     "hoch",
+     "höher",
+     "am höchsten"
+    ],
+    [
+     "nah",
+     "näher",
+     "am nächsten"
+    ],
+    [
+     "groß",
+     "größer",
+     "am größten"
+    ]
+   ],
+   "examples": [
+    "Der Zug ist schneller als der Bus. / Er ist so alt wie ich."
+   ],
+   "mistakes": [
+    "\"älter wie ich\" → älter als ich."
+   ],
+   "lessonId": "a2-u2-l1",
+   "source": "Aber Hallo! A2: 3.2 · Your notes: Important adjectives"
+  },
+  {
+   "id": "g-adj-def",
+   "title": "Adjective endings after der / die / das",
+   "level": "A2",
+   "tags": [
+    "adjective endings",
+    "Adjektivdeklination",
+    "der",
+    "dieser",
+    "-e",
+    "-en",
+    "weak declension"
+   ],
+   "text": [
+    "After der/die/das (and dieser, jeder, welcher): only -e or -en. -e in the 5 places below, -en everywhere else."
+   ],
+   "italian": "",
+   "table": [
+    [
+     "",
+     "masc.",
+     "fem.",
+     "neut.",
+     "plural"
+    ],
+    [
+     "Nom.",
+     "der neue",
+     "die neue",
+     "das neue",
+     "die neuen"
+    ],
+    [
+     "Akk.",
+     "den neuen",
+     "die neue",
+     "das neue",
+     "die neuen"
+    ],
+    [
+     "Dat.",
+     "dem neuen",
+     "der neuen",
+     "dem neuen",
+     "den neuen"
+    ],
+    [
+     "Gen.",
+     "des neuen",
+     "der neuen",
+     "des neuen",
+     "der neuen"
+    ]
+   ],
+   "examples": [
+    "Ich nehme den schwarzen Mantel. = I'll take the black coat."
+   ],
+   "mistakes": [
+    "\"den neue Kollegen\" → den neuen Kollegen."
+   ],
+   "lessonId": "a2-u2-l2",
+   "source": "Aber Hallo! A2: 2.3 · Wortschatz & Grammatik A2 (Adjektivdeklination)"
+  },
+  {
+   "id": "g-adj-indef",
+   "title": "Adjective endings after ein / kein / mein",
+   "level": "A2",
+   "tags": [
+    "adjective endings",
+    "ein",
+    "kein",
+    "mein",
+    "-er",
+    "-es",
+    "mixed declension"
+   ],
+   "text": [
+    "Where ein/kein/mein has no ending (masc. nom., neut. nom./acc.), the adjective shows the gender: -er / -es. Otherwise as after der: -e or -en. Without any article, the adjective takes the article's ending (guter Kaffee, mit kaltem Wasser)."
+   ],
+   "italian": "",
+   "table": [
+    [
+     "",
+     "masc.",
+     "fem.",
+     "neut.",
+     "plural (kein/mein)"
+    ],
+    [
+     "Nom.",
+     "ein neuer",
+     "eine neue",
+     "ein neues",
+     "keine neuen"
+    ],
+    [
+     "Akk.",
+     "einen neuen",
+     "eine neue",
+     "ein neues",
+     "keine neuen"
+    ],
+    [
+     "Dat.",
+     "einem neuen",
+     "einer neuen",
+     "einem neuen",
+     "keinen neuen"
+    ]
+   ],
+   "examples": [
+    "Er hat ein gutes Gehalt. = He has a good salary."
+   ],
+   "mistakes": [
+    "\"ein interessante Projekt\" → ein interessantes Projekt."
+   ],
+   "lessonId": "a2-u2-l3",
+   "source": "Aber Hallo! A2: 2.3 · Wortschatz & Grammatik A2 (Adjektivdeklination)"
+  },
+  {
+   "id": "g-reflexive",
+   "title": "Reflexive verbs",
+   "level": "A2",
+   "tags": [
+    "reflexive verbs",
+    "sich",
+    "mich",
+    "dich",
+    "uns",
+    "euch",
+    "mir",
+    "dir"
+   ],
+   "text": [
+    "The reflexive pronoun refers back to the subject. With another accusative object, ich/du take the dative form (mir/dir)."
+   ],
+   "italian": "Like \"mi lavo / mi lavo le mani\" = ich wasche mich / ich wasche mir die Hände.",
+   "table": [
+    [
+     "Subject",
+     "Accusative",
+     "Dative"
+    ],
+    [
+     "ich",
+     "mich",
+     "mir"
+    ],
+    [
+     "du",
+     "dich",
+     "dir"
+    ],
+    [
+     "er / sie / es / man",
+     "sich",
+     "sich"
+    ],
+    [
+     "wir",
+     "uns",
+     "uns"
+    ],
+    [
+     "ihr",
+     "euch",
+     "euch"
+    ],
+    [
+     "sie / Sie",
+     "sich",
+     "sich"
+    ]
+   ],
+   "examples": [],
+   "mistakes": [
+    "Some verbs are reflexive in German but not in English/Italian: sich beeilen, sich freuen, sich bewerben."
+   ],
+   "lessonId": "a2-u3-l1",
+   "source": "Aber Hallo! A2: 3.3 · Your notes: most important verbs"
+  },
+  {
+   "id": "g-verb-prep",
+   "title": "Verbs with fixed prepositions",
+   "level": "A2",
+   "tags": [
+    "verbs with prepositions",
+    "Verben mit Präpositionen",
+    "warten auf",
+    "denken an",
+    "sich interessieren für"
+   ],
+   "text": [
+    "Many verbs take a fixed preposition – learn them as a chunk with the case."
+   ],
+   "italian": "",
+   "table": [
+    [
+     "Verb",
+     "Preposition + case",
+     "Meaning"
+    ],
+    [
+     "warten",
+     "auf + A",
+     "wait for"
+    ],
+    [
+     "sich freuen",
+     "auf + A / über + A",
+     "look forward to / be pleased about"
+    ],
+    [
+     "sich interessieren",
+     "für + A",
+     "be interested in"
+    ],
+    [
+     "denken",
+     "an + A",
+     "think of"
+    ],
+    [
+     "sich kümmern",
+     "um + A",
+     "take care of"
+    ],
+    [
+     "teilnehmen",
+     "an + D",
+     "take part in"
+    ],
+    [
+     "sprechen",
+     "mit + D / über + A",
+     "talk to / about"
+    ],
+    [
+     "sich ärgern",
+     "über + A",
+     "be annoyed about"
+    ],
+    [
+     "fragen",
+     "nach + D",
+     "ask about"
+    ],
+    [
+     "abhängen",
+     "von + D",
+     "depend on"
+    ],
+    [
+     "sich bewerben",
+     "um + A / bei + D",
+     "apply for / at"
+    ]
+   ],
+   "examples": [],
+   "mistakes": [
+    "Don't translate literally: wait FOR = warten AUF."
+   ],
+   "lessonId": "a2-u3-l2",
+   "source": "Aber Hallo! A2: 4.1 · Wortschatz & Grammatik A2 (Verben mit Präpositionen)"
+  },
+  {
+   "id": "g-wo-da",
+   "title": "wo(r)- and da(r)- + preposition",
+   "level": "A2",
+   "tags": [
+    "Pronominaladverbien",
+    "darauf",
+    "dafür",
+    "daran",
+    "worauf",
+    "wofür",
+    "woran",
+    "damit"
+   ],
+   "text": [
+    "For THINGS: question = wo + preposition, answer = da + preposition. Add -r- if the preposition starts with a vowel (worauf, darüber). For PEOPLE: preposition + wen/wem or pronoun (Auf wen? – Auf ihn)."
+   ],
+   "italian": "",
+   "table": [],
+   "examples": [
+    "Worauf wartest du? – Ich warte darauf.",
+    "Auf wen wartest du? – Auf meinen Kollegen."
+   ],
+   "mistakes": [
+    "\"Ich freue mich dafür\" → darauf (freuen auf)."
+   ],
+   "lessonId": "a2-u3-l3",
+   "source": "Aber Hallo! A2: 4.2 · Wortschatz & Grammatik A2 (Pronominaladverbien)"
+  },
+  {
+   "id": "g-wenn",
+   "title": "Conditions with wenn",
+   "level": "A2",
+   "tags": [
+    "wenn",
+    "if",
+    "condition",
+    "konditional",
+    "Nebensatz"
+   ],
+   "text": [
+    "wenn = if (real condition) and whenever. Verb at the end; if the wenn-clause is first, the main clause starts with the verb. Often \"dann\" follows."
+   ],
+   "italian": "",
+   "table": [],
+   "examples": [
+    "Wenn ich Zeit habe, rufe ich dich an. = If I have time, I'll call you."
+   ],
+   "mistakes": [
+    "\"if = whether\" is ob, not wenn: Ich weiß nicht, ob …"
+   ],
+   "lessonId": "a2-u4-l1",
+   "source": "Aber Hallo! A2: 4.3 · Wortschatz & Grammatik A2 (Nebensätze)"
+  },
+  {
+   "id": "g-konj2",
+   "title": "Konjunktiv II: polite requests and wishes",
+   "level": "A2",
+   "tags": [
+    "Konjunktiv II",
+    "würde",
+    "hätte",
+    "wäre",
+    "könnte",
+    "sollte",
+    "polite",
+    "wishes",
+    "unreal conditions"
+   ],
+   "text": [
+    "Unreal condition: Wenn ich mehr Zeit hätte, würde ich reisen."
+   ],
+   "italian": "Like the Italian conditional (vorrei, potrebbe) and congiuntivo (se avessi tempo).",
+   "table": [
+    [
+     "Base",
+     "Konjunktiv II",
+     "Use"
+    ],
+    [
+     "werden",
+     "würde + infinitive",
+     "most verbs"
+    ],
+    [
+     "haben",
+     "hätte",
+     "Ich hätte gern …"
+    ],
+    [
+     "sein",
+     "wäre",
+     "Das wäre toll."
+    ],
+    [
+     "können",
+     "könnte",
+     "Könnten Sie …?"
+    ],
+    [
+     "sollen",
+     "sollte",
+     "Du solltest … (advice)"
+    ],
+    [
+     "müssen",
+     "müsste",
+     "I would have to"
+    ]
+   ],
+   "examples": [
+    "Könnten Sie mir das bitte schicken? = Could you send me that, please?"
+   ],
+   "mistakes": [],
+   "lessonId": "a2-u4-l2",
+   "source": "Aber Hallo! A2: 5.1 · Wortschatz & Grammatik A2 (Konjunktiv II)"
+  },
+  {
+   "id": "g-indirect",
+   "title": "Indirect questions: ob and W-words",
+   "level": "A2",
+   "tags": [
+    "indirect questions",
+    "ob",
+    "whether",
+    "Fragesätze",
+    "polite questions"
+   ],
+   "text": [
+    "Yes/no question → ob. W-question → keep the W-word. In both cases the verb goes to the end. Polite starters: Wissen Sie, …? Können Sie mir sagen, …?"
+   ],
+   "italian": "",
+   "table": [],
+   "examples": [
+    "Wissen Sie, wo das Büro ist? / Ich weiß nicht, ob er kommt."
+   ],
+   "mistakes": [
+    "\"Wissen Sie, wo ist …\" → wo … ist."
+   ],
+   "lessonId": "a2-u4-l3",
+   "source": "Aber Hallo! A2: 7.3 · Wortschatz & Grammatik A2 (Nebensätze)"
+  },
+  {
+   "id": "g-praeteritum",
+   "title": "Simple past (Präteritum)",
+   "level": "A2",
+   "tags": [
+    "Präteritum",
+    "Imperfekt",
+    "simple past",
+    "ging",
+    "kam",
+    "sah",
+    "gab",
+    "written past"
+   ],
+   "text": [
+    "Used in writing and stories. Regular: stem + -te (wohnte, arbeitete). Irregular: new stem, no ending for ich/er (ging, kam). Mixed: dachte, brachte, wusste, kannte.",
+    "Plusquamperfekt (past before the past) = hatte/war + participle: Ich hatte schon gegessen."
+   ],
+   "italian": "",
+   "table": [
+    [
+     "Person",
+     "regular (machen)",
+     "irregular (gehen)"
+    ],
+    [
+     "ich",
+     "machte",
+     "ging"
+    ],
+    [
+     "du",
+     "machtest",
+     "gingst"
+    ],
+    [
+     "er / sie / es",
+     "machte",
+     "ging"
+    ],
+    [
+     "wir",
+     "machten",
+     "gingen"
+    ],
+    [
+     "ihr",
+     "machtet",
+     "gingt"
+    ],
+    [
+     "sie / Sie",
+     "machten",
+     "gingen"
+    ]
+   ],
+   "examples": [],
+   "mistakes": [
+    "\"gehte\" → ging."
+   ],
+   "lessonId": "a2-u5-l1",
+   "source": "Aber Hallo! A2: 6.1 · Wortschatz & Grammatik A2 (Präteritum)"
+  },
+  {
+   "id": "g-als-wenn",
+   "title": "Time clauses: als, wenn, bevor, nachdem, während, bis",
+   "level": "A2",
+   "tags": [
+    "als",
+    "wenn",
+    "bevor",
+    "nachdem",
+    "während",
+    "bis",
+    "seitdem",
+    "temporal"
+   ],
+   "text": [],
+   "italian": "",
+   "table": [
+    [
+     "Conjunction",
+     "Use"
+    ],
+    [
+     "als",
+     "one event/period in the past"
+    ],
+    [
+     "wenn",
+     "present/future, or repeated in the past (immer wenn)"
+    ],
+    [
+     "bevor",
+     "before"
+    ],
+    [
+     "nachdem",
+     "after (+ Plusquamperfekt for the past)"
+    ],
+    [
+     "während",
+     "while"
+    ],
+    [
+     "bis",
+     "until"
+    ],
+    [
+     "seitdem",
+     "since"
+    ]
+   ],
+   "examples": [
+    "Als ich nach Deutschland kam, sprach ich kein Deutsch."
+   ],
+   "mistakes": [
+    "\"Wenn ich 2025 nach Dortmund kam\" → Als."
+   ],
+   "lessonId": "a2-u5-l2",
+   "source": "Aber Hallo! A2: 6.3 · Wortschatz & Grammatik A2 (Temporale Nebensätze)"
+  },
+  {
+   "id": "g-genitive",
+   "title": "Genitive and n-declension",
+   "level": "A2",
+   "tags": [
+    "Genitiv",
+    "genitive",
+    "des",
+    "wegen",
+    "trotz",
+    "während",
+    "n-Deklination",
+    "Kunde",
+    "Kollege",
+    "Herr"
+   ],
+   "text": [
+    "Genitive (whose?): des + -(e)s for masc./neut., der for fem./plural. Prepositions: wegen, trotz, während, innerhalb, statt. In speech, \"von + dative\" is common.",
+    "n-declension: some masculine nouns (Kollege, Kunde, Herr, Mensch, Nachbar, Praktikant, Student, Name) add -(e)n in every case except nominative singular."
+   ],
+   "italian": "",
+   "table": [],
+   "examples": [
+    "Das ist das Büro des Chefs. / Ich spreche mit dem Kunden."
+   ],
+   "mistakes": [
+    "\"den Kollege\" → den Kollegen."
+   ],
+   "lessonId": "a2-u5-l3",
+   "source": "Aber Hallo! A2: 2.1, 2.2 · Wortschatz & Grammatik A2 (Genitiv, n-Deklination)"
+  },
+  {
+   "id": "g-zu-inf",
+   "title": "Infinitive with zu",
+   "level": "A2",
+   "tags": [
+    "zu",
+    "Infinitiv mit zu",
+    "Lust haben",
+    "vergessen",
+    "versuchen",
+    "anzurufen"
+   ],
+   "text": [
+    "After many verbs and expressions (vergessen, versuchen, anfangen, aufhören, vorhaben, Lust/Zeit haben, es ist wichtig …) use zu + infinitive at the end. Separable verbs: anzurufen. Modal verbs NEVER take zu."
+   ],
+   "italian": "",
+   "table": [],
+   "examples": [
+    "Vergiss nicht, die Tür abzuschließen. = Don't forget to lock the door."
+   ],
+   "mistakes": [
+    "\"Ich kann gut zu kochen\" → Ich kann gut kochen."
+   ],
+   "lessonId": "a2-u6-l1",
+   "source": "Wortschatz & Grammatik A2 (Infinitiv mit zu) · Aber Hallo! B1 (zu + Infinitiv)"
+  },
+  {
+   "id": "g-um-zu",
+   "title": "Purpose: um … zu and damit",
+   "level": "A2",
+   "tags": [
+    "um zu",
+    "damit",
+    "purpose",
+    "Finalsatz",
+    "in order to",
+    "so that",
+    "wozu"
+   ],
+   "text": [
+    "Same subject → um … zu + infinitive. Different subject → damit + verb at the end. Question: Wozu?"
+   ],
+   "italian": "um … zu = \"per + infinito\"; damit = \"affinché\".",
+   "table": [],
+   "examples": [
+    "Ich lerne Deutsch, um besser zu arbeiten.",
+    "Ich spreche langsam, damit du mich verstehst."
+   ],
+   "mistakes": [
+    "\"für die Prüfung zu bestehen\" → um die Prüfung zu bestehen."
+   ],
+   "lessonId": "a2-u6-l2",
+   "source": "Aber Hallo! A2: 7.1 · Wortschatz & Grammatik A2 (Finalsätze)"
+  },
+  {
+   "id": "g-passive",
+   "title": "Passive (process): werden + participle",
+   "level": "A2",
+   "tags": [
+    "Passiv",
+    "passive",
+    "werden",
+    "wurde",
+    "participle",
+    "process",
+    "von"
+   ],
+   "text": [
+    "Focus on the action, not the person: werden (position 2) + participle (end). Past: wurde. The doer, if needed: von + dative."
+   ],
+   "italian": "",
+   "table": [
+    [
+     "Tense",
+     "Example"
+    ],
+    [
+     "present",
+     "Die Ware wird geliefert."
+    ],
+    [
+     "past",
+     "Die Ware wurde geliefert."
+    ],
+    [
+     "with modal",
+     "Die Ware muss geliefert werden."
+    ]
+   ],
+   "examples": [
+    "In Dortmund werden Verschlüsse produziert."
+   ],
+   "mistakes": [
+    "\"Die Ware ist morgen geliefert\" → wird."
+   ],
+   "lessonId": "a2-u6-l3",
+   "source": "Wortschatz & Grammatik A2 (Passiv) · Aber Hallo! B1 (Passiv)"
+  },
+  {
+   "id": "g-relative",
+   "title": "Relative clauses",
+   "level": "A2",
+   "tags": [
+    "Relativsatz",
+    "relative clause",
+    "der",
+    "den",
+    "dem",
+    "denen",
+    "who",
+    "which",
+    "that"
+   ],
+   "text": [
+    "The relative pronoun takes its GENDER/NUMBER from the noun before and its CASE from its role in the clause. Verb at the end; commas around the clause."
+   ],
+   "italian": "",
+   "table": [
+    [
+     "",
+     "masc.",
+     "fem.",
+     "neut.",
+     "plural"
+    ],
+    [
+     "Nom.",
+     "der",
+     "die",
+     "das",
+     "die"
+    ],
+    [
+     "Akk.",
+     "den",
+     "die",
+     "das",
+     "die"
+    ],
+    [
+     "Dat.",
+     "dem",
+     "der",
+     "dem",
+     "denen"
+    ]
+   ],
+   "examples": [
+    "Das ist der Kunde, den ich angerufen habe."
+   ],
+   "mistakes": [
+    "English often drops \"that\"; German never drops the relative pronoun."
+   ],
+   "lessonId": "a2-u6-l4",
+   "source": "Aber Hallo! A2: 6.2 · Wortschatz & Grammatik A2 (Relativsätze)"
+  },
+  {
+   "id": "g-future",
+   "title": "Future: werden + infinitive",
+   "level": "A2",
+   "tags": [
+    "Futur I",
+    "future",
+    "werden",
+    "plans",
+    "wird"
+   ],
+   "text": [
+    "werden (position 2) + infinitive (end). Used for plans, predictions and promises. In everyday speech the present + time word is common: Morgen rufe ich dich an."
+   ],
+   "italian": "",
+   "table": [
+    [
+     "ich werde",
+     "du wirst",
+     "er wird"
+    ],
+    [
+     "wir werden",
+     "ihr werdet",
+     "sie werden"
+    ]
+   ],
+   "examples": [
+    "Ich werde mich um die Stelle bewerben."
+   ],
+   "mistakes": [],
+   "lessonId": "a2-u7-l1",
+   "source": "Aber Hallo! A2: 8.2 · Wortschatz & Grammatik A2 (Futur I)"
+  },
+  {
+   "id": "g-connectors",
+   "title": "Connectors: trotzdem, deshalb, obwohl, two-part conjunctions",
+   "level": "A2",
+   "tags": [
+    "trotzdem",
+    "deshalb",
+    "deswegen",
+    "obwohl",
+    "entweder oder",
+    "weder noch",
+    "sowohl als auch",
+    "außerdem",
+    "zuerst",
+    "danach"
+   ],
+   "text": [],
+   "italian": "",
+   "table": [
+    [
+     "Type",
+     "Words",
+     "Word order"
+    ],
+    [
+     "adverbs (position 1)",
+     "deshalb, deswegen, trotzdem, außerdem, danach",
+     "verb next"
+    ],
+    [
+     "subordinating",
+     "weil, obwohl, dass, wenn",
+     "verb at the end"
+    ],
+    [
+     "two-part",
+     "entweder … oder, weder … noch, sowohl … als auch, nicht nur … sondern auch",
+     "normal"
+    ]
+   ],
+   "examples": [
+    "Obwohl ich müde bin, arbeite ich weiter. = Es regnet, trotzdem gehe ich spazieren."
+   ],
+   "mistakes": [],
+   "lessonId": "a2-u7-l2",
+   "source": "Aber Hallo! A2: 8.3 · Wortschatz & Grammatik A2 (Konnektoren)"
+  },
+  {
+   "id": "g-indefinite",
+   "title": "Indefinite pronouns and demonstratives",
+   "level": "A2",
+   "tags": [
+    "jemand",
+    "niemand",
+    "etwas",
+    "nichts",
+    "man",
+    "einer",
+    "keiner",
+    "dieser",
+    "welcher"
+   ],
+   "text": [
+    "jemand ↔ niemand, etwas ↔ nichts, alle, man (= people in general, verb in 3rd sg). ein-/kein- as pronouns show the gender: einer, eine, eins / keiner, keine, keins. dieser and welcher take der/die/das endings."
+   ],
+   "italian": "",
+   "table": [],
+   "examples": [
+    "Hast du ein Ladekabel? – Nein, ich habe keins."
+   ],
+   "mistakes": [
+    "No double negation: \"nicht nichts\" → nichts."
+   ],
+   "lessonId": "a2-u7-l3",
+   "source": "Aber Hallo! A2: 7.2, 8.1 · Wortschatz & Grammatik A2 (Pronomen)"
+  },
+  {
+   "id": "v-chunks-work",
+   "title": "Vocabulary: useful phrases at work",
+   "level": "A1–A2",
+   "tags": [
+    "work",
+    "office",
+    "phrases",
+    "chunks",
+    "Besprechung",
+    "Termin",
+    "Arbeit",
+    "vocabulary topic"
+   ],
+   "text": [
+    "Learn these as whole chunks."
+   ],
+   "italian": "",
+   "table": [
+    [
+     "German",
+     "English"
+    ],
+    [
+     "einen Termin vereinbaren",
+     "to make an appointment"
+    ],
+    [
+     "an einer Besprechung teilnehmen",
+     "to attend a meeting"
+    ],
+    [
+     "eine E-Mail schicken / beantworten",
+     "to send / answer an email"
+    ],
+    [
+     "Überstunden machen",
+     "to work overtime"
+    ],
+    [
+     "im Homeoffice arbeiten",
+     "to work from home"
+    ],
+    [
+     "sich krankmelden",
+     "to call in sick"
+    ],
+    [
+     "Urlaub nehmen",
+     "to take holiday"
+    ],
+    [
+     "eine Frist einhalten",
+     "to meet a deadline"
+    ],
+    [
+     "Bescheid sagen / geben",
+     "to let someone know"
+    ],
+    [
+     "Ich melde mich.",
+     "I'll get back to you."
+    ]
+   ],
+   "examples": [],
+   "mistakes": [],
+   "source": "Summary of your materials (own words)"
+  },
+  {
+   "id": "v-confusing",
+   "title": "Vocabulary: confusing pairs",
+   "level": "A1–A2",
+   "tags": [
+    "wenn wann als",
+    "kennen wissen",
+    "fragen bitten",
+    "lernen studieren",
+    "confusing words"
+   ],
+   "text": [],
+   "italian": "",
+   "table": [
+    [
+     "Pair",
+     "Difference"
+    ],
+    [
+     "wenn / wann / als",
+     "if, whenever / when? (question) / when (once, past)"
+    ],
+    [
+     "kennen / wissen",
+     "know a person/place / know a fact"
+    ],
+    [
+     "fragen / bitten",
+     "ask a question / ask for (a favour)"
+    ],
+    [
+     "lernen / studieren",
+     "learn / study at university"
+    ],
+    [
+     "nach Hause / zu Hause",
+     "going home / at home"
+    ],
+    [
+     "liegen / legen",
+     "be lying / put down"
+    ],
+    [
+     "seit / vor",
+     "since, for (still going) / ago"
+    ],
+    [
+     "dass / das",
+     "that (conjunction) / the, that (article/pronoun)"
+    ],
+    [
+     "Chef / Koch",
+     "boss / cook (false friend for \"chef\")"
+    ],
+    [
+     "bekommen / become",
+     "to get / werden = to become"
+    ]
+   ],
+   "examples": [],
+   "mistakes": [],
+   "source": "Summary of your materials (own words)"
+  },
+  {
+   "id": "v-time",
+   "title": "Vocabulary: time expressions",
+   "level": "A1–A2",
+   "tags": [
+    "time",
+    "Uhrzeit",
+    "days",
+    "months",
+    "am",
+    "im",
+    "um",
+    "seit",
+    "vor",
+    "time expressions"
+   ],
+   "text": [],
+   "italian": "",
+   "table": [
+    [
+     "Expression",
+     "Preposition + case"
+    ],
+    [
+     "um 9 Uhr",
+     "um (clock time)"
+    ],
+    [
+     "am Montag, am Wochenende, am 3. Mai",
+     "am (days, dates)"
+    ],
+    [
+     "im Mai, im Winter, im Jahr 2026",
+     "im (months, seasons)"
+    ],
+    [
+     "seit einem Jahr",
+     "seit + D (still true)"
+    ],
+    [
+     "vor einer Woche",
+     "vor + D (= ago)"
+    ],
+    [
+     "in zwei Tagen",
+     "in + D (= in the future)"
+    ],
+    [
+     "von 8 bis 17 Uhr",
+     "from … to"
+    ]
+   ],
+   "examples": [],
+   "mistakes": [],
+   "source": "Summary of your materials (own words)"
+  }
+ ]
+}

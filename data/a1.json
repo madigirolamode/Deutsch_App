@@ -1,0 +1,5278 @@
+{
+ "level": "A1",
+ "units": [
+  {
+   "id": "a1-u1",
+   "title": "Hello & introductions",
+   "goal": "Greet people and introduce yourself",
+   "lessons": [
+    {
+     "id": "a1-u1-l1",
+     "title": "Greetings and \"sein\"",
+     "grammar": "g-sein",
+     "source": "Wortschatz & Grammatik A1: A1–A3, A9–A10 (pp. 8–13) · Aber Hallo! A1: 1.2",
+     "words": [
+      {
+       "type": "phrase",
+       "de": "Guten Morgen!",
+       "en": "good morning",
+       "exDe": "Guten Morgen, Frau Weber!",
+       "exEn": "Good morning, Ms Weber!",
+       "id": "w-guten-morgen-good-morning"
+      },
+      {
+       "type": "phrase",
+       "de": "Guten Tag!",
+       "en": "good day / hello (formal)",
+       "exDe": "Guten Tag, ich bin Mattia.",
+       "exEn": "Hello, I am Mattia.",
+       "id": "w-guten-tag-good-day"
+      },
+      {
+       "type": "phrase",
+       "de": "Guten Abend!",
+       "en": "good evening",
+       "exDe": "Guten Abend, Herr Klein!",
+       "exEn": "Good evening, Mr Klein!",
+       "id": "w-guten-abend-good-evening"
+      },
+      {
+       "type": "phrase",
+       "de": "Hallo!",
+       "en": "hi / hello (informal)",
+       "exDe": "Hallo, wie geht's?",
+       "exEn": "Hi, how are you?",
+       "id": "w-hallo-hi"
+      },
+      {
+       "type": "phrase",
+       "de": "Tschüss!",
+       "en": "bye (informal) / see you",
+       "exDe": "Tschüss, bis morgen!",
+       "exEn": "Bye, see you tomorrow!",
+       "id": "w-tschuss-bye-informal"
+      },
+      {
+       "type": "phrase",
+       "de": "Auf Wiedersehen!",
+       "en": "goodbye (formal)",
+       "exDe": "Auf Wiedersehen, Frau Weber!",
+       "exEn": "Goodbye, Ms Weber!",
+       "id": "w-auf-wiedersehen-goodbye-formal"
+      },
+      {
+       "type": "phrase",
+       "de": "Wie geht's?",
+       "en": "how are you? (informal) / how's it going",
+       "exDe": "Hallo Anna, wie geht's?",
+       "exEn": "Hi Anna, how are you?",
+       "id": "w-wie-geht-s-how-are-you-inf"
+      },
+      {
+       "type": "phrase",
+       "de": "Danke, gut.",
+       "en": "fine, thanks / good, thanks",
+       "exDe": "Wie geht's? – Danke, gut.",
+       "exEn": "How are you? – Fine, thanks.",
+       "id": "w-danke-gut-fine-thanks"
+      },
+      {
+       "type": "phrase",
+       "de": "Entschuldigung!",
+       "en": "excuse me / sorry",
+       "exDe": "Entschuldigung, wo ist das Büro?",
+       "exEn": "Excuse me, where is the office?",
+       "id": "w-entschuldigung-excuse-me"
+      },
+      {
+       "type": "phrase",
+       "de": "Freut mich!",
+       "en": "nice to meet you / pleased to meet you",
+       "exDe": "Ich bin Mattia. – Freut mich!",
+       "exEn": "I'm Mattia. – Nice to meet you!",
+       "id": "w-freut-mich-nice-to-meet-yo"
+      },
+      {
+       "type": "verb",
+       "de": "sein",
+       "en": "to be",
+       "present3": "ist",
+       "perfekt": "ist gewesen",
+       "separable": false,
+       "irregular": true,
+       "exDe": "Ich bin neu hier.",
+       "exEn": "I am new here.",
+       "id": "w-sein-to-be"
+      }
+     ],
+     "drills": [
+      {
+       "kind": "gap",
+       "q": "Ich ___ Mattia.",
+       "answers": [
+        "bin"
+       ],
+       "en": "I am Mattia.",
+       "why": "\"sein\" is irregular: ich bin.",
+       "id": "a1-u1-l1-d1"
+      },
+      {
+       "kind": "gap",
+       "q": "Wir ___ Kollegen.",
+       "answers": [
+        "sind"
+       ],
+       "en": "We are colleagues.",
+       "why": "wir sind – the same form as sie (they) and Sie (formal you).",
+       "id": "a1-u1-l1-d2"
+      },
+      {
+       "kind": "gap",
+       "q": "___ bist neu hier, oder?",
+       "answers": [
+        "Du"
+       ],
+       "en": "You are new here, right?",
+       "why": "The form \"bist\" goes only with du.",
+       "id": "a1-u1-l1-d3"
+      },
+      {
+       "kind": "gap",
+       "q": "Frau Weber ___ im Büro.",
+       "answers": [
+        "ist"
+       ],
+       "en": "Ms Weber is in the office.",
+       "why": "er / sie / es → ist.",
+       "id": "a1-u1-l1-d4"
+      },
+      {
+       "kind": "gap",
+       "q": "Ihr ___ sehr nett.",
+       "answers": [
+        "seid"
+       ],
+       "en": "You (all) are very nice.",
+       "why": "ihr → seid.",
+       "id": "a1-u1-l1-d5"
+      },
+      {
+       "kind": "mc",
+       "q": "\"Herr Müller und ich\" = ?",
+       "answer": "wir",
+       "options": [
+        "ihr",
+        "sie"
+       ],
+       "why": "\"Herr Müller und ich\" means \"we\" → wir.",
+       "id": "a1-u1-l1-d6"
+      },
+      {
+       "kind": "spot",
+       "wrong": "Ich bist aus Italien.",
+       "answer": "Ich bin aus Italien.",
+       "why": "With ich the form is \"bin\" – \"bist\" is only for du.",
+       "id": "a1-u1-l1-d7"
+      },
+      {
+       "kind": "order",
+       "answer": "Ich bin neu im Team.",
+       "en": "I am new in the team.",
+       "why": "In a statement the verb is in position 2.",
+       "alts": [],
+       "id": "a1-u1-l1-d8"
+      }
+     ]
+    },
+    {
+     "id": "a1-u1-l2",
+     "title": "Talking about yourself",
+     "grammar": "g-present",
+     "source": "Wortschatz & Grammatik A1: A6–A9, I1–I2 (pp. 11–13, 70–71) · Aber Hallo! A1: 1.1",
+     "words": [
+      {
+       "type": "verb",
+       "de": "heißen",
+       "en": "to be called",
+       "present3": "heißt",
+       "perfekt": "hat geheißen",
+       "separable": false,
+       "irregular": true,
+       "exDe": "Ich heiße Mattia.",
+       "exEn": "My name is Mattia.",
+       "id": "w-heissen-to-be-called"
+      },
+      {
+       "type": "verb",
+       "de": "kommen",
+       "en": "to come",
+       "present3": "kommt",
+       "perfekt": "ist gekommen",
+       "separable": false,
+       "irregular": true,
+       "exDe": "Ich komme aus Italien.",
+       "exEn": "I come from Italy.",
+       "id": "w-kommen-to-come"
+      },
+      {
+       "type": "verb",
+       "de": "wohnen",
+       "en": "to live (reside)",
+       "present3": "wohnt",
+       "perfekt": "hat gewohnt",
+       "separable": false,
+       "irregular": false,
+       "exDe": "Ich wohne in Dortmund.",
+       "exEn": "I live in Dortmund.",
+       "id": "w-wohnen-to-live-reside"
+      },
+      {
+       "type": "verb",
+       "de": "arbeiten",
+       "en": "to work",
+       "present3": "arbeitet",
+       "perfekt": "hat gearbeitet",
+       "separable": false,
+       "irregular": false,
+       "exDe": "Sie arbeitet im Büro.",
+       "exEn": "She works in the office.",
+       "id": "w-arbeiten-to-work"
+      },
+      {
+       "type": "verb",
+       "de": "lernen",
+       "en": "to learn",
+       "present3": "lernt",
+       "perfekt": "hat gelernt",
+       "separable": false,
+       "irregular": false,
+       "exDe": "Wir lernen Deutsch.",
+       "exEn": "We are learning German.",
+       "id": "w-lernen-to-learn"
+      },
+      {
+       "type": "verb",
+       "de": "machen",
+       "en": "to do / to make",
+       "present3": "macht",
+       "perfekt": "hat gemacht",
+       "separable": false,
+       "irregular": false,
+       "exDe": "Was machst du heute?",
+       "exEn": "What are you doing today?",
+       "id": "w-machen-to-do"
+      },
+      {
+       "type": "verb",
+       "de": "trinken",
+       "en": "to drink",
+       "present3": "trinkt",
+       "perfekt": "hat getrunken",
+       "separable": false,
+       "irregular": true,
+       "exDe": "Ich trinke Kaffee.",
+       "exEn": "I drink coffee.",
+       "id": "w-trinken-to-drink"
+      },
+      {
+       "type": "verb",
+       "de": "spielen",
+       "en": "to play",
+       "present3": "spielt",
+       "perfekt": "hat gespielt",
+       "separable": false,
+       "irregular": false,
+       "exDe": "Spielst du Fußball?",
+       "exEn": "Do you play football?",
+       "id": "w-spielen-to-play"
+      },
+      {
+       "type": "verb",
+       "de": "studieren",
+       "en": "to study (at university)",
+       "present3": "studiert",
+       "perfekt": "hat studiert",
+       "separable": false,
+       "irregular": false,
+       "exDe": "Sie studiert Wirtschaft.",
+       "exEn": "She studies economics.",
+       "id": "w-studieren-to-study-at-uni"
+      },
+      {
+       "type": "verb",
+       "de": "brauchen",
+       "en": "to need",
+       "present3": "braucht",
+       "perfekt": "hat gebraucht",
+       "separable": false,
+       "irregular": false,
+       "exDe": "Ich brauche Hilfe.",
+       "exEn": "I need help.",
+       "id": "w-brauchen-to-need"
+      }
+     ],
+     "drills": [
+      {
+       "kind": "gap",
+       "q": "Du ___ in Dortmund. (wohnen)",
+       "answers": [
+        "wohnst"
+       ],
+       "en": "You live in Dortmund.",
+       "why": "du → ending -st: wohn-st.",
+       "id": "a1-u1-l2-d1"
+      },
+      {
+       "kind": "gap",
+       "q": "Er ___ im Büro. (arbeiten)",
+       "answers": [
+        "arbeitet"
+       ],
+       "en": "He works in the office.",
+       "why": "The stem ends in -t, so add an extra -e-: arbeit-e-t.",
+       "id": "a1-u1-l2-d2"
+      },
+      {
+       "kind": "gap",
+       "q": "Wir ___ Deutsch. (lernen)",
+       "answers": [
+        "lernen"
+       ],
+       "en": "We are learning German.",
+       "why": "wir → ending -en.",
+       "id": "a1-u1-l2-d3"
+      },
+      {
+       "kind": "gap",
+       "q": "Ihr ___ eine Pause. (machen)",
+       "answers": [
+        "macht"
+       ],
+       "en": "You (all) are taking a break.",
+       "why": "ihr → ending -t.",
+       "id": "a1-u1-l2-d4"
+      },
+      {
+       "kind": "gap",
+       "q": "Ich ___ Anna. (heißen)",
+       "answers": [
+        "heiße"
+       ],
+       "en": "My name is Anna.",
+       "why": "ich → ending -e.",
+       "id": "a1-u1-l2-d5"
+      },
+      {
+       "kind": "gap",
+       "q": "Du ___ Tom, oder? (heißen)",
+       "answers": [
+        "heißt"
+       ],
+       "en": "Your name is Tom, right?",
+       "why": "The stem ends in -ß, so du only adds -t: du heißt.",
+       "id": "a1-u1-l2-d6"
+      },
+      {
+       "kind": "spot",
+       "wrong": "Sie arbeitest in Berlin.",
+       "answer": "Sie arbeitet in Berlin.",
+       "why": "With sie (she) the ending is -t: arbeit-e-t. \"-st\" is only for du.",
+       "id": "a1-u1-l2-d7"
+      },
+      {
+       "kind": "order",
+       "answer": "Wir trinken jetzt einen Kaffee.",
+       "en": "We are having a coffee now.",
+       "why": "The verb stays in position 2.",
+       "alts": [
+        "Jetzt trinken wir einen Kaffee."
+       ],
+       "id": "a1-u1-l2-d8"
+      }
+     ]
+    },
+    {
+     "id": "a1-u1-l3",
+     "title": "Asking questions",
+     "grammar": "g-questions",
+     "source": "Wortschatz & Grammatik A1: N1–N3 (pp. 94–96) · Aber Hallo! A1: 1.3",
+     "words": [
+      {
+       "type": "question word",
+       "de": "wer",
+       "en": "who",
+       "exDe": "Wer ist das?",
+       "exEn": "Who is that?",
+       "id": "w-wer-who"
+      },
+      {
+       "type": "question word",
+       "de": "was",
+       "en": "what",
+       "exDe": "Was machst du?",
+       "exEn": "What are you doing?",
+       "id": "w-was-what"
+      },
+      {
+       "type": "question word",
+       "de": "wo",
+       "en": "where",
+       "exDe": "Wo wohnst du?",
+       "exEn": "Where do you live?",
+       "id": "w-wo-where"
+      },
+      {
+       "type": "question word",
+       "de": "woher",
+       "en": "where from",
+       "exDe": "Woher kommst du?",
+       "exEn": "Where do you come from?",
+       "id": "w-woher-where-from"
+      },
+      {
+       "type": "question word",
+       "de": "wohin",
+       "en": "where to",
+       "exDe": "Wohin gehst du?",
+       "exEn": "Where are you going?",
+       "id": "w-wohin-where-to"
+      },
+      {
+       "type": "question word",
+       "de": "wie",
+       "en": "how",
+       "exDe": "Wie heißen Sie?",
+       "exEn": "What is your name?",
+       "id": "w-wie-how"
+      },
+      {
+       "type": "question word",
+       "de": "wann",
+       "en": "when",
+       "exDe": "Wann beginnt die Besprechung?",
+       "exEn": "When does the meeting start?",
+       "id": "w-wann-when"
+      },
+      {
+       "type": "question word",
+       "de": "warum",
+       "en": "why",
+       "exDe": "Warum lernst du Deutsch?",
+       "exEn": "Why are you learning German?",
+       "id": "w-warum-why"
+      },
+      {
+       "type": "question word",
+       "de": "wie viel",
+       "en": "how much",
+       "exDe": "Wie viel kostet das?",
+       "exEn": "How much does that cost?",
+       "id": "w-wie-viel-how-much"
+      },
+      {
+       "type": "noun",
+       "article": "die",
+       "de": "die Sprache",
+       "noun": "Sprache",
+       "plural": "die Sprachen",
+       "en": "language",
+       "exDe": "Welche Sprachen sprichst du?",
+       "exEn": "Which languages do you speak?",
+       "id": "w-die-sprache-language"
+      },
+      {
+       "type": "noun",
+       "article": "das",
+       "de": "das Land",
+       "noun": "Land",
+       "plural": "die Länder",
+       "en": "country",
+       "exDe": "Das Land ist sehr schön.",
+       "exEn": "The country is very beautiful.",
+       "id": "w-das-land-country"
+      }
+     ],
+     "drills": [
+      {
+       "kind": "order",
+       "answer": "Woher kommst du?",
+       "en": "Where do you come from?",
+       "why": "W-question: question word – verb – subject.",
+       "alts": [],
+       "id": "a1-u1-l3-d1"
+      },
+      {
+       "kind": "order",
+       "answer": "Kommst du aus Italien?",
+       "en": "Do you come from Italy?",
+       "why": "Yes/no question: the verb comes first.",
+       "alts": [],
+       "id": "a1-u1-l3-d2"
+      },
+      {
+       "kind": "order",
+       "answer": "Ich wohne seit Juni in Dortmund.",
+       "en": "I have lived in Dortmund since June.",
+       "why": "Statement: the verb is in position 2.",
+       "alts": [
+        "Seit Juni wohne ich in Dortmund."
+       ],
+       "id": "a1-u1-l3-d3"
+      },
+      {
+       "kind": "gap",
+       "q": "___ wohnst du? – In Dortmund.",
+       "answers": [
+        "Wo"
+       ],
+       "en": "Where do you live? – In Dortmund.",
+       "why": "Asking for a place → wo.",
+       "id": "a1-u1-l3-d4"
+      },
+      {
+       "kind": "gap",
+       "q": "___ kommst du? – Aus Italien.",
+       "answers": [
+        "Woher"
+       ],
+       "en": "Where are you from? – From Italy.",
+       "why": "Asking for the origin → woher.",
+       "id": "a1-u1-l3-d5"
+      },
+      {
+       "kind": "gap",
+       "q": "___ beginnt der Kurs? – Um 9 Uhr.",
+       "answers": [
+        "Wann"
+       ],
+       "en": "When does the course start? – At 9.",
+       "why": "Asking for a time → wann.",
+       "id": "a1-u1-l3-d6"
+      },
+      {
+       "kind": "spot",
+       "wrong": "Wo du wohnst?",
+       "answer": "Wo wohnst du?",
+       "why": "In a W-question the verb comes directly after the question word.",
+       "id": "a1-u1-l3-d7"
+      },
+      {
+       "kind": "mc",
+       "q": "\"Sprichst du Deutsch?\" is …",
+       "answer": "a yes/no question",
+       "options": [
+        "a W-question",
+        "a statement"
+       ],
+       "why": "The verb in position 1 makes a yes/no question.",
+       "id": "a1-u1-l3-d8"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a1-u2",
+   "title": "Family and people",
+   "goal": "Talk about your family and the people around you",
+   "lessons": [
+    {
+     "id": "a1-u2-l1",
+     "title": "Family",
+     "grammar": "g-articles-nom",
+     "source": "Wortschatz & Grammatik A1: A12–A14, J1–J2 (pp. 15–16, 79–80) · Aber Hallo! A1: 2.2",
+     "words": [
+      {
+       "type": "noun",
+       "article": "die",
+       "de": "die Familie",
+       "noun": "Familie",
+       "plural": "die Familien",
+       "en": "family",
+       "exDe": "Meine Familie wohnt in Italien.",
+       "exEn": "My family lives in Italy.",
+       "id": "w-die-familie-family"
+      },
+      {
+       "type": "noun",
+       "article": "die",
+       "de": "die Mutter",
+       "noun": "Mutter",
+       "plural": "die Mütter",
+       "en": "mother",
+       "exDe": "Meine Mutter heißt Maria.",
+       "exEn": "My mother's name is Maria.",
+       "id": "w-die-mutter-mother"
+      },
+      {
+       "type": "noun",
+       "article": "der",
+       "de": "der Vater",
+       "noun": "Vater",
+       "plural": "die Väter",
+       "en": "father",
+       "exDe": "Der Vater arbeitet viel.",
+       "exEn": "The father works a lot.",
+       "id": "w-der-vater-father"
+      },
+      {
+       "type": "noun",
+       "article": "die",
+       "de": "die Eltern",
+       "noun": "Eltern",
+       "plural": "",
+       "en": "parents",
+       "exDe": "Meine Eltern wohnen in Rom.",
+       "exEn": "My parents live in Rome.",
+       "id": "w-die-eltern-parents"
+      },
+      {
+       "type": "noun",
+       "article": "der",
+       "de": "der Bruder",
+       "noun": "Bruder",
+       "plural": "die Brüder",
+       "en": "brother",
+       "exDe": "Mein Bruder ist 30 Jahre alt.",
+       "exEn": "My brother is 30 years old.",
+       "id": "w-der-bruder-brother"
+      },
+      {
+       "type": "noun",
+       "article": "die",
+       "de": "die Schwester",
+       "noun": "Schwester",
+       "plural": "die Schwestern",
+       "en": "sister",
+       "exDe": "Meine Schwester ist Lehrerin.",
+       "exEn": "My sister is a teacher.",
+       "id": "w-die-schwester-sister"
+      },
+      {
+       "type": "noun",
+       "article": "das",
+       "de": "das Kind",
+       "noun": "Kind",
+       "plural": "die Kinder",
+       "en": "child",
+       "exDe": "Das Kind ist drei Jahre alt.",
+       "exEn": "The child is three years old.",
+       "id": "w-das-kind-child"
+      },
+      {
+       "type": "noun",
+       "article": "der",
+       "de": "der Sohn",
+       "noun": "Sohn",
+       "plural": "die Söhne",
+       "en": "son",
+       "exDe": "Ihr Sohn studiert in Berlin.",
+       "exEn": "Her son studies in Berlin.",
+       "id": "w-der-sohn-son"
+      },
+      {
+       "type": "noun",
+       "article": "die",
+       "de": "die Tochter",
+       "noun": "Tochter",
+       "plural": "die Töchter",
+       "en": "daughter",
+       "exDe": "Die Tochter heißt Lea.",
+       "exEn": "The daughter's name is Lea.",
+       "id": "w-die-tochter-daughter"
+      },
+      {
+       "type": "noun",
+       "article": "der",
+       "de": "der Mann",
+       "noun": "Mann",
+       "plural": "die Männer",
+       "en": "man / husband",
+       "exDe": "Der Mann ist mein Kollege.",
+       "exEn": "The man is my colleague.",
+       "id": "w-der-mann-man"
+      },
+      {
+       "type": "noun",
+       "article": "die",
+       "de": "die Frau",
+       "noun": "Frau",
+       "plural": "die Frauen",
+       "en": "woman / wife / Ms",
+       "exDe": "Die Frau kommt aus Spanien.",
+       "exEn": "The woman comes from Spain.",
+       "id": "w-die-frau-woman"
+      }
+     ],
+     "drills": [
+      {
+       "kind": "gap",
+       "q": "Das ist ___ Bruder von Anna. (the)",
+       "answers": [
+        "der"
+       ],
+       "en": "That is Anna's brother.",
+       "why": "Bruder is masculine → der.",
+       "id": "a1-u2-l1-d1"
+      },
+      {
+       "kind": "gap",
+       "q": "Das ist ___ Kind. (a)",
+       "answers": [
+        "ein"
+       ],
+       "en": "That is a child.",
+       "why": "Kind is neuter: das → ein.",
+       "id": "a1-u2-l1-d2"
+      },
+      {
+       "kind": "gap",
+       "q": "Das ist ___ Schwester. (a)",
+       "answers": [
+        "eine"
+       ],
+       "en": "That is a sister.",
+       "why": "Schwester is feminine: die → eine.",
+       "id": "a1-u2-l1-d3"
+      },
+      {
+       "kind": "gap",
+       "q": "Wo sind ___ Kinder? (the)",
+       "answers": [
+        "die"
+       ],
+       "en": "Where are the children?",
+       "why": "All plural nouns take \"die\".",
+       "id": "a1-u2-l1-d4"
+      },
+      {
+       "kind": "mc",
+       "q": "Plural of \"das Kind\"",
+       "answer": "die Kinder",
+       "options": [
+        "die Kinde",
+        "die Kinds"
+       ],
+       "why": "Many neuter nouns add -er in the plural: Kinder.",
+       "id": "a1-u2-l1-d5"
+      },
+      {
+       "kind": "spot",
+       "wrong": "Das ist eine Bruder.",
+       "answer": "Das ist ein Bruder.",
+       "why": "Bruder is masculine: the indefinite article is \"ein\".",
+       "id": "a1-u2-l1-d6"
+      },
+      {
+       "kind": "order",
+       "answer": "Meine Schwester wohnt in Mailand.",
+       "en": "My sister lives in Milan.",
+       "why": "Subject – verb – rest.",
+       "alts": [
+        "In Mailand wohnt meine Schwester."
+       ],
+       "id": "a1-u2-l1-d7"
+      }
+     ]
+    },
+    {
+     "id": "a1-u2-l2",
+     "title": "Irregular verbs",
+     "grammar": "g-strong-verbs",
+     "source": "Aber Hallo! A1: 2.1 · Wortschatz & Grammatik A1: I3–I4 (pp. 72–73)",
+     "words": [
+      {
+       "type": "verb",
+       "de": "sprechen",
+       "en": "to speak",
+       "present3": "spricht",
+       "perfekt": "hat gesprochen",
+       "separable": false,
+       "irregular": true,
+       "exDe": "Sprichst du Italienisch?",
+       "exEn": "Do you speak Italian?",
+       "id": "w-sprechen-to-speak"
+      },
+      {
+       "type": "verb",
+       "de": "sehen",
+       "en": "to see",
+       "present3": "sieht",
+       "perfekt": "hat gesehen",
+       "separable": false,
+       "irregular": true,
+       "exDe": "Siehst du das?",
+       "exEn": "Do you see that?",
+       "id": "w-sehen-to-see"
+      },
+      {
+       "type": "verb",
+       "de": "lesen",
+       "en": "to read",
+       "present3": "liest",
+       "perfekt": "hat gelesen",
+       "separable": false,
+       "irregular": true,
+       "exDe": "Er liest die E-Mail.",
+       "exEn": "He is reading the email.",
+       "id": "w-lesen-to-read"
+      },
+      {
+       "type": "verb",
+       "de": "essen",
+       "en": "to eat",
+       "present3": "isst",
+       "perfekt": "hat gegessen",
+       "separable": false,
+       "irregular": true,
+       "exDe": "Was isst du gern?",
+       "exEn": "What do you like to eat?",
+       "id": "w-essen-to-eat"
+      },
+      {
+       "type": "verb",
+       "de": "fahren",
+       "en": "to drive / to go (by vehicle)",
+       "present3": "fährt",
+       "perfekt": "ist gefahren",
+       "separable": false,
+       "irregular": true,
+       "exDe": "Sie fährt mit dem Auto.",
+       "exEn": "She goes by car.",
+       "id": "w-fahren-to-drive"
+      },
+      {
+       "type": "verb",
+       "de": "schlafen",
+       "en": "to sleep",
+       "present3": "schläft",
+       "perfekt": "hat geschlafen",
+       "separable": false,
+       "irregular": true,
+       "exDe": "Das Baby schläft.",
+       "exEn": "The baby is sleeping.",
+       "id": "w-schlafen-to-sleep"
+      },
+      {
+       "type": "verb",
+       "de": "nehmen",
+       "en": "to take",
+       "present3": "nimmt",
+       "perfekt": "hat genommen",
+       "separable": false,
+       "irregular": true,
+       "exDe": "Ich nehme den Bus.",
+       "exEn": "I take the bus.",
+       "id": "w-nehmen-to-take"
+      },
+      {
+       "type": "verb",
+       "de": "geben",
+       "en": "to give",
+       "present3": "gibt",
+       "perfekt": "hat gegeben",
+       "separable": false,
+       "irregular": true,
+       "exDe": "Er gibt mir das Buch.",
+       "exEn": "He gives me the book.",
+       "id": "w-geben-to-give"
+      },
+      {
+       "type": "verb",
+       "de": "helfen",
+       "en": "to help",
+       "present3": "hilft",
+       "perfekt": "hat geholfen",
+       "separable": false,
+       "irregular": true,
+       "exDe": "Kannst du mir helfen?",
+       "exEn": "Can you help me?",
+       "id": "w-helfen-to-help"
+      },
+      {
+       "type": "verb",
+       "de": "treffen",
+       "en": "to meet",
+       "present3": "trifft",
+       "perfekt": "hat getroffen",
+       "separable": false,
+       "irregular": true,
+       "exDe": "Ich treffe heute einen Kunden.",
+       "exEn": "I'm meeting a customer today.",
+       "id": "w-treffen-to-meet"
+      }
+     ],
+     "drills": [
+      {
+       "kind": "gap",
+       "q": "Du ___ gut Deutsch. (sprechen)",
+       "answers": [
+        "sprichst"
+       ],
+       "en": "You speak German well.",
+       "why": "e → i with du and er/sie/es: du sprichst.",
+       "id": "a1-u2-l2-d1"
+      },
+      {
+       "kind": "gap",
+       "q": "Er ___ die Zeitung. (lesen)",
+       "answers": [
+        "liest"
+       ],
+       "en": "He reads the newspaper.",
+       "why": "e → ie: er liest.",
+       "id": "a1-u2-l2-d2"
+      },
+      {
+       "kind": "gap",
+       "q": "Anna ___ nach Köln. (fahren)",
+       "answers": [
+        "fährt"
+       ],
+       "en": "Anna is going to Cologne.",
+       "why": "a → ä with du and er/sie/es: sie fährt.",
+       "id": "a1-u2-l2-d3"
+      },
+      {
+       "kind": "gap",
+       "q": "Wir ___ den Zug. (nehmen)",
+       "answers": [
+        "nehmen"
+       ],
+       "en": "We take the train.",
+       "why": "The vowel only changes with du and er/sie/es – so: wir nehmen.",
+       "id": "a1-u2-l2-d4"
+      },
+      {
+       "kind": "gap",
+       "q": "Max ___ den Zug. (nehmen)",
+       "answers": [
+        "nimmt"
+       ],
+       "en": "Max takes the train.",
+       "why": "nehmen is special: er nimmt (the consonant changes too).",
+       "id": "a1-u2-l2-d5"
+      },
+      {
+       "kind": "gap",
+       "q": "___ du mir? (helfen)",
+       "answers": [
+        "Hilfst"
+       ],
+       "en": "Will you help me?",
+       "why": "e → i: du hilfst.",
+       "id": "a1-u2-l2-d6"
+      },
+      {
+       "kind": "spot",
+       "wrong": "Er esst gern Pizza.",
+       "answer": "Er isst gern Pizza.",
+       "why": "essen changes e → i: er isst.",
+       "id": "a1-u2-l2-d7"
+      },
+      {
+       "kind": "mc",
+       "q": "du-form of \"schlafen\"",
+       "answer": "du schläfst",
+       "options": [
+        "du schlafst",
+        "du schliefst"
+       ],
+       "why": "a → ä: du schläfst.",
+       "id": "a1-u2-l2-d8"
+      }
+     ]
+    },
+    {
+     "id": "a1-u2-l3",
+     "title": "People at work: du or Sie?",
+     "grammar": "g-du-sie",
+     "source": "Wortschatz & Grammatik A1: A10, H7–H9 (pp. 13, 66–67) · Aber Hallo! A1: 2.3",
+     "words": [
+      {
+       "type": "noun",
+       "article": "der",
+       "de": "der Kollege",
+       "noun": "Kollege",
+       "plural": "die Kollegen",
+       "en": "colleague (male)",
+       "exDe": "Mein Kollege heißt Jan.",
+       "exEn": "My colleague's name is Jan.",
+       "id": "w-der-kollege-colleague-male"
+      },
+      {
+       "type": "noun",
+       "article": "die",
+       "de": "die Kollegin",
+       "noun": "Kollegin",
+       "plural": "die Kolleginnen",
+       "en": "colleague (female)",
+       "exDe": "Die Kollegin ist sehr nett.",
+       "exEn": "The colleague is very nice.",
+       "id": "w-die-kollegin-colleague-femal"
+      },
+      {
+       "type": "noun",
+       "article": "der",
+       "de": "der Chef",
+       "noun": "Chef",
+       "plural": "die Chefs",
+       "en": "boss (male)",
+       "exDe": "Der Chef ist heute nicht da.",
+       "exEn": "The boss isn't here today.",
+       "id": "w-der-chef-boss-male"
+      },
+      {
+       "type": "noun",
+       "article": "die",
+       "de": "die Chefin",
+       "noun": "Chefin",
+       "plural": "die Chefinnen",
+       "en": "boss (female)",
+       "exDe": "Meine Chefin kommt aus Hamburg.",
+       "exEn": "My boss comes from Hamburg.",
+       "id": "w-die-chefin-boss-female"
+      },
+      {
+       "type": "noun",
+       "article": "der",
+       "de": "der Freund",
+       "noun": "Freund",
+       "plural": "die Freunde",
+       "en": "friend (male) / boyfriend",
+       "exDe": "Das ist mein Freund Paul.",
+       "exEn": "This is my friend Paul.",
+       "id": "w-der-freund-friend-male"
+      },
+      {
+       "type": "noun",
+       "article": "die",
+       "de": "die Freundin",
+       "noun": "Freundin",
+       "plural": "die Freundinnen",
+       "en": "friend (female) / girlfriend",
+       "exDe": "Meine Freundin wohnt in Köln.",
+       "exEn": "My friend lives in Cologne.",
+       "id": "w-die-freundin-friend-female"
+      },
+      {
+       "type": "noun",
+       "article": "der",
+       "de": "der Kunde",
+       "noun": "Kunde",
+       "plural": "die Kunden",
+       "en": "customer (male)",
+       "exDe": "Der Kunde wartet.",
+       "exEn": "The customer is waiting.",
+       "id": "w-der-kunde-customer-male"
+      },
+      {
+       "type": "noun",
+       "article": "der",
+       "de": "der Beruf",
+       "noun": "Beruf",
+       "plural": "die Berufe",
+       "en": "job / profession",
+       "exDe": "Was sind Sie von Beruf?",
+       "exEn": "What is your job?",
+       "id": "w-der-beruf-job"
+      },
+      {
+       "type": "noun",
+       "article": "die",
+       "de": "die Firma",
+       "noun": "Firma",
+       "plural": "die Firmen",
+       "en": "company",
+       "exDe": "Die Firma ist in Dortmund.",
+       "exEn": "The company is in Dortmund.",
+       "id": "w-die-firma-company"
+      },
+      {
+       "type": "adjective",
+       "de": "nett",
+       "en": "nice",
+       "exDe": "Sie ist sehr nett.",
+       "exEn": "She is very nice.",
+       "id": "w-nett-nice"
+      },
+      {
+       "type": "adjective",
+       "de": "freundlich",
+       "en": "friendly",
+       "exDe": "Die Kollegen sind freundlich.",
+       "exEn": "The colleagues are friendly.",
+       "id": "w-freundlich-friendly"
+      }
+     ],
+     "drills": [
+      {
+       "kind": "gap",
+       "q": "Woher kommen ___, Herr Schmidt?",
+       "answers": [
+        "Sie"
+       ],
+       "en": "Where do you come from, Mr Schmidt?",
+       "why": "Formal \"you\" = Sie (capital S), verb ending -en.",
+       "id": "a1-u2-l3-d1"
+      },
+      {
+       "kind": "gap",
+       "q": "Anna, woher ___ du? (kommen)",
+       "answers": [
+        "kommst"
+       ],
+       "en": "Anna, where are you from?",
+       "why": "Informal du → ending -st.",
+       "id": "a1-u2-l3-d2"
+      },
+      {
+       "kind": "gap",
+       "q": "Herr Weber, ___ Sie Kaffee? (trinken)",
+       "answers": [
+        "trinken"
+       ],
+       "en": "Mr Weber, do you drink coffee?",
+       "why": "Formal Sie uses the same verb form as wir: trinken.",
+       "id": "a1-u2-l3-d3"
+      },
+      {
+       "kind": "mc",
+       "q": "You meet a new customer. You ask:",
+       "answer": "Wie heißen Sie?",
+       "options": [
+        "Wie heißt du?",
+        "Wie heißt ihr?"
+       ],
+       "why": "With customers and people you don't know well, use Sie.",
+       "id": "a1-u2-l3-d4"
+      },
+      {
+       "kind": "mc",
+       "q": "Female form of \"der Kollege\"",
+       "answer": "die Kollegin",
+       "options": [
+        "die Kollegein",
+        "die Kollegerin"
+       ],
+       "why": "Female person nouns add -in (Kollege → Kollegin). Plural: -innen.",
+       "id": "a1-u2-l3-d5"
+      },
+      {
+       "kind": "spot",
+       "wrong": "Frau Klein, kommst du morgen?",
+       "answer": "Frau Klein, kommen Sie morgen?",
+       "why": "With \"Frau / Herr + surname\" you normally use Sie.",
+       "id": "a1-u2-l3-d6"
+      },
+      {
+       "kind": "order",
+       "answer": "Was sind Sie von Beruf?",
+       "en": "What is your job?",
+       "why": "Fixed phrase to ask about someone's job.",
+       "alts": [],
+       "id": "a1-u2-l3-d7"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a1-u3",
+   "title": "Home and things",
+   "goal": "Describe your flat and everyday objects",
+   "lessons": [
+    {
+     "id": "a1-u3-l1",
+     "title": "My flat",
+     "grammar": "g-gender",
+     "source": "Wortschatz & Grammatik A1: C1–C3, C6 (pp. 24–27) · Aber Hallo! A1: 3.1 · Your notes: Artikel Regeln",
+     "words": [
+      {
+       "type": "noun",
+       "article": "die",
+       "de": "die Wohnung",
+       "noun": "Wohnung",
+       "plural": "die Wohnungen",
+       "en": "flat / apartment",
+       "exDe": "Die Wohnung ist hell.",
+       "exEn": "The flat is bright.",
+       "id": "w-die-wohnung-flat"
+      },
+      {
+       "type": "noun",
+       "article": "das",
+       "de": "das Haus",
+       "noun": "Haus",
+       "plural": "die Häuser",
+       "en": "house",
+       "exDe": "Das Haus hat einen Garten.",
+       "exEn": "The house has a garden.",
+       "id": "w-das-haus-house"
+      },
+      {
+       "type": "noun",
+       "article": "das",
+       "de": "das Zimmer",
+       "noun": "Zimmer",
+       "plural": "die Zimmer",
+       "en": "room",
+       "exDe": "Die Wohnung hat drei Zimmer.",
+       "exEn": "The flat has three rooms.",
+       "id": "w-das-zimmer-room"
+      },
+      {
+       "type": "noun",
+       "article": "die",
+       "de": "die Küche",
+       "noun": "Küche",
+       "plural": "die Küchen",
+       "en": "kitchen",
+       "exDe": "Die Küche ist klein.",
+       "exEn": "The kitchen is small.",
+       "id": "w-die-kuche-kitchen"
+      },
+      {
+       "type": "noun",
+       "article": "das",
+       "de": "das Bad",
+       "noun": "Bad",
+       "plural": "die Bäder",
+       "en": "bathroom",
+       "exDe": "Das Bad ist neu.",
+       "exEn": "The bathroom is new.",
+       "id": "w-das-bad-bathroom"
+      },
+      {
+       "type": "noun",
+       "article": "der",
+       "de": "der Tisch",
+       "noun": "Tisch",
+       "plural": "die Tische",
+       "en": "table",
+       "exDe": "Der Tisch ist aus Holz.",
+       "exEn": "The table is made of wood.",
+       "id": "w-der-tisch-table"
+      },
+      {
+       "type": "noun",
+       "article": "der",
+       "de": "der Stuhl",
+       "noun": "Stuhl",
+       "plural": "die Stühle",
+       "en": "chair",
+       "exDe": "Wo ist der Stuhl?",
+       "exEn": "Where is the chair?",
+       "id": "w-der-stuhl-chair"
+      },
+      {
+       "type": "noun",
+       "article": "das",
+       "de": "das Bett",
+       "noun": "Bett",
+       "plural": "die Betten",
+       "en": "bed",
+       "exDe": "Das Bett ist bequem.",
+       "exEn": "The bed is comfortable.",
+       "id": "w-das-bett-bed"
+      },
+      {
+       "type": "noun",
+       "article": "der",
+       "de": "der Schrank",
+       "noun": "Schrank",
+       "plural": "die Schränke",
+       "en": "cupboard / wardrobe",
+       "exDe": "Der Schrank ist voll.",
+       "exEn": "The cupboard is full.",
+       "id": "w-der-schrank-cupboard"
+      },
+      {
+       "type": "noun",
+       "article": "die",
+       "de": "die Lampe",
+       "noun": "Lampe",
+       "plural": "die Lampen",
+       "en": "lamp",
+       "exDe": "Die Lampe ist kaputt.",
+       "exEn": "The lamp is broken.",
+       "id": "w-die-lampe-lamp"
+      },
+      {
+       "type": "noun",
+       "article": "die",
+       "de": "die Miete",
+       "noun": "Miete",
+       "plural": "die Mieten",
+       "en": "rent",
+       "exDe": "Die Miete ist hoch.",
+       "exEn": "The rent is high.",
+       "id": "w-die-miete-rent"
+      }
+     ],
+     "drills": [
+      {
+       "kind": "gap",
+       "q": "___ Rechnung (invoice)",
+       "answers": [
+        "die"
+       ],
+       "en": "the invoice",
+       "why": "Nouns ending in -ung are always feminine.",
+       "id": "a1-u3-l1-d1"
+      },
+      {
+       "kind": "gap",
+       "q": "___ Mädchen (girl)",
+       "answers": [
+        "das"
+       ],
+       "en": "the girl",
+       "why": "-chen (small forms) is always neuter – even for a girl.",
+       "id": "a1-u3-l1-d2"
+      },
+      {
+       "kind": "gap",
+       "q": "___ Dokument (document)",
+       "answers": [
+        "das"
+       ],
+       "en": "the document",
+       "why": "Nouns ending in -ment are usually neuter.",
+       "id": "a1-u3-l1-d3"
+      },
+      {
+       "kind": "gap",
+       "q": "___ Station (station)",
+       "answers": [
+        "die"
+       ],
+       "en": "the station",
+       "why": "Nouns ending in -ion are feminine.",
+       "id": "a1-u3-l1-d4"
+      },
+      {
+       "kind": "gap",
+       "q": "___ Freundschaft (friendship)",
+       "answers": [
+        "die"
+       ],
+       "en": "the friendship",
+       "why": "-schaft is always feminine.",
+       "id": "a1-u3-l1-d5"
+      },
+      {
+       "kind": "gap",
+       "q": "___ Optimismus (optimism)",
+       "answers": [
+        "der"
+       ],
+       "en": "optimism",
+       "why": "-ismus is masculine.",
+       "id": "a1-u3-l1-d6"
+      },
+      {
+       "kind": "mc",
+       "q": "Which ending is always feminine?",
+       "answer": "-heit",
+       "options": [
+        "-chen",
+        "-ment"
+       ],
+       "why": "-heit, -keit, -ung, -schaft and -ion are feminine.",
+       "id": "a1-u3-l1-d7"
+      },
+      {
+       "kind": "spot",
+       "wrong": "Der Wohnung ist groß.",
+       "answer": "Die Wohnung ist groß.",
+       "why": "-ung → always die.",
+       "id": "a1-u3-l1-d8"
+      }
+     ]
+    },
+    {
+     "id": "a1-u3-l2",
+     "title": "Compound nouns",
+     "grammar": "g-compounds",
+     "source": "Aber Hallo! A1: 3.2 · Wortschatz & Grammatik A1: C1, C8 (pp. 24, 28)",
+     "words": [
+      {
+       "type": "noun",
+       "article": "das",
+       "de": "das Wohnzimmer",
+       "noun": "Wohnzimmer",
+       "plural": "die Wohnzimmer",
+       "en": "living room",
+       "exDe": "Das Wohnzimmer ist groß.",
+       "exEn": "The living room is big.",
+       "id": "w-das-wohnzimmer-living-room"
+      },
+      {
+       "type": "noun",
+       "article": "das",
+       "de": "das Schlafzimmer",
+       "noun": "Schlafzimmer",
+       "plural": "die Schlafzimmer",
+       "en": "bedroom",
+       "exDe": "Das Schlafzimmer ist ruhig.",
+       "exEn": "The bedroom is quiet.",
+       "id": "w-das-schlafzimmer-bedroom"
+      },
+      {
+       "type": "noun",
+       "article": "der",
+       "de": "der Schreibtisch",
+       "noun": "Schreibtisch",
+       "plural": "die Schreibtische",
+       "en": "desk",
+       "exDe": "Mein Schreibtisch steht am Fenster.",
+       "exEn": "My desk is by the window.",
+       "id": "w-der-schreibtisch-desk"
+      },
+      {
+       "type": "noun",
+       "article": "der",
+       "de": "der Kühlschrank",
+       "noun": "Kühlschrank",
+       "plural": "die Kühlschränke",
+       "en": "fridge",
+       "exDe": "Die Milch ist im Kühlschrank.",
+       "exEn": "The milk is in the fridge.",
+       "id": "w-der-kuhlschrank-fridge"
+      },
+      {
+       "type": "noun",
+       "article": "die",
+       "de": "die Waschmaschine",
+       "noun": "Waschmaschine",
+       "plural": "die Waschmaschinen",
+       "en": "washing machine",
+       "exDe": "Die Waschmaschine ist neu.",
+       "exEn": "The washing machine is new.",
+       "id": "w-die-waschmaschine-washing-machine"
+      },
+      {
+       "type": "noun",
+       "article": "die",
+       "de": "die Kaffeemaschine",
+       "noun": "Kaffeemaschine",
+       "plural": "die Kaffeemaschinen",
+       "en": "coffee machine",
+       "exDe": "Die Kaffeemaschine ist kaputt.",
+       "exEn": "The coffee machine is broken.",
+       "id": "w-die-kaffeemaschine-coffee-machine"
+      },
+      {
+       "type": "noun",
+       "article": "der",
+       "de": "der Arbeitsplatz",
+       "noun": "Arbeitsplatz",
+       "plural": "die Arbeitsplätze",
+       "en": "workplace / workstation",
+       "exDe": "Mein Arbeitsplatz ist im 2. Stock.",
+       "exEn": "My workstation is on the 2nd floor.",
+       "id": "w-der-arbeitsplatz-workplace"
+      },
+      {
+       "type": "noun",
+       "article": "die",
+       "de": "die Haustür",
+       "noun": "Haustür",
+       "plural": "die Haustüren",
+       "en": "front door",
+       "exDe": "Die Haustür ist zu.",
+       "exEn": "The front door is closed.",
+       "id": "w-die-haustur-front-door"
+      },
+      {
+       "type": "noun",
+       "article": "das",
+       "de": "das Fenster",
+       "noun": "Fenster",
+       "plural": "die Fenster",
+       "en": "window",
+       "exDe": "Das Fenster ist offen.",
+       "exEn": "The window is open.",
+       "id": "w-das-fenster-window"
+      },
+      {
+       "type": "noun",
+       "article": "die",
+       "de": "die Tür",
+       "noun": "Tür",
+       "plural": "die Türen",
+       "en": "door",
+       "exDe": "Die Tür ist offen.",
+       "exEn": "The door is open.",
+       "id": "w-die-tur-door"
+      },
+      {
+       "type": "noun",
+       "article": "der",
+       "de": "der Garten",
+       "noun": "Garten",
+       "plural": "die Gärten",
+       "en": "garden",
+       "exDe": "Der Garten ist schön.",
+       "exEn": "The garden is beautiful.",
+       "id": "w-der-garten-garden"
+      }
+     ],
+     "drills": [
+      {
+       "kind": "gap",
+       "q": "schreiben + der Tisch → ___ Schreibtisch",
+       "answers": [
+        "der"
+       ],
+       "en": "desk",
+       "why": "The LAST part decides the gender: der Tisch → der Schreibtisch.",
+       "id": "a1-u3-l2-d1"
+      },
+      {
+       "kind": "gap",
+       "q": "das Haus + die Tür → ___ Haustür",
+       "answers": [
+        "die"
+       ],
+       "en": "front door",
+       "why": "The last part decides: die Tür → die Haustür.",
+       "id": "a1-u3-l2-d2"
+      },
+      {
+       "kind": "gap",
+       "q": "die Küche + der Schrank → ___ Küchenschrank",
+       "answers": [
+        "der"
+       ],
+       "en": "kitchen cupboard",
+       "why": "The last part decides: der Schrank.",
+       "id": "a1-u3-l2-d3"
+      },
+      {
+       "kind": "gap",
+       "q": "der Kaffee + die Maschine → ___ Kaffeemaschine",
+       "answers": [
+        "die"
+       ],
+       "en": "coffee machine",
+       "why": "The last part decides: die Maschine.",
+       "id": "a1-u3-l2-d4"
+      },
+      {
+       "kind": "gap",
+       "q": "die Arbeit + der Platz → ___ Arbeitsplatz",
+       "answers": [
+        "der"
+       ],
+       "en": "workplace",
+       "why": "The last part decides: der Platz (with a linking -s-).",
+       "id": "a1-u3-l2-d5"
+      },
+      {
+       "kind": "gap",
+       "q": "schlafen + das Zimmer → ___ Schlafzimmer",
+       "answers": [
+        "das"
+       ],
+       "en": "bedroom",
+       "why": "The last part decides: das Zimmer.",
+       "id": "a1-u3-l2-d6"
+      },
+      {
+       "kind": "mc",
+       "q": "Plural of \"das Wohnzimmer\"",
+       "answer": "die Wohnzimmer",
+       "options": [
+        "die Wohnzimmern",
+        "die Wohnzimmers"
+       ],
+       "why": "Masculine/neuter nouns ending in -er often stay the same in the plural.",
+       "id": "a1-u3-l2-d7"
+      },
+      {
+       "kind": "spot",
+       "wrong": "Der Kaffeemaschine ist neu.",
+       "answer": "Die Kaffeemaschine ist neu.",
+       "why": "A compound noun takes the gender of its last part: die Maschine.",
+       "id": "a1-u3-l2-d8"
+      }
+     ]
+    },
+    {
+     "id": "a1-u3-l3",
+     "title": "Describing things",
+     "grammar": "g-adj-pred",
+     "source": "Aber Hallo! A1: 3.3 · Wortschatz & Grammatik A1: K1 (p. 85) · Your notes: Important adjectives",
+     "words": [
+      {
+       "type": "adjective",
+       "de": "groß",
+       "en": "big / large / tall",
+       "exDe": "Das Zimmer ist groß.",
+       "exEn": "The room is big.",
+       "id": "w-gross-big"
+      },
+      {
+       "type": "adjective",
+       "de": "klein",
+       "en": "small / little",
+       "exDe": "Die Küche ist klein.",
+       "exEn": "The kitchen is small.",
+       "id": "w-klein-small"
+      },
+      {
+       "type": "adjective",
+       "de": "neu",
+       "en": "new",
+       "exDe": "Der Computer ist neu.",
+       "exEn": "The computer is new.",
+       "id": "w-neu-new"
+      },
+      {
+       "type": "adjective",
+       "de": "alt",
+       "en": "old",
+       "exDe": "Das Haus ist alt.",
+       "exEn": "The house is old.",
+       "id": "w-alt-old"
+      },
+      {
+       "type": "adjective",
+       "de": "teuer",
+       "en": "expensive",
+       "exDe": "Die Wohnung ist teuer.",
+       "exEn": "The flat is expensive.",
+       "id": "w-teuer-expensive"
+      },
+      {
+       "type": "adjective",
+       "de": "billig",
+       "en": "cheap",
+       "exDe": "Der Stuhl ist billig.",
+       "exEn": "The chair is cheap.",
+       "id": "w-billig-cheap"
+      },
+      {
+       "type": "adjective",
+       "de": "hell",
+       "en": "bright / light",
+       "exDe": "Das Büro ist hell.",
+       "exEn": "The office is bright.",
+       "id": "w-hell-bright"
+      },
+      {
+       "type": "adjective",
+       "de": "dunkel",
+       "en": "dark",
+       "exDe": "Das Zimmer ist dunkel.",
+       "exEn": "The room is dark.",
+       "id": "w-dunkel-dark"
+      },
+      {
+       "type": "adjective",
+       "de": "bequem",
+       "en": "comfortable",
+       "exDe": "Das Sofa ist bequem.",
+       "exEn": "The sofa is comfortable.",
+       "id": "w-bequem-comfortable"
+      },
+      {
+       "type": "adjective",
+       "de": "schwierig",
+       "en": "difficult",
+       "exDe": "Deutsch ist nicht so schwierig.",
+       "exEn": "German isn't that difficult.",
+       "id": "w-schwierig-difficult"
+      },
+      {
+       "type": "adjective",
+       "de": "einfach",
+       "en": "easy / simple",
+       "exDe": "Die Aufgabe ist einfach.",
+       "exEn": "The task is easy.",
+       "id": "w-einfach-easy"
+      },
+      {
+       "type": "adjective",
+       "de": "wichtig",
+       "en": "important",
+       "exDe": "Die Besprechung ist wichtig.",
+       "exEn": "The meeting is important.",
+       "id": "w-wichtig-important"
+      }
+     ],
+     "drills": [
+      {
+       "kind": "gap",
+       "q": "Die Wohnung ist ___. (big)",
+       "answers": [
+        "groß"
+       ],
+       "en": "The flat is big.",
+       "why": "After \"sein\" the adjective has no ending.",
+       "id": "a1-u3-l3-d1"
+      },
+      {
+       "kind": "gap",
+       "q": "Das ist nicht teuer, das ist ___.",
+       "answers": [
+        "billig"
+       ],
+       "en": "That isn't expensive, it's cheap.",
+       "why": "teuer ↔ billig.",
+       "id": "a1-u3-l3-d2"
+      },
+      {
+       "kind": "gap",
+       "q": "Das Zimmer ist nicht hell, es ist ___.",
+       "answers": [
+        "dunkel"
+       ],
+       "en": "The room isn't bright, it's dark.",
+       "why": "hell ↔ dunkel.",
+       "id": "a1-u3-l3-d3"
+      },
+      {
+       "kind": "gap",
+       "q": "Die Aufgabe ist nicht schwierig, sie ist ___.",
+       "answers": [
+        "einfach"
+       ],
+       "en": "The task isn't difficult, it's easy.",
+       "why": "schwierig ↔ einfach.",
+       "id": "a1-u3-l3-d4"
+      },
+      {
+       "kind": "mc",
+       "q": "\"The table is new.\"",
+       "answer": "Der Tisch ist neu.",
+       "options": [
+        "Der Tisch ist neuer.",
+        "Der Tisch ist neues."
+       ],
+       "why": "After \"sein\" the adjective has no ending: ist neu.",
+       "id": "a1-u3-l3-d5"
+      },
+      {
+       "kind": "spot",
+       "wrong": "Die Küche ist kleine.",
+       "answer": "Die Küche ist klein.",
+       "why": "After \"sein\" adjectives have no ending.",
+       "id": "a1-u3-l3-d6"
+      },
+      {
+       "kind": "order",
+       "answer": "Das Sofa ist sehr bequem.",
+       "en": "The sofa is very comfortable.",
+       "why": "Statement: the verb is in position 2.",
+       "alts": [],
+       "id": "a1-u3-l3-d7"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a1-u4",
+   "title": "Daily routine and work",
+   "goal": "Describe your day and talk about things you need",
+   "lessons": [
+    {
+     "id": "a1-u4-l1",
+     "title": "My day",
+     "grammar": "g-separable",
+     "source": "Aber Hallo! A1: 4.1 · Wortschatz & Grammatik A1: B7 (p. 22), I4 (p. 73)",
+     "words": [
+      {
+       "type": "verb",
+       "de": "aufstehen",
+       "en": "to get up",
+       "present3": "steht auf",
+       "perfekt": "ist aufgestanden",
+       "separable": true,
+       "irregular": true,
+       "exDe": "Ich stehe um 6 Uhr auf.",
+       "exEn": "I get up at 6.",
+       "id": "w-aufstehen-to-get-up"
+      },
+      {
+       "type": "verb",
+       "de": "anfangen",
+       "en": "to begin / to start",
+       "present3": "fängt an",
+       "perfekt": "hat angefangen",
+       "separable": true,
+       "irregular": true,
+       "exDe": "Die Arbeit fängt um 8 Uhr an.",
+       "exEn": "Work starts at 8.",
+       "id": "w-anfangen-to-begin"
+      },
+      {
+       "type": "verb",
+       "de": "einkaufen",
+       "en": "to go shopping",
+       "present3": "kauft ein",
+       "perfekt": "hat eingekauft",
+       "separable": true,
+       "irregular": false,
+       "exDe": "Am Samstag kaufe ich ein.",
+       "exEn": "On Saturday I go shopping.",
+       "id": "w-einkaufen-to-go-shopping"
+      },
+      {
+       "type": "verb",
+       "de": "anrufen",
+       "en": "to call (on the phone)",
+       "present3": "ruft an",
+       "perfekt": "hat angerufen",
+       "separable": true,
+       "irregular": true,
+       "exDe": "Ich rufe dich morgen an.",
+       "exEn": "I'll call you tomorrow.",
+       "id": "w-anrufen-to-call-on-the-"
+      },
+      {
+       "type": "verb",
+       "de": "mitkommen",
+       "en": "to come along",
+       "present3": "kommt mit",
+       "perfekt": "ist mitgekommen",
+       "separable": true,
+       "irregular": true,
+       "exDe": "Kommst du mit?",
+       "exEn": "Are you coming along?",
+       "id": "w-mitkommen-to-come-along"
+      },
+      {
+       "type": "verb",
+       "de": "aufräumen",
+       "en": "to tidy up",
+       "present3": "räumt auf",
+       "perfekt": "hat aufgeräumt",
+       "separable": true,
+       "irregular": false,
+       "exDe": "Ich räume den Schreibtisch auf.",
+       "exEn": "I'm tidying up the desk.",
+       "id": "w-aufraumen-to-tidy-up"
+      },
+      {
+       "type": "verb",
+       "de": "fernsehen",
+       "en": "to watch TV",
+       "present3": "sieht fern",
+       "perfekt": "hat ferngesehen",
+       "separable": true,
+       "irregular": true,
+       "exDe": "Am Abend sehe ich fern.",
+       "exEn": "In the evening I watch TV.",
+       "id": "w-fernsehen-to-watch-tv"
+      },
+      {
+       "type": "verb",
+       "de": "zumachen",
+       "en": "to close (informal) / to shut",
+       "present3": "macht zu",
+       "perfekt": "hat zugemacht",
+       "separable": true,
+       "irregular": false,
+       "exDe": "Machst du bitte das Fenster zu?",
+       "exEn": "Could you close the window, please?",
+       "id": "w-zumachen-to-close-inform"
+      },
+      {
+       "type": "verb",
+       "de": "aufmachen",
+       "en": "to open (informal)",
+       "present3": "macht auf",
+       "perfekt": "hat aufgemacht",
+       "separable": true,
+       "irregular": false,
+       "exDe": "Der Supermarkt macht um 7 Uhr auf.",
+       "exEn": "The supermarket opens at 7.",
+       "id": "w-aufmachen-to-open-informa"
+      },
+      {
+       "type": "verb",
+       "de": "bezahlen",
+       "en": "to pay",
+       "present3": "bezahlt",
+       "perfekt": "hat bezahlt",
+       "separable": false,
+       "irregular": false,
+       "exDe": "Ich bezahle mit Karte.",
+       "exEn": "I'm paying by card.",
+       "id": "w-bezahlen-to-pay"
+      },
+      {
+       "type": "verb",
+       "de": "verstehen",
+       "en": "to understand",
+       "present3": "versteht",
+       "perfekt": "hat verstanden",
+       "separable": false,
+       "irregular": true,
+       "exDe": "Ich verstehe das nicht.",
+       "exEn": "I don't understand that.",
+       "id": "w-verstehen-to-understand"
+      }
+     ],
+     "drills": [
+      {
+       "kind": "gap",
+       "q": "Ich ___ um 6 Uhr ___. (aufstehen – type both parts)",
+       "answers": [
+        "stehe auf"
+       ],
+       "en": "I get up at 6.",
+       "why": "Separable verb: the prefix goes to the END of the sentence.",
+       "id": "a1-u4-l1-d1"
+      },
+      {
+       "kind": "gap",
+       "q": "Der Kurs ___ um 9 Uhr ___. (anfangen – type both parts)",
+       "answers": [
+        "fängt an"
+       ],
+       "en": "The course starts at 9.",
+       "why": "anfangen: a → ä, and the prefix \"an\" goes to the end.",
+       "id": "a1-u4-l1-d2"
+      },
+      {
+       "kind": "gap",
+       "q": "Wann ___ du mich ___? (anrufen – type both parts)",
+       "answers": [
+        "rufst an"
+       ],
+       "en": "When will you call me?",
+       "why": "anrufen is separable: rufst … an.",
+       "id": "a1-u4-l1-d3"
+      },
+      {
+       "kind": "order",
+       "answer": "Ich kaufe am Samstag ein.",
+       "en": "I go shopping on Saturday.",
+       "why": "The separable prefix goes to the end.",
+       "alts": [
+        "Am Samstag kaufe ich ein."
+       ],
+       "id": "a1-u4-l1-d4"
+      },
+      {
+       "kind": "order",
+       "answer": "Kommst du heute Abend mit?",
+       "en": "Are you coming along tonight?",
+       "why": "Yes/no question: verb first, prefix at the end.",
+       "alts": [],
+       "id": "a1-u4-l1-d5"
+      },
+      {
+       "kind": "spot",
+       "wrong": "Ich aufstehe um 7 Uhr.",
+       "answer": "Ich stehe um 7 Uhr auf.",
+       "why": "aufstehen is separable: ich stehe … auf.",
+       "id": "a1-u4-l1-d6"
+      },
+      {
+       "kind": "mc",
+       "q": "\"verstehen\" is …",
+       "answer": "inseparable (ich verstehe)",
+       "options": [
+        "separable (ich stehe ver)",
+        "a modal verb"
+       ],
+       "why": "be-, ver-, er-, ent-, ge-, zer- never separate.",
+       "id": "a1-u4-l1-d7"
+      },
+      {
+       "kind": "gap",
+       "q": "Ich ___ das nicht. (verstehen)",
+       "answers": [
+        "verstehe"
+       ],
+       "en": "I don't understand that.",
+       "why": "ver- is an inseparable prefix: it stays with the verb.",
+       "id": "a1-u4-l1-d8"
+      }
+     ]
+    },
+    {
+     "id": "a1-u4-l2",
+     "title": "Shopping and food",
+     "grammar": "g-accusative",
+     "source": "Aber Hallo! A1: 4.2 · Wortschatz & Grammatik A1: F1–F3, F7–F10 (pp. 45–53)",
+     "words": [
+      {
+       "type": "noun",
+       "article": "der",
+       "de": "der Kaffee",
+       "noun": "Kaffee",
+       "plural": "die Kaffees",
+       "en": "coffee",
+       "exDe": "Ich möchte einen Kaffee.",
+       "exEn": "I'd like a coffee.",
+       "id": "w-der-kaffee-coffee"
+      },
+      {
+       "type": "noun",
+       "article": "der",
+       "de": "der Apfel",
+       "noun": "Apfel",
+       "plural": "die Äpfel",
+       "en": "apple",
+       "exDe": "Ich esse einen Apfel.",
+       "exEn": "I'm eating an apple.",
+       "id": "w-der-apfel-apple"
+      },
+      {
+       "type": "noun",
+       "article": "das",
+       "de": "das Brot",
+       "noun": "Brot",
+       "plural": "die Brote",
+       "en": "bread",
+       "exDe": "Wir brauchen Brot.",
+       "exEn": "We need bread.",
+       "id": "w-das-brot-bread"
+      },
+      {
+       "type": "noun",
+       "article": "die",
+       "de": "die Milch",
+       "noun": "Milch",
+       "plural": "",
+       "en": "milk",
+       "exDe": "Haben wir noch Milch?",
+       "exEn": "Do we still have milk?",
+       "id": "w-die-milch-milk"
+      },
+      {
+       "type": "noun",
+       "article": "das",
+       "de": "das Wasser",
+       "noun": "Wasser",
+       "plural": "",
+       "en": "water",
+       "exDe": "Ein Wasser, bitte.",
+       "exEn": "A water, please.",
+       "id": "w-das-wasser-water"
+      },
+      {
+       "type": "noun",
+       "article": "der",
+       "de": "der Käse",
+       "noun": "Käse",
+       "plural": "die Käse",
+       "en": "cheese",
+       "exDe": "Der Käse ist lecker.",
+       "exEn": "The cheese is tasty.",
+       "id": "w-der-kase-cheese"
+      },
+      {
+       "type": "noun",
+       "article": "das",
+       "de": "das Ei",
+       "noun": "Ei",
+       "plural": "die Eier",
+       "en": "egg",
+       "exDe": "Ich esse ein Ei.",
+       "exEn": "I'm eating an egg.",
+       "id": "w-das-ei-egg"
+      },
+      {
+       "type": "noun",
+       "article": "die",
+       "de": "die Kartoffel",
+       "noun": "Kartoffel",
+       "plural": "die Kartoffeln",
+       "en": "potato",
+       "exDe": "Die Kartoffeln sind billig.",
+       "exEn": "The potatoes are cheap.",
+       "id": "w-die-kartoffel-potato"
+      },
+      {
+       "type": "noun",
+       "article": "der",
+       "de": "der Supermarkt",
+       "noun": "Supermarkt",
+       "plural": "die Supermärkte",
+       "en": "supermarket",
+       "exDe": "Der Supermarkt ist zu.",
+       "exEn": "The supermarket is closed.",
+       "id": "w-der-supermarkt-supermarket"
+      },
+      {
+       "type": "verb",
+       "de": "kaufen",
+       "en": "to buy",
+       "present3": "kauft",
+       "perfekt": "hat gekauft",
+       "separable": false,
+       "irregular": false,
+       "exDe": "Was kaufst du?",
+       "exEn": "What are you buying?",
+       "id": "w-kaufen-to-buy"
+      },
+      {
+       "type": "phrase",
+       "de": "es gibt",
+       "en": "there is / there are",
+       "exDe": "Gibt es hier einen Supermarkt?",
+       "exEn": "Is there a supermarket here?",
+       "id": "w-es-gibt-there-is"
+      },
+      {
+       "type": "phrase",
+       "de": "Ich möchte …",
+       "en": "I would like …",
+       "exDe": "Ich möchte einen Tee, bitte.",
+       "exEn": "I'd like a tea, please.",
+       "id": "w-ich-mochte-i-would-like"
+      }
+     ],
+     "drills": [
+      {
+       "kind": "gap",
+       "q": "Ich kaufe ___ Apfel. (a)",
+       "answers": [
+        "einen"
+       ],
+       "en": "I'm buying an apple.",
+       "why": "Accusative: only masculine changes – ein → einen.",
+       "id": "a1-u4-l2-d1"
+      },
+      {
+       "kind": "gap",
+       "q": "Hast du ___ Brot? (the)",
+       "answers": [
+        "das"
+       ],
+       "en": "Do you have the bread?",
+       "why": "Neuter stays the same in the accusative: das.",
+       "id": "a1-u4-l2-d2"
+      },
+      {
+       "kind": "gap",
+       "q": "Wir brauchen ___ Milch. (the)",
+       "answers": [
+        "die"
+       ],
+       "en": "We need the milk.",
+       "why": "Feminine stays the same in the accusative: die.",
+       "id": "a1-u4-l2-d3"
+      },
+      {
+       "kind": "gap",
+       "q": "Ich sehe ___ Supermarkt. (the)",
+       "answers": [
+        "den"
+       ],
+       "en": "I see the supermarket.",
+       "why": "Masculine accusative: der → den.",
+       "id": "a1-u4-l2-d4"
+      },
+      {
+       "kind": "gap",
+       "q": "Es gibt hier ___ Supermarkt. (no / not a)",
+       "answers": [
+        "keinen"
+       ],
+       "en": "There is no supermarket here.",
+       "why": "\"kein\" has the same endings as \"ein\": keinen (masc. accusative).",
+       "id": "a1-u4-l2-d5"
+      },
+      {
+       "kind": "mc",
+       "q": "\"Ich möchte ___ Kaffee.\" (a)",
+       "answer": "einen",
+       "options": [
+        "ein",
+        "einer"
+       ],
+       "why": "Kaffee is masculine and the object → einen.",
+       "id": "a1-u4-l2-d6"
+      },
+      {
+       "kind": "spot",
+       "wrong": "Ich brauche ein Apfel.",
+       "answer": "Ich brauche einen Apfel.",
+       "why": "Apfel is masculine and the object → accusative \"einen\".",
+       "id": "a1-u4-l2-d7"
+      },
+      {
+       "kind": "order",
+       "answer": "Gibt es hier einen Supermarkt?",
+       "en": "Is there a supermarket here?",
+       "why": "\"es gibt\" + accusative.",
+       "alts": [],
+       "id": "a1-u4-l2-d8"
+      }
+     ]
+    },
+    {
+     "id": "a1-u4-l3",
+     "title": "Office things",
+     "grammar": "g-pron-acc",
+     "source": "Aber Hallo! A1: 4.3 · Wortschatz & Grammatik A1: G3, G6, H12 (pp. 59–68)",
+     "words": [
+      {
+       "type": "noun",
+       "article": "der",
+       "de": "der Computer",
+       "noun": "Computer",
+       "plural": "die Computer",
+       "en": "computer",
+       "exDe": "Der Computer ist langsam.",
+       "exEn": "The computer is slow.",
+       "id": "w-der-computer-computer"
+      },
+      {
+       "type": "noun",
+       "article": "der",
+       "de": "der Drucker",
+       "noun": "Drucker",
+       "plural": "die Drucker",
+       "en": "printer",
+       "exDe": "Der Drucker funktioniert nicht.",
+       "exEn": "The printer isn't working.",
+       "id": "w-der-drucker-printer"
+      },
+      {
+       "type": "noun",
+       "article": "das",
+       "de": "das Handy",
+       "noun": "Handy",
+       "plural": "die Handys",
+       "en": "mobile phone",
+       "exDe": "Mein Handy ist leer.",
+       "exEn": "My phone battery is dead.",
+       "id": "w-das-handy-mobile-phone"
+      },
+      {
+       "type": "noun",
+       "article": "die",
+       "de": "die E-Mail",
+       "noun": "E-Mail",
+       "plural": "die E-Mails",
+       "en": "email",
+       "exDe": "Ich schreibe eine E-Mail.",
+       "exEn": "I'm writing an email.",
+       "id": "w-die-e-mail-email"
+      },
+      {
+       "type": "noun",
+       "article": "der",
+       "de": "der Termin",
+       "noun": "Termin",
+       "plural": "die Termine",
+       "en": "appointment",
+       "exDe": "Ich habe morgen einen Termin.",
+       "exEn": "I have an appointment tomorrow.",
+       "id": "w-der-termin-appointment"
+      },
+      {
+       "type": "noun",
+       "article": "die",
+       "de": "die Besprechung",
+       "noun": "Besprechung",
+       "plural": "die Besprechungen",
+       "en": "meeting",
+       "exDe": "Die Besprechung beginnt um 10 Uhr.",
+       "exEn": "The meeting starts at 10.",
+       "id": "w-die-besprechung-meeting"
+      },
+      {
+       "type": "noun",
+       "article": "die",
+       "de": "die Rechnung",
+       "noun": "Rechnung",
+       "plural": "die Rechnungen",
+       "en": "invoice / bill",
+       "exDe": "Die Rechnung ist falsch.",
+       "exEn": "The invoice is wrong.",
+       "id": "w-die-rechnung-invoice"
+      },
+      {
+       "type": "noun",
+       "article": "der",
+       "de": "der Bericht",
+       "noun": "Bericht",
+       "plural": "die Berichte",
+       "en": "report",
+       "exDe": "Ich schreibe den Bericht.",
+       "exEn": "I'm writing the report.",
+       "id": "w-der-bericht-report"
+      },
+      {
+       "type": "noun",
+       "article": "das",
+       "de": "das Dokument",
+       "noun": "Dokument",
+       "plural": "die Dokumente",
+       "en": "document",
+       "exDe": "Wo ist das Dokument?",
+       "exEn": "Where is the document?",
+       "id": "w-das-dokument-document"
+      },
+      {
+       "type": "noun",
+       "article": "der",
+       "de": "der Kalender",
+       "noun": "Kalender",
+       "plural": "die Kalender",
+       "en": "calendar",
+       "exDe": "Der Termin steht im Kalender.",
+       "exEn": "The appointment is in the calendar.",
+       "id": "w-der-kalender-calendar"
+      },
+      {
+       "type": "verb",
+       "de": "schreiben",
+       "en": "to write",
+       "present3": "schreibt",
+       "perfekt": "hat geschrieben",
+       "separable": false,
+       "irregular": true,
+       "exDe": "Ich schreibe dir eine E-Mail.",
+       "exEn": "I'll write you an email.",
+       "id": "w-schreiben-to-write"
+      },
+      {
+       "type": "verb",
+       "de": "suchen",
+       "en": "to look for / to search",
+       "present3": "sucht",
+       "perfekt": "hat gesucht",
+       "separable": false,
+       "irregular": false,
+       "exDe": "Suchst du das Dokument?",
+       "exEn": "Are you looking for the document?",
+       "id": "w-suchen-to-look-for"
+      }
+     ],
+     "drills": [
+      {
+       "kind": "gap",
+       "q": "Der Bericht? Ich schreibe ___ heute. (it)",
+       "answers": [
+        "ihn"
+       ],
+       "en": "The report? I'm writing it today.",
+       "why": "der Bericht → ihn (masculine accusative).",
+       "id": "a1-u4-l3-d1"
+      },
+      {
+       "kind": "gap",
+       "q": "Die E-Mail? Ich lese ___ jetzt. (it)",
+       "answers": [
+        "sie"
+       ],
+       "en": "The email? I'm reading it now.",
+       "why": "die E-Mail → sie.",
+       "id": "a1-u4-l3-d2"
+      },
+      {
+       "kind": "gap",
+       "q": "Das Dokument? Ich suche ___. (it)",
+       "answers": [
+        "es"
+       ],
+       "en": "The document? I'm looking for it.",
+       "why": "das Dokument → es.",
+       "id": "a1-u4-l3-d3"
+      },
+      {
+       "kind": "gap",
+       "q": "Kannst du ___ hören? (me)",
+       "answers": [
+        "mich"
+       ],
+       "en": "Can you hear me?",
+       "why": "ich → mich (accusative).",
+       "id": "a1-u4-l3-d4"
+      },
+      {
+       "kind": "gap",
+       "q": "Ich rufe ___ morgen an. (you, informal)",
+       "answers": [
+        "dich"
+       ],
+       "en": "I'll call you tomorrow.",
+       "why": "du → dich.",
+       "id": "a1-u4-l3-d5"
+      },
+      {
+       "kind": "gap",
+       "q": "Wir sehen ___ morgen. (you all)",
+       "answers": [
+        "euch"
+       ],
+       "en": "See you (all) tomorrow.",
+       "why": "ihr → euch.",
+       "id": "a1-u4-l3-d6"
+      },
+      {
+       "kind": "spot",
+       "wrong": "Der Computer? Ich brauche er.",
+       "answer": "Der Computer? Ich brauche ihn.",
+       "why": "The object needs the accusative: er → ihn.",
+       "id": "a1-u4-l3-d7"
+      },
+      {
+       "kind": "mc",
+       "q": "\"Ich verstehe ___ nicht, Herr Weber.\" (you, formal)",
+       "answer": "Sie",
+       "options": [
+        "Ihnen",
+        "dich"
+       ],
+       "why": "Formal Sie is the same in the nominative and accusative.",
+       "id": "a1-u4-l3-d8"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a1-u5",
+   "title": "Personal details and the past",
+   "goal": "Give personal details and say where you were",
+   "lessons": [
+    {
+     "id": "a1-u5-l1",
+     "title": "Mine and yours",
+     "grammar": "g-possessive",
+     "source": "Aber Hallo! A1: 5.1 · Wortschatz & Grammatik A1: A4, A7, J4 (pp. 10–12, 82)",
+     "words": [
+      {
+       "type": "noun",
+       "article": "der",
+       "de": "der Schlüssel",
+       "noun": "Schlüssel",
+       "plural": "die Schlüssel",
+       "en": "key",
+       "exDe": "Wo ist mein Schlüssel?",
+       "exEn": "Where is my key?",
+       "id": "w-der-schlussel-key"
+      },
+      {
+       "type": "noun",
+       "article": "die",
+       "de": "die Tasche",
+       "noun": "Tasche",
+       "plural": "die Taschen",
+       "en": "bag",
+       "exDe": "Ist das deine Tasche?",
+       "exEn": "Is this your bag?",
+       "id": "w-die-tasche-bag"
+      },
+      {
+       "type": "noun",
+       "article": "der",
+       "de": "der Ausweis",
+       "noun": "Ausweis",
+       "plural": "die Ausweise",
+       "en": "ID card",
+       "exDe": "Haben Sie Ihren Ausweis?",
+       "exEn": "Do you have your ID?",
+       "id": "w-der-ausweis-id-card"
+      },
+      {
+       "type": "noun",
+       "article": "die",
+       "de": "die Adresse",
+       "noun": "Adresse",
+       "plural": "die Adressen",
+       "en": "address",
+       "exDe": "Wie ist Ihre Adresse?",
+       "exEn": "What is your address?",
+       "id": "w-die-adresse-address"
+      },
+      {
+       "type": "noun",
+       "article": "die",
+       "de": "die Telefonnummer",
+       "noun": "Telefonnummer",
+       "plural": "die Telefonnummern",
+       "en": "phone number",
+       "exDe": "Wie ist deine Telefonnummer?",
+       "exEn": "What's your phone number?",
+       "id": "w-die-telefonnummer-phone-number"
+      },
+      {
+       "type": "noun",
+       "article": "der",
+       "de": "der Geburtstag",
+       "noun": "Geburtstag",
+       "plural": "die Geburtstage",
+       "en": "birthday",
+       "exDe": "Wann hast du Geburtstag?",
+       "exEn": "When is your birthday?",
+       "id": "w-der-geburtstag-birthday"
+      },
+      {
+       "type": "noun",
+       "article": "das",
+       "de": "das Auto",
+       "noun": "Auto",
+       "plural": "die Autos",
+       "en": "car",
+       "exDe": "Das ist unser Auto.",
+       "exEn": "This is our car.",
+       "id": "w-das-auto-car"
+      },
+      {
+       "type": "noun",
+       "article": "das",
+       "de": "das Fahrrad",
+       "noun": "Fahrrad",
+       "plural": "die Fahrräder",
+       "en": "bicycle",
+       "exDe": "Sein Fahrrad ist neu.",
+       "exEn": "His bike is new.",
+       "id": "w-das-fahrrad-bicycle"
+      },
+      {
+       "type": "noun",
+       "article": "die",
+       "de": "die Brille",
+       "noun": "Brille",
+       "plural": "die Brillen",
+       "en": "glasses",
+       "exDe": "Ich suche meine Brille.",
+       "exEn": "I'm looking for my glasses.",
+       "id": "w-die-brille-glasses"
+      },
+      {
+       "type": "noun",
+       "article": "der",
+       "de": "der Name",
+       "noun": "Name",
+       "plural": "die Namen",
+       "en": "name",
+       "exDe": "Wie ist Ihr Name?",
+       "exEn": "What is your name?",
+       "id": "w-der-name-name"
+      },
+      {
+       "type": "noun",
+       "article": "das",
+       "de": "das Formular",
+       "noun": "Formular",
+       "plural": "die Formulare",
+       "en": "form (document)",
+       "exDe": "Das Formular ist lang.",
+       "exEn": "The form is long.",
+       "id": "w-das-formular-form-document"
+      }
+     ],
+     "drills": [
+      {
+       "kind": "gap",
+       "q": "Das ist ___ Schlüssel. (my)",
+       "answers": [
+        "mein"
+       ],
+       "en": "That is my key.",
+       "why": "Masculine nominative: mein (no ending).",
+       "id": "a1-u5-l1-d1"
+      },
+      {
+       "kind": "gap",
+       "q": "Ist das ___ Tasche? (your, informal)",
+       "answers": [
+        "deine"
+       ],
+       "en": "Is this your bag?",
+       "why": "Feminine: dein → deine.",
+       "id": "a1-u5-l1-d2"
+      },
+      {
+       "kind": "gap",
+       "q": "Wie ist ___ Adresse? (your, formal)",
+       "answers": [
+        "Ihre"
+       ],
+       "en": "What is your address?",
+       "why": "Formal \"your\" = Ihr (capital I); feminine → Ihre.",
+       "id": "a1-u5-l1-d3"
+      },
+      {
+       "kind": "gap",
+       "q": "Das ist ___ Auto. (our)",
+       "answers": [
+        "unser"
+       ],
+       "en": "This is our car.",
+       "why": "Neuter nominative: unser (no ending).",
+       "id": "a1-u5-l1-d4"
+      },
+      {
+       "kind": "gap",
+       "q": "Ich suche ___ Schlüssel. (my)",
+       "answers": [
+        "meinen"
+       ],
+       "en": "I'm looking for my key.",
+       "why": "Masculine accusative: meinen.",
+       "id": "a1-u5-l1-d5"
+      },
+      {
+       "kind": "gap",
+       "q": "Peter sucht ___ Brille. (his)",
+       "answers": [
+        "seine"
+       ],
+       "en": "Peter is looking for his glasses.",
+       "why": "er → sein; feminine → seine.",
+       "id": "a1-u5-l1-d6"
+      },
+      {
+       "kind": "spot",
+       "wrong": "Anna sucht sein Handy.",
+       "answer": "Anna sucht ihr Handy.",
+       "why": "Anna is \"sie\" → her = ihr.",
+       "id": "a1-u5-l1-d7"
+      },
+      {
+       "kind": "mc",
+       "q": "\"her car\"",
+       "answer": "ihr Auto",
+       "options": [
+        "sein Auto",
+        "ihre Auto"
+       ],
+       "why": "sie (she) → ihr; das Auto → no ending: ihr Auto.",
+       "id": "a1-u5-l1-d8"
+      }
+     ]
+    },
+    {
+     "id": "a1-u5-l2",
+     "title": "Time and \"war / hatte\"",
+     "grammar": "g-past-sein-haben",
+     "source": "Aber Hallo! A1: 5.2–5.3 · Wortschatz & Grammatik A1: E11, E16–E17 (pp. 41–44)",
+     "words": [
+      {
+       "type": "noun",
+       "article": "die",
+       "de": "die Uhr",
+       "noun": "Uhr",
+       "plural": "die Uhren",
+       "en": "clock / o'clock / watch",
+       "exDe": "Es ist acht Uhr.",
+       "exEn": "It's eight o'clock.",
+       "id": "w-die-uhr-clock"
+      },
+      {
+       "type": "noun",
+       "article": "die",
+       "de": "die Stunde",
+       "noun": "Stunde",
+       "plural": "die Stunden",
+       "en": "hour",
+       "exDe": "Die Besprechung dauert eine Stunde.",
+       "exEn": "The meeting lasts one hour.",
+       "id": "w-die-stunde-hour"
+      },
+      {
+       "type": "noun",
+       "article": "die",
+       "de": "die Woche",
+       "noun": "Woche",
+       "plural": "die Wochen",
+       "en": "week",
+       "exDe": "Nächste Woche habe ich Urlaub.",
+       "exEn": "Next week I'm on holiday.",
+       "id": "w-die-woche-week"
+      },
+      {
+       "type": "noun",
+       "article": "der",
+       "de": "der Monat",
+       "noun": "Monat",
+       "plural": "die Monate",
+       "en": "month",
+       "exDe": "Der Kurs dauert einen Monat.",
+       "exEn": "The course lasts one month.",
+       "id": "w-der-monat-month"
+      },
+      {
+       "type": "noun",
+       "article": "das",
+       "de": "das Jahr",
+       "noun": "Jahr",
+       "plural": "die Jahre",
+       "en": "year",
+       "exDe": "Ich wohne seit einem Jahr hier.",
+       "exEn": "I've lived here for a year.",
+       "id": "w-das-jahr-year"
+      },
+      {
+       "type": "noun",
+       "article": "der",
+       "de": "der Urlaub",
+       "noun": "Urlaub",
+       "plural": "die Urlaube",
+       "en": "holiday / vacation (from work)",
+       "exDe": "Ich war im Urlaub.",
+       "exEn": "I was on holiday.",
+       "id": "w-der-urlaub-holiday"
+      },
+      {
+       "type": "adverb",
+       "de": "heute",
+       "en": "today",
+       "exDe": "Heute arbeite ich zu Hause.",
+       "exEn": "Today I'm working from home.",
+       "id": "w-heute-today"
+      },
+      {
+       "type": "adverb",
+       "de": "morgen",
+       "en": "tomorrow",
+       "exDe": "Morgen habe ich frei.",
+       "exEn": "Tomorrow I'm off.",
+       "id": "w-morgen-tomorrow"
+      },
+      {
+       "type": "adverb",
+       "de": "gestern",
+       "en": "yesterday",
+       "exDe": "Gestern war ich krank.",
+       "exEn": "Yesterday I was ill.",
+       "id": "w-gestern-yesterday"
+      },
+      {
+       "type": "adverb",
+       "de": "immer",
+       "en": "always",
+       "exDe": "Er kommt immer pünktlich.",
+       "exEn": "He always comes on time.",
+       "id": "w-immer-always"
+      },
+      {
+       "type": "adverb",
+       "de": "oft",
+       "en": "often",
+       "exDe": "Ich trinke oft Tee.",
+       "exEn": "I often drink tea.",
+       "id": "w-oft-often"
+      },
+      {
+       "type": "adverb",
+       "de": "nie",
+       "en": "never",
+       "exDe": "Ich komme nie zu spät.",
+       "exEn": "I'm never late.",
+       "id": "w-nie-never"
+      }
+     ],
+     "drills": [
+      {
+       "kind": "gap",
+       "q": "Gestern ___ ich krank. (sein)",
+       "answers": [
+        "war"
+       ],
+       "en": "Yesterday I was ill.",
+       "why": "Past of sein: ich war.",
+       "id": "a1-u5-l2-d1"
+      },
+      {
+       "kind": "gap",
+       "q": "Wo ___ du gestern? (sein)",
+       "answers": [
+        "warst"
+       ],
+       "en": "Where were you yesterday?",
+       "why": "du warst.",
+       "id": "a1-u5-l2-d2"
+      },
+      {
+       "kind": "gap",
+       "q": "Wir ___ keine Zeit. (haben, past)",
+       "answers": [
+        "hatten"
+       ],
+       "en": "We had no time.",
+       "why": "Past of haben: wir hatten.",
+       "id": "a1-u5-l2-d3"
+      },
+      {
+       "kind": "gap",
+       "q": "___ Sie im Urlaub? (sein, past)",
+       "answers": [
+        "Waren"
+       ],
+       "en": "Were you on holiday?",
+       "why": "Sie waren.",
+       "id": "a1-u5-l2-d4"
+      },
+      {
+       "kind": "gap",
+       "q": "Er ___ einen Termin beim Arzt. (haben, past)",
+       "answers": [
+        "hatte"
+       ],
+       "en": "He had a doctor's appointment.",
+       "why": "er hatte.",
+       "id": "a1-u5-l2-d5"
+      },
+      {
+       "kind": "order",
+       "answer": "Gestern war ich im Büro.",
+       "en": "Yesterday I was in the office.",
+       "why": "Time word first → the verb stays in position 2, the subject follows it.",
+       "alts": [
+        "Ich war gestern im Büro."
+       ],
+       "id": "a1-u5-l2-d6"
+      },
+      {
+       "kind": "spot",
+       "wrong": "Gestern ich war krank.",
+       "answer": "Gestern war ich krank.",
+       "why": "The verb must be in position 2: Gestern war ich …",
+       "id": "a1-u5-l2-d7"
+      },
+      {
+       "kind": "mc",
+       "q": "Order: never – often – always",
+       "answer": "nie – oft – immer",
+       "options": [
+        "oft – nie – immer",
+        "immer – nie – oft"
+       ],
+       "why": "nie (0%) → oft → immer (100%).",
+       "id": "a1-u5-l2-d8"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a1-u6",
+   "title": "In town and health",
+   "goal": "Ask the way, talk about health and follow instructions",
+   "lessons": [
+    {
+     "id": "a1-u6-l1",
+     "title": "In town",
+     "grammar": "g-dative",
+     "source": "Aber Hallo! A1: 6.1 · Wortschatz & Grammatik A1: E2, G1–G2 (pp. 35, 57–58)",
+     "words": [
+      {
+       "type": "noun",
+       "article": "der",
+       "de": "der Bahnhof",
+       "noun": "Bahnhof",
+       "plural": "die Bahnhöfe",
+       "en": "train station",
+       "exDe": "Wie komme ich zum Bahnhof?",
+       "exEn": "How do I get to the station?",
+       "id": "w-der-bahnhof-train-station"
+      },
+      {
+       "type": "noun",
+       "article": "die",
+       "de": "die Haltestelle",
+       "noun": "Haltestelle",
+       "plural": "die Haltestellen",
+       "en": "stop (bus / tram)",
+       "exDe": "Die Haltestelle ist da vorne.",
+       "exEn": "The stop is up ahead.",
+       "id": "w-die-haltestelle-stop-bus"
+      },
+      {
+       "type": "noun",
+       "article": "die",
+       "de": "die Bank",
+       "noun": "Bank",
+       "plural": "die Banken",
+       "en": "bank",
+       "exDe": "Ich gehe zur Bank.",
+       "exEn": "I'm going to the bank.",
+       "id": "w-die-bank-bank"
+      },
+      {
+       "type": "noun",
+       "article": "die",
+       "de": "die Post",
+       "noun": "Post",
+       "plural": "",
+       "en": "post office",
+       "exDe": "Die Post ist neben der Bank.",
+       "exEn": "The post office is next to the bank.",
+       "id": "w-die-post-post-office"
+      },
+      {
+       "type": "noun",
+       "article": "die",
+       "de": "die Apotheke",
+       "noun": "Apotheke",
+       "plural": "die Apotheken",
+       "en": "pharmacy",
+       "exDe": "Gibt es hier eine Apotheke?",
+       "exEn": "Is there a pharmacy here?",
+       "id": "w-die-apotheke-pharmacy"
+      },
+      {
+       "type": "noun",
+       "article": "das",
+       "de": "das Krankenhaus",
+       "noun": "Krankenhaus",
+       "plural": "die Krankenhäuser",
+       "en": "hospital",
+       "exDe": "Das Krankenhaus ist in der Stadt.",
+       "exEn": "The hospital is in town.",
+       "id": "w-das-krankenhaus-hospital"
+      },
+      {
+       "type": "noun",
+       "article": "die",
+       "de": "die Straße",
+       "noun": "Straße",
+       "plural": "die Straßen",
+       "en": "street",
+       "exDe": "Ich wohne in der Goethestraße.",
+       "exEn": "I live in Goethestraße.",
+       "id": "w-die-strasse-street"
+      },
+      {
+       "type": "noun",
+       "article": "die",
+       "de": "die Stadt",
+       "noun": "Stadt",
+       "plural": "die Städte",
+       "en": "town / city",
+       "exDe": "Die Stadt ist schön.",
+       "exEn": "The town is beautiful.",
+       "id": "w-die-stadt-town"
+      },
+      {
+       "type": "adverb",
+       "de": "links",
+       "en": "left / on the left",
+       "exDe": "Gehen Sie hier links.",
+       "exEn": "Turn left here.",
+       "id": "w-links-left"
+      },
+      {
+       "type": "adverb",
+       "de": "rechts",
+       "en": "right / on the right",
+       "exDe": "Die Bank ist rechts.",
+       "exEn": "The bank is on the right.",
+       "id": "w-rechts-right"
+      },
+      {
+       "type": "adverb",
+       "de": "geradeaus",
+       "en": "straight ahead / straight on",
+       "exDe": "Gehen Sie geradeaus.",
+       "exEn": "Go straight ahead.",
+       "id": "w-geradeaus-straight-ahead"
+      }
+     ],
+     "drills": [
+      {
+       "kind": "gap",
+       "q": "Ich fahre mit ___ Bus. (the)",
+       "answers": [
+        "dem"
+       ],
+       "en": "I go by bus.",
+       "why": "mit + dative: der Bus → dem Bus.",
+       "id": "a1-u6-l1-d1"
+      },
+      {
+       "kind": "gap",
+       "q": "Die Post ist neben ___ Bank. (the)",
+       "answers": [
+        "der"
+       ],
+       "en": "The post office is next to the bank.",
+       "why": "Location (wo?) → dative: die Bank → der Bank.",
+       "id": "a1-u6-l1-d2"
+      },
+      {
+       "kind": "gap",
+       "q": "Ich komme aus ___ Krankenhaus. (the)",
+       "answers": [
+        "dem"
+       ],
+       "en": "I'm coming from the hospital.",
+       "why": "aus + dative: das → dem.",
+       "id": "a1-u6-l1-d3"
+      },
+      {
+       "kind": "gap",
+       "q": "Ich spreche mit ___ Kollegen. (the, plural)",
+       "answers": [
+        "den"
+       ],
+       "en": "I'm talking to the colleagues.",
+       "why": "Dative plural: den, and the noun ends in -n.",
+       "id": "a1-u6-l1-d4"
+      },
+      {
+       "kind": "gap",
+       "q": "Ich gebe ___ Kunden die Rechnung. (the, singular)",
+       "answers": [
+        "dem"
+       ],
+       "en": "I give the customer the invoice.",
+       "why": "Indirect object (to whom?) → dative: dem Kunden.",
+       "id": "a1-u6-l1-d5"
+      },
+      {
+       "kind": "gap",
+       "q": "Ich helfe ___ Frau. (the)",
+       "answers": [
+        "der"
+       ],
+       "en": "I'm helping the woman.",
+       "why": "helfen + dative: die Frau → der Frau.",
+       "id": "a1-u6-l1-d6"
+      },
+      {
+       "kind": "mc",
+       "q": "Dative of \"das Kind\"",
+       "answer": "dem Kind",
+       "options": [
+        "den Kind",
+        "das Kind"
+       ],
+       "why": "Neuter dative: dem.",
+       "id": "a1-u6-l1-d7"
+      },
+      {
+       "kind": "spot",
+       "wrong": "Ich fahre mit der Zug.",
+       "answer": "Ich fahre mit dem Zug.",
+       "why": "mit + dative; der Zug (masculine) → dem Zug.",
+       "id": "a1-u6-l1-d8"
+      }
+     ]
+    },
+    {
+     "id": "a1-u6-l2",
+     "title": "Health and dative verbs",
+     "grammar": "g-pron-dat",
+     "source": "Aber Hallo! A1: 6.2 · Wortschatz & Grammatik A1: B1, B5–B6 (pp. 19–21)",
+     "words": [
+      {
+       "type": "noun",
+       "article": "der",
+       "de": "der Kopf",
+       "noun": "Kopf",
+       "plural": "die Köpfe",
+       "en": "head",
+       "exDe": "Mein Kopf tut weh.",
+       "exEn": "My head hurts.",
+       "id": "w-der-kopf-head"
+      },
+      {
+       "type": "noun",
+       "article": "der",
+       "de": "der Bauch",
+       "noun": "Bauch",
+       "plural": "die Bäuche",
+       "en": "stomach / belly",
+       "exDe": "Der Bauch tut mir weh.",
+       "exEn": "My stomach hurts.",
+       "id": "w-der-bauch-stomach"
+      },
+      {
+       "type": "noun",
+       "article": "der",
+       "de": "der Rücken",
+       "noun": "Rücken",
+       "plural": "die Rücken",
+       "en": "back",
+       "exDe": "Mein Rücken tut weh.",
+       "exEn": "My back hurts.",
+       "id": "w-der-rucken-back"
+      },
+      {
+       "type": "noun",
+       "article": "der",
+       "de": "der Arzt",
+       "noun": "Arzt",
+       "plural": "die Ärzte",
+       "en": "doctor (male)",
+       "exDe": "Ich gehe zum Arzt.",
+       "exEn": "I'm going to the doctor.",
+       "id": "w-der-arzt-doctor-male"
+      },
+      {
+       "type": "noun",
+       "article": "die",
+       "de": "die Ärztin",
+       "noun": "Ärztin",
+       "plural": "die Ärztinnen",
+       "en": "doctor (female)",
+       "exDe": "Die Ärztin ist sehr nett.",
+       "exEn": "The doctor is very nice.",
+       "id": "w-die-arztin-doctor-female"
+      },
+      {
+       "type": "adjective",
+       "de": "krank",
+       "en": "ill / sick",
+       "exDe": "Ich bin krank.",
+       "exEn": "I'm ill.",
+       "id": "w-krank-ill"
+      },
+      {
+       "type": "adjective",
+       "de": "gesund",
+       "en": "healthy",
+       "exDe": "Obst ist gesund.",
+       "exEn": "Fruit is healthy.",
+       "id": "w-gesund-healthy"
+      },
+      {
+       "type": "verb",
+       "de": "wehtun",
+       "en": "to hurt",
+       "present3": "tut weh",
+       "perfekt": "hat wehgetan",
+       "separable": true,
+       "irregular": true,
+       "exDe": "Mir tut der Kopf weh.",
+       "exEn": "My head hurts.",
+       "id": "w-wehtun-to-hurt"
+      },
+      {
+       "type": "verb",
+       "de": "gefallen",
+       "en": "to like (lit. to please)",
+       "present3": "gefällt",
+       "perfekt": "hat gefallen",
+       "separable": false,
+       "irregular": true,
+       "exDe": "Die Wohnung gefällt mir.",
+       "exEn": "I like the flat.",
+       "id": "w-gefallen-to-like-lit-to-"
+      },
+      {
+       "type": "verb",
+       "de": "gehören",
+       "en": "to belong to",
+       "present3": "gehört",
+       "perfekt": "hat gehört",
+       "separable": false,
+       "irregular": false,
+       "exDe": "Das Handy gehört mir.",
+       "exEn": "The phone belongs to me.",
+       "id": "w-gehoren-to-belong-to"
+      },
+      {
+       "type": "verb",
+       "de": "schmecken",
+       "en": "to taste (good)",
+       "present3": "schmeckt",
+       "perfekt": "hat geschmeckt",
+       "separable": false,
+       "irregular": false,
+       "exDe": "Schmeckt dir das Essen?",
+       "exEn": "Do you like the food?",
+       "id": "w-schmecken-to-taste-good"
+      },
+      {
+       "type": "verb",
+       "de": "danken",
+       "en": "to thank",
+       "present3": "dankt",
+       "perfekt": "hat gedankt",
+       "separable": false,
+       "irregular": false,
+       "exDe": "Ich danke Ihnen!",
+       "exEn": "Thank you! (formal)",
+       "id": "w-danken-to-thank"
+      }
+     ],
+     "drills": [
+      {
+       "kind": "gap",
+       "q": "Wie geht es ___? (you, informal)",
+       "answers": [
+        "dir"
+       ],
+       "en": "How are you?",
+       "why": "du → dir (dative).",
+       "id": "a1-u6-l2-d1"
+      },
+      {
+       "kind": "gap",
+       "q": "Die Wohnung gefällt ___. (me)",
+       "answers": [
+        "mir"
+       ],
+       "en": "I like the flat.",
+       "why": "gefallen + dative: ich → mir.",
+       "id": "a1-u6-l2-d2"
+      },
+      {
+       "kind": "gap",
+       "q": "Kannst du ___ helfen? (me)",
+       "answers": [
+        "mir"
+       ],
+       "en": "Can you help me?",
+       "why": "helfen + dative: mir.",
+       "id": "a1-u6-l2-d3"
+      },
+      {
+       "kind": "gap",
+       "q": "Das Buch gehört ___. (him)",
+       "answers": [
+        "ihm"
+       ],
+       "en": "The book belongs to him.",
+       "why": "er → ihm.",
+       "id": "a1-u6-l2-d4"
+      },
+      {
+       "kind": "gap",
+       "q": "Ich danke ___, Frau Weber! (you, formal)",
+       "answers": [
+        "Ihnen"
+       ],
+       "en": "Thank you, Ms Weber!",
+       "why": "Sie → Ihnen.",
+       "id": "a1-u6-l2-d5"
+      },
+      {
+       "kind": "gap",
+       "q": "Schmeckt es ___? (you all)",
+       "answers": [
+        "euch"
+       ],
+       "en": "Do you (all) like it?",
+       "why": "ihr → euch (same as the accusative).",
+       "id": "a1-u6-l2-d6"
+      },
+      {
+       "kind": "spot",
+       "wrong": "Kannst du mich helfen?",
+       "answer": "Kannst du mir helfen?",
+       "why": "helfen takes the dative: mir, not mich.",
+       "id": "a1-u6-l2-d7"
+      },
+      {
+       "kind": "mc",
+       "q": "\"I like the city.\"",
+       "answer": "Die Stadt gefällt mir.",
+       "options": [
+        "Ich gefalle die Stadt.",
+        "Die Stadt gefällt mich."
+       ],
+       "why": "With gefallen the thing is the subject and the person is in the dative.",
+       "id": "a1-u6-l2-d8"
+      }
+     ]
+    },
+    {
+     "id": "a1-u6-l3",
+     "title": "Instructions",
+     "grammar": "g-imperative",
+     "source": "Aber Hallo! A1: 6.3 · Wortschatz & Grammatik A1: I5 (p. 74), G4 (p. 59)",
+     "words": [
+      {
+       "type": "verb",
+       "de": "warten",
+       "en": "to wait",
+       "present3": "wartet",
+       "perfekt": "hat gewartet",
+       "separable": false,
+       "irregular": false,
+       "exDe": "Warten Sie bitte hier.",
+       "exEn": "Please wait here.",
+       "id": "w-warten-to-wait"
+      },
+      {
+       "type": "verb",
+       "de": "öffnen",
+       "en": "to open",
+       "present3": "öffnet",
+       "perfekt": "hat geöffnet",
+       "separable": false,
+       "irregular": false,
+       "exDe": "Öffnen Sie bitte die Datei.",
+       "exEn": "Please open the file.",
+       "id": "w-offnen-to-open"
+      },
+      {
+       "type": "verb",
+       "de": "schließen",
+       "en": "to close / to shut (formal)",
+       "present3": "schließt",
+       "perfekt": "hat geschlossen",
+       "separable": false,
+       "irregular": true,
+       "exDe": "Schließen Sie bitte die Tür.",
+       "exEn": "Please close the door.",
+       "id": "w-schliessen-to-close"
+      },
+      {
+       "type": "verb",
+       "de": "unterschreiben",
+       "en": "to sign",
+       "present3": "unterschreibt",
+       "perfekt": "hat unterschrieben",
+       "separable": false,
+       "irregular": true,
+       "exDe": "Unterschreiben Sie bitte hier.",
+       "exEn": "Please sign here.",
+       "id": "w-unterschreiben-to-sign"
+      },
+      {
+       "type": "verb",
+       "de": "ausfüllen",
+       "en": "to fill in / to fill out (a form)",
+       "present3": "füllt aus",
+       "perfekt": "hat ausgefüllt",
+       "separable": true,
+       "irregular": false,
+       "exDe": "Füllen Sie bitte das Formular aus.",
+       "exEn": "Please fill in the form.",
+       "id": "w-ausfullen-to-fill-in"
+      },
+      {
+       "type": "verb",
+       "de": "zeigen",
+       "en": "to show",
+       "present3": "zeigt",
+       "perfekt": "hat gezeigt",
+       "separable": false,
+       "irregular": false,
+       "exDe": "Zeig mal!",
+       "exEn": "Show me!",
+       "id": "w-zeigen-to-show"
+      },
+      {
+       "type": "verb",
+       "de": "schicken",
+       "en": "to send",
+       "present3": "schickt",
+       "perfekt": "hat geschickt",
+       "separable": false,
+       "irregular": false,
+       "exDe": "Schick mir bitte die Datei.",
+       "exEn": "Please send me the file.",
+       "id": "w-schicken-to-send"
+      },
+      {
+       "type": "verb",
+       "de": "wiederholen",
+       "en": "to repeat",
+       "present3": "wiederholt",
+       "perfekt": "hat wiederholt",
+       "separable": false,
+       "irregular": false,
+       "exDe": "Können Sie das bitte wiederholen?",
+       "exEn": "Could you repeat that, please?",
+       "id": "w-wiederholen-to-repeat"
+      },
+      {
+       "type": "verb",
+       "de": "erklären",
+       "en": "to explain",
+       "present3": "erklärt",
+       "perfekt": "hat erklärt",
+       "separable": false,
+       "irregular": false,
+       "exDe": "Kannst du mir das erklären?",
+       "exEn": "Can you explain that to me?",
+       "id": "w-erklaren-to-explain"
+      },
+      {
+       "type": "verb",
+       "de": "sagen",
+       "en": "to say / to tell",
+       "present3": "sagt",
+       "perfekt": "hat gesagt",
+       "separable": false,
+       "irregular": false,
+       "exDe": "Sag mal, wie geht's?",
+       "exEn": "Tell me, how are you?",
+       "id": "w-sagen-to-say"
+      },
+      {
+       "type": "adjective",
+       "de": "langsam",
+       "en": "slow / slowly",
+       "exDe": "Sprechen Sie bitte langsam.",
+       "exEn": "Please speak slowly.",
+       "id": "w-langsam-slow"
+      }
+     ],
+     "drills": [
+      {
+       "kind": "gap",
+       "q": "___ Sie bitte hier! (warten, formal)",
+       "answers": [
+        "Warten"
+       ],
+       "en": "Please wait here!",
+       "why": "Formal imperative: verb + Sie.",
+       "id": "a1-u6-l3-d1"
+      },
+      {
+       "kind": "gap",
+       "q": "___ bitte das Fenster! (öffnen, du)",
+       "answers": [
+        "Öffne"
+       ],
+       "en": "Please open the window!",
+       "why": "du-imperative: the stem + -e (needed after -n, -t, -d): öffne.",
+       "id": "a1-u6-l3-d2"
+      },
+      {
+       "kind": "gap",
+       "q": "___ mir bitte die Datei! (schicken, du)",
+       "answers": [
+        "Schick",
+        "Schicke"
+       ],
+       "en": "Please send me the file!",
+       "why": "du-imperative: drop \"du\" and -st: du schickst → Schick!",
+       "id": "a1-u6-l3-d3"
+      },
+      {
+       "kind": "gap",
+       "q": "___ bitte langsam! (sprechen, du)",
+       "answers": [
+        "Sprich"
+       ],
+       "en": "Please speak slowly!",
+       "why": "e → i verbs keep the change: du sprichst → Sprich!",
+       "id": "a1-u6-l3-d4"
+      },
+      {
+       "kind": "gap",
+       "q": "___ bitte das Formular aus! (ausfüllen, du)",
+       "answers": [
+        "Füll",
+        "Fülle"
+       ],
+       "en": "Please fill in the form!",
+       "why": "du-imperative of a separable verb: Füll … aus!",
+       "id": "a1-u6-l3-d5"
+      },
+      {
+       "kind": "gap",
+       "q": "___ mal! (zeigen, ihr)",
+       "answers": [
+        "Zeigt"
+       ],
+       "en": "Show (us)!",
+       "why": "ihr-imperative = the ihr form without \"ihr\": Zeigt!",
+       "id": "a1-u6-l3-d6"
+      },
+      {
+       "kind": "spot",
+       "wrong": "Wartest bitte hier!",
+       "answer": "Warte bitte hier!",
+       "why": "The du-imperative has no -st ending: Warte!",
+       "id": "a1-u6-l3-d7"
+      },
+      {
+       "kind": "mc",
+       "q": "du-imperative of \"nehmen\"",
+       "answer": "Nimm!",
+       "options": [
+        "Nehm!",
+        "Nimmst!"
+       ],
+       "why": "e → i: du nimmst → Nimm!",
+       "id": "a1-u6-l3-d8"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a1-u7",
+   "title": "Appointments and getting around",
+   "goal": "Make appointments, say what you can or must do, and travel",
+   "lessons": [
+    {
+     "id": "a1-u7-l1",
+     "title": "Can, must, want",
+     "grammar": "g-modal",
+     "source": "Aber Hallo! A1: 7.2 · Wortschatz & Grammatik A1: I9–I11 (pp. 77–78)",
+     "words": [
+      {
+       "type": "verb",
+       "de": "können",
+       "en": "can / to be able to",
+       "present3": "kann",
+       "perfekt": "hat gekonnt",
+       "separable": false,
+       "irregular": true,
+       "exDe": "Ich kann gut kochen.",
+       "exEn": "I can cook well.",
+       "id": "w-konnen-can"
+      },
+      {
+       "type": "verb",
+       "de": "müssen",
+       "en": "must / to have to",
+       "present3": "muss",
+       "perfekt": "hat gemusst",
+       "separable": false,
+       "irregular": true,
+       "exDe": "Ich muss heute länger arbeiten.",
+       "exEn": "I have to work longer today.",
+       "id": "w-mussen-must"
+      },
+      {
+       "type": "verb",
+       "de": "wollen",
+       "en": "to want (to)",
+       "present3": "will",
+       "perfekt": "hat gewollt",
+       "separable": false,
+       "irregular": true,
+       "exDe": "Wir wollen nach Berlin fahren.",
+       "exEn": "We want to go to Berlin.",
+       "id": "w-wollen-to-want-to"
+      },
+      {
+       "type": "verb",
+       "de": "dürfen",
+       "en": "may / to be allowed to",
+       "present3": "darf",
+       "perfekt": "hat gedurft",
+       "separable": false,
+       "irregular": true,
+       "exDe": "Hier darf man nicht rauchen.",
+       "exEn": "You're not allowed to smoke here.",
+       "id": "w-durfen-may"
+      },
+      {
+       "type": "verb",
+       "de": "sollen",
+       "en": "should / to be supposed to",
+       "present3": "soll",
+       "perfekt": "hat gesollt",
+       "separable": false,
+       "irregular": true,
+       "exDe": "Ich soll den Chef anrufen.",
+       "exEn": "I'm supposed to call the boss.",
+       "id": "w-sollen-should"
+      },
+      {
+       "type": "verb",
+       "de": "möchten",
+       "en": "would like (to)",
+       "present3": "möchte",
+       "perfekt": "",
+       "separable": false,
+       "irregular": true,
+       "exDe": "Ich möchte einen Tee.",
+       "exEn": "I'd like a tea.",
+       "id": "w-mochten-would-like-to"
+      },
+      {
+       "type": "phrase",
+       "de": "einen Termin vereinbaren",
+       "en": "to make an appointment / to arrange an appointment",
+       "exDe": "Ich möchte einen Termin vereinbaren.",
+       "exEn": "I'd like to make an appointment.",
+       "id": "w-einen-termin-vereinbaren-to-make-an-appo"
+      },
+      {
+       "type": "phrase",
+       "de": "eine Pause machen",
+       "en": "to take a break",
+       "exDe": "Wir machen jetzt eine Pause.",
+       "exEn": "We're taking a break now.",
+       "id": "w-eine-pause-machen-to-take-a-break"
+      },
+      {
+       "type": "phrase",
+       "de": "Überstunden machen",
+       "en": "to work overtime / to do overtime",
+       "exDe": "Diese Woche muss ich Überstunden machen.",
+       "exEn": "This week I have to work overtime.",
+       "id": "w-uberstunden-machen-to-work-overtim"
+      },
+      {
+       "type": "phrase",
+       "de": "Zeit haben",
+       "en": "to have time",
+       "exDe": "Hast du morgen Zeit?",
+       "exEn": "Do you have time tomorrow?",
+       "id": "w-zeit-haben-to-have-time"
+      },
+      {
+       "type": "phrase",
+       "de": "frei haben",
+       "en": "to be off (work) / to have the day off",
+       "exDe": "Am Freitag habe ich frei.",
+       "exEn": "I'm off on Friday.",
+       "id": "w-frei-haben-to-be-off-work"
+      }
+     ],
+     "drills": [
+      {
+       "kind": "gap",
+       "q": "Ich ___ heute nicht kommen. (können)",
+       "answers": [
+        "kann"
+       ],
+       "en": "I can't come today.",
+       "why": "Modal verbs: ich and er/sie/es have no ending – ich kann.",
+       "id": "a1-u7-l1-d1"
+      },
+      {
+       "kind": "gap",
+       "q": "Du ___ den Bericht schreiben. (müssen)",
+       "answers": [
+        "musst"
+       ],
+       "en": "You have to write the report.",
+       "why": "du musst (ü → u in the singular).",
+       "id": "a1-u7-l1-d2"
+      },
+      {
+       "kind": "gap",
+       "q": "Er ___ einen Kaffee. (möchten)",
+       "answers": [
+        "möchte"
+       ],
+       "en": "He would like a coffee.",
+       "why": "möchten: er möchte (no -t).",
+       "id": "a1-u7-l1-d3"
+      },
+      {
+       "kind": "gap",
+       "q": "Wir ___ morgen früh anfangen. (sollen)",
+       "answers": [
+        "sollen"
+       ],
+       "en": "We are supposed to start early tomorrow.",
+       "why": "wir sollen.",
+       "id": "a1-u7-l1-d4"
+      },
+      {
+       "kind": "order",
+       "answer": "Ich muss heute länger arbeiten.",
+       "en": "I have to work longer today.",
+       "why": "Modal verb in position 2, infinitive at the END.",
+       "alts": [
+        "Heute muss ich länger arbeiten."
+       ],
+       "id": "a1-u7-l1-d5"
+      },
+      {
+       "kind": "order",
+       "answer": "Kannst du mir morgen helfen?",
+       "en": "Can you help me tomorrow?",
+       "why": "Question: modal verb first, infinitive at the end.",
+       "alts": [],
+       "id": "a1-u7-l1-d6"
+      },
+      {
+       "kind": "spot",
+       "wrong": "Ich will gehen nach Hause.",
+       "answer": "Ich will nach Hause gehen.",
+       "why": "With a modal verb, the infinitive goes to the end.",
+       "id": "a1-u7-l1-d7"
+      },
+      {
+       "kind": "mc",
+       "q": "\"You're not allowed to smoke here.\"",
+       "answer": "Hier darf man nicht rauchen.",
+       "options": [
+        "Hier muss man nicht rauchen.",
+        "Hier will man nicht rauchen."
+       ],
+       "why": "Permission / prohibition → dürfen.",
+       "id": "a1-u7-l1-d8"
+      }
+     ]
+    },
+    {
+     "id": "a1-u7-l2",
+     "title": "Prepositions with dative",
+     "grammar": "g-prep-dat",
+     "source": "Your notes: Präpositionen · Aber Hallo! A1: 7.3 · Wortschatz & Grammatik A1: M1–M4 (pp. 89–92)",
+     "words": [
+      {
+       "type": "preposition",
+       "de": "aus",
+       "en": "from / out of",
+       "exDe": "Ich komme aus Italien.",
+       "exEn": "I come from Italy.",
+       "case": "Dativ",
+       "id": "w-aus-from"
+      },
+      {
+       "type": "preposition",
+       "de": "bei",
+       "en": "at (a person's place / a company)",
+       "exDe": "Ich arbeite bei einer Firma in Dortmund.",
+       "exEn": "I work at a company in Dortmund.",
+       "case": "Dativ",
+       "id": "w-bei-at-a-person-s-p"
+      },
+      {
+       "type": "preposition",
+       "de": "mit",
+       "en": "with / by (transport)",
+       "exDe": "Ich fahre mit dem Bus.",
+       "exEn": "I go by bus.",
+       "case": "Dativ",
+       "id": "w-mit-with"
+      },
+      {
+       "type": "preposition",
+       "de": "nach",
+       "en": "to (cities, countries) / after",
+       "exDe": "Nach der Arbeit fahre ich nach Hause.",
+       "exEn": "After work I go home.",
+       "case": "Dativ",
+       "id": "w-nach-to-cities-count"
+      },
+      {
+       "type": "preposition",
+       "de": "seit",
+       "en": "since / for (time)",
+       "exDe": "Ich wohne seit einem Jahr hier.",
+       "exEn": "I've lived here for a year.",
+       "case": "Dativ",
+       "id": "w-seit-since"
+      },
+      {
+       "type": "preposition",
+       "de": "von",
+       "en": "from / of",
+       "exDe": "Das ist ein Geschenk von meiner Mutter.",
+       "exEn": "That's a present from my mother.",
+       "case": "Dativ",
+       "id": "w-von-from"
+      },
+      {
+       "type": "preposition",
+       "de": "zu",
+       "en": "to (people, places)",
+       "exDe": "Ich gehe zum Arzt.",
+       "exEn": "I'm going to the doctor.",
+       "case": "Dativ",
+       "id": "w-zu-to-people-place"
+      },
+      {
+       "type": "preposition",
+       "de": "gegenüber",
+       "en": "opposite",
+       "exDe": "Die Bank ist gegenüber dem Bahnhof.",
+       "exEn": "The bank is opposite the station.",
+       "case": "Dativ",
+       "id": "w-gegenuber-opposite"
+      },
+      {
+       "type": "phrase",
+       "de": "nach Hause",
+       "en": "home (direction) / to home",
+       "exDe": "Ich gehe nach Hause.",
+       "exEn": "I'm going home.",
+       "id": "w-nach-hause-home-direction"
+      },
+      {
+       "type": "phrase",
+       "de": "zu Hause",
+       "en": "at home",
+       "exDe": "Ich bin zu Hause.",
+       "exEn": "I'm at home.",
+       "id": "w-zu-hause-at-home"
+      }
+     ],
+     "drills": [
+      {
+       "kind": "gap",
+       "q": "Ich fahre mit ___ Auto. (the)",
+       "answers": [
+        "dem"
+       ],
+       "en": "I go by car.",
+       "why": "mit + dative: das Auto → dem Auto.",
+       "id": "a1-u7-l2-d1"
+      },
+      {
+       "kind": "gap",
+       "q": "Ich gehe ___ Ärztin. (zu + the)",
+       "answers": [
+        "zur"
+       ],
+       "en": "I'm going to the doctor.",
+       "why": "zu + der = zur.",
+       "id": "a1-u7-l2-d2"
+      },
+      {
+       "kind": "gap",
+       "q": "Ich gehe ___ Arzt. (zu + the)",
+       "answers": [
+        "zum"
+       ],
+       "en": "I'm going to the doctor.",
+       "why": "zu + dem = zum.",
+       "id": "a1-u7-l2-d3"
+      },
+      {
+       "kind": "gap",
+       "q": "Seit ___ Jahr wohne ich in Dortmund. (one)",
+       "answers": [
+        "einem"
+       ],
+       "en": "I've lived in Dortmund for a year.",
+       "why": "seit + dative: ein Jahr → einem Jahr.",
+       "id": "a1-u7-l2-d4"
+      },
+      {
+       "kind": "gap",
+       "q": "Nach ___ Arbeit gehe ich einkaufen. (the)",
+       "answers": [
+        "der"
+       ],
+       "en": "After work I go shopping.",
+       "why": "nach + dative: die Arbeit → der Arbeit.",
+       "id": "a1-u7-l2-d5"
+      },
+      {
+       "kind": "gap",
+       "q": "Das ist ein Geschenk von ___ Kollegin. (my)",
+       "answers": [
+        "meiner"
+       ],
+       "en": "That's a present from my colleague.",
+       "why": "von + dative: meine → meiner.",
+       "id": "a1-u7-l2-d6"
+      },
+      {
+       "kind": "mc",
+       "q": "\"I'm at home.\"",
+       "answer": "Ich bin zu Hause.",
+       "options": [
+        "Ich bin nach Hause.",
+        "Ich bin bei Hause."
+       ],
+       "why": "zu Hause = location; nach Hause = direction.",
+       "id": "a1-u7-l2-d7"
+      },
+      {
+       "kind": "spot",
+       "wrong": "Ich arbeite seit zwei Jahre hier.",
+       "answer": "Ich arbeite seit zwei Jahren hier.",
+       "why": "seit + dative; dative plural nouns add -n: Jahren.",
+       "id": "a1-u7-l2-d8"
+      }
+     ]
+    },
+    {
+     "id": "a1-u7-l3",
+     "title": "Transport and word order",
+     "grammar": "g-word-order",
+     "source": "Aber Hallo! A1: 7.1 · Wortschatz & Grammatik A1: E1, E6–E7 (pp. 35–38), O1–O4 (pp. 98–100)",
+     "words": [
+      {
+       "type": "noun",
+       "article": "der",
+       "de": "der Zug",
+       "noun": "Zug",
+       "plural": "die Züge",
+       "en": "train",
+       "exDe": "Der Zug hat Verspätung.",
+       "exEn": "The train is delayed.",
+       "id": "w-der-zug-train"
+      },
+      {
+       "type": "noun",
+       "article": "der",
+       "de": "der Bus",
+       "noun": "Bus",
+       "plural": "die Busse",
+       "en": "bus",
+       "exDe": "Der Bus kommt gleich.",
+       "exEn": "The bus is coming soon.",
+       "id": "w-der-bus-bus"
+      },
+      {
+       "type": "noun",
+       "article": "die",
+       "de": "die U-Bahn",
+       "noun": "U-Bahn",
+       "plural": "die U-Bahnen",
+       "en": "underground / subway / metro",
+       "exDe": "Ich fahre mit der U-Bahn.",
+       "exEn": "I take the underground.",
+       "id": "w-die-u-bahn-underground"
+      },
+      {
+       "type": "noun",
+       "article": "das",
+       "de": "das Flugzeug",
+       "noun": "Flugzeug",
+       "plural": "die Flugzeuge",
+       "en": "plane / aeroplane",
+       "exDe": "Das Flugzeug landet um 9 Uhr.",
+       "exEn": "The plane lands at 9.",
+       "id": "w-das-flugzeug-plane"
+      },
+      {
+       "type": "noun",
+       "article": "die",
+       "de": "die Fahrkarte",
+       "noun": "Fahrkarte",
+       "plural": "die Fahrkarten",
+       "en": "ticket (transport)",
+       "exDe": "Ich kaufe eine Fahrkarte.",
+       "exEn": "I'm buying a ticket.",
+       "id": "w-die-fahrkarte-ticket-transpor"
+      },
+      {
+       "type": "noun",
+       "article": "die",
+       "de": "die Verspätung",
+       "noun": "Verspätung",
+       "plural": "die Verspätungen",
+       "en": "delay",
+       "exDe": "Der Zug hat 20 Minuten Verspätung.",
+       "exEn": "The train is 20 minutes late.",
+       "id": "w-die-verspatung-delay"
+      },
+      {
+       "type": "noun",
+       "article": "das",
+       "de": "das Gleis",
+       "noun": "Gleis",
+       "plural": "die Gleise",
+       "en": "platform / track",
+       "exDe": "Der Zug fährt von Gleis 5 ab.",
+       "exEn": "The train leaves from platform 5.",
+       "id": "w-das-gleis-platform"
+      },
+      {
+       "type": "verb",
+       "de": "umsteigen",
+       "en": "to change (trains, buses)",
+       "present3": "steigt um",
+       "perfekt": "ist umgestiegen",
+       "separable": true,
+       "irregular": true,
+       "exDe": "In Köln muss ich umsteigen.",
+       "exEn": "I have to change in Cologne.",
+       "id": "w-umsteigen-to-change-train"
+      },
+      {
+       "type": "verb",
+       "de": "abholen",
+       "en": "to pick up",
+       "present3": "holt ab",
+       "perfekt": "hat abgeholt",
+       "separable": true,
+       "irregular": false,
+       "exDe": "Ich hole dich am Bahnhof ab.",
+       "exEn": "I'll pick you up at the station.",
+       "id": "w-abholen-to-pick-up"
+      },
+      {
+       "type": "verb",
+       "de": "ankommen",
+       "en": "to arrive",
+       "present3": "kommt an",
+       "perfekt": "ist angekommen",
+       "separable": true,
+       "irregular": true,
+       "exDe": "Wann kommt der Zug an?",
+       "exEn": "When does the train arrive?",
+       "id": "w-ankommen-to-arrive"
+      },
+      {
+       "type": "adjective",
+       "de": "pünktlich",
+       "en": "on time / punctual",
+       "exDe": "Der Zug ist pünktlich.",
+       "exEn": "The train is on time.",
+       "id": "w-punktlich-on-time"
+      }
+     ],
+     "drills": [
+      {
+       "kind": "order",
+       "answer": "Morgen fahre ich mit dem Zug nach Köln.",
+       "en": "Tomorrow I'm going to Cologne by train.",
+       "why": "Verb in position 2; then time – manner – place.",
+       "alts": [
+        "Ich fahre morgen mit dem Zug nach Köln."
+       ],
+       "id": "a1-u7-l3-d1"
+      },
+      {
+       "kind": "order",
+       "answer": "Am Montag hole ich dich am Bahnhof ab.",
+       "en": "On Monday I'll pick you up at the station.",
+       "why": "Verb in position 2, separable prefix at the end.",
+       "alts": [
+        "Ich hole dich am Montag am Bahnhof ab."
+       ],
+       "id": "a1-u7-l3-d2"
+      },
+      {
+       "kind": "spot",
+       "wrong": "Heute ich arbeite zu Hause.",
+       "answer": "Heute arbeite ich zu Hause.",
+       "why": "The verb must be in position 2.",
+       "id": "a1-u7-l3-d3"
+      },
+      {
+       "kind": "spot",
+       "wrong": "Ich fahre nach Köln morgen.",
+       "answer": "Ich fahre morgen nach Köln.",
+       "why": "Time comes before place (Te-Ka-Mo-Lo).",
+       "id": "a1-u7-l3-d4"
+      },
+      {
+       "kind": "gap",
+       "q": "Der Zug hat 10 Minuten ___. (delay)",
+       "answers": [
+        "Verspätung"
+       ],
+       "en": "The train is 10 minutes late.",
+       "why": "\"Verspätung haben\" = to be late (for trains, buses).",
+       "id": "a1-u7-l3-d5"
+      },
+      {
+       "kind": "mc",
+       "q": "Where is the conjugated verb in a German statement?",
+       "answer": "position 2",
+       "options": [
+        "position 1",
+        "at the end"
+       ],
+       "why": "In statements the conjugated verb is always the 2nd element.",
+       "id": "a1-u7-l3-d6"
+      },
+      {
+       "kind": "gap",
+       "q": "In Köln muss ich ___. (to change trains)",
+       "answers": [
+        "umsteigen"
+       ],
+       "en": "I have to change in Cologne.",
+       "why": "With a modal verb the separable verb stays together at the end.",
+       "id": "a1-u7-l3-d7"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a1-u8",
+   "title": "Talking about the past",
+   "goal": "Say what you did at the weekend or at work",
+   "lessons": [
+    {
+     "id": "a1-u8-l1",
+     "title": "Perfekt with \"haben\"",
+     "grammar": "g-perfekt-haben",
+     "source": "Aber Hallo! A1: 8.1 · Wortschatz & Grammatik A1: I6–I8 (pp. 75–77) · Your notes: most important verbs",
+     "words": [
+      {
+       "type": "verb",
+       "de": "bekommen",
+       "en": "to get / to receive",
+       "present3": "bekommt",
+       "perfekt": "hat bekommen",
+       "separable": false,
+       "irregular": true,
+       "exDe": "Ich habe eine E-Mail bekommen.",
+       "exEn": "I got an email.",
+       "id": "w-bekommen-to-get"
+      },
+      {
+       "type": "verb",
+       "de": "vergessen",
+       "en": "to forget",
+       "present3": "vergisst",
+       "perfekt": "hat vergessen",
+       "separable": false,
+       "irregular": true,
+       "exDe": "Ich habe den Termin vergessen.",
+       "exEn": "I forgot the appointment.",
+       "id": "w-vergessen-to-forget"
+      },
+      {
+       "type": "verb",
+       "de": "besuchen",
+       "en": "to visit",
+       "present3": "besucht",
+       "perfekt": "hat besucht",
+       "separable": false,
+       "irregular": false,
+       "exDe": "Wir haben einen Kunden besucht.",
+       "exEn": "We visited a customer.",
+       "id": "w-besuchen-to-visit"
+      },
+      {
+       "type": "verb",
+       "de": "bestellen",
+       "en": "to order",
+       "present3": "bestellt",
+       "perfekt": "hat bestellt",
+       "separable": false,
+       "irregular": false,
+       "exDe": "Ich habe eine Pizza bestellt.",
+       "exEn": "I ordered a pizza.",
+       "id": "w-bestellen-to-order"
+      },
+      {
+       "type": "verb",
+       "de": "versuchen",
+       "en": "to try",
+       "present3": "versucht",
+       "perfekt": "hat versucht",
+       "separable": false,
+       "irregular": false,
+       "exDe": "Ich habe es versucht.",
+       "exEn": "I tried.",
+       "id": "w-versuchen-to-try"
+      },
+      {
+       "type": "verb",
+       "de": "verlieren",
+       "en": "to lose",
+       "present3": "verliert",
+       "perfekt": "hat verloren",
+       "separable": false,
+       "irregular": true,
+       "exDe": "Ich habe meinen Schlüssel verloren.",
+       "exEn": "I've lost my key.",
+       "id": "w-verlieren-to-lose"
+      },
+      {
+       "type": "verb",
+       "de": "bringen",
+       "en": "to bring",
+       "present3": "bringt",
+       "perfekt": "hat gebracht",
+       "separable": false,
+       "irregular": true,
+       "exDe": "Er hat Kuchen gebracht.",
+       "exEn": "He brought cake.",
+       "id": "w-bringen-to-bring"
+      },
+      {
+       "type": "verb",
+       "de": "denken",
+       "en": "to think",
+       "present3": "denkt",
+       "perfekt": "hat gedacht",
+       "separable": false,
+       "irregular": true,
+       "exDe": "Ich habe an dich gedacht.",
+       "exEn": "I thought of you.",
+       "id": "w-denken-to-think"
+      },
+      {
+       "type": "verb",
+       "de": "finden",
+       "en": "to find",
+       "present3": "findet",
+       "perfekt": "hat gefunden",
+       "separable": false,
+       "irregular": true,
+       "exDe": "Hast du das Dokument gefunden?",
+       "exEn": "Did you find the document?",
+       "id": "w-finden-to-find"
+      },
+      {
+       "type": "verb",
+       "de": "telefonieren",
+       "en": "to talk on the phone / to phone",
+       "present3": "telefoniert",
+       "perfekt": "hat telefoniert",
+       "separable": false,
+       "irregular": false,
+       "exDe": "Ich habe mit dem Chef telefoniert.",
+       "exEn": "I talked to the boss on the phone.",
+       "id": "w-telefonieren-to-talk-on-the-"
+      },
+      {
+       "type": "verb",
+       "de": "kennen",
+       "en": "to know (a person, a place)",
+       "present3": "kennt",
+       "perfekt": "hat gekannt",
+       "separable": false,
+       "irregular": true,
+       "exDe": "Kennst du Frau Weber?",
+       "exEn": "Do you know Ms Weber?",
+       "id": "w-kennen-to-know-a-perso"
+      }
+     ],
+     "drills": [
+      {
+       "kind": "gap",
+       "q": "Ich habe den Bericht ___. (schreiben)",
+       "answers": [
+        "geschrieben"
+       ],
+       "en": "I wrote the report.",
+       "why": "Irregular: ge- + changed stem + -en.",
+       "id": "a1-u8-l1-d1"
+      },
+      {
+       "kind": "gap",
+       "q": "Wir haben Pizza ___. (bestellen)",
+       "answers": [
+        "bestellt"
+       ],
+       "en": "We ordered pizza.",
+       "why": "Verbs starting with be- have no ge-: bestellt.",
+       "id": "a1-u8-l1-d2"
+      },
+      {
+       "kind": "gap",
+       "q": "Er hat lange ___. (arbeiten)",
+       "answers": [
+        "gearbeitet"
+       ],
+       "en": "He worked for a long time.",
+       "why": "Regular: ge- + stem + -(e)t.",
+       "id": "a1-u8-l1-d3"
+      },
+      {
+       "kind": "gap",
+       "q": "Hast du mit Anna ___? (telefonieren)",
+       "answers": [
+        "telefoniert"
+       ],
+       "en": "Did you talk to Anna on the phone?",
+       "why": "-ieren verbs have no ge-.",
+       "id": "a1-u8-l1-d4"
+      },
+      {
+       "kind": "gap",
+       "q": "Ich habe am Wochenende ___. (einkaufen)",
+       "answers": [
+        "eingekauft"
+       ],
+       "en": "I went shopping at the weekend.",
+       "why": "Separable: prefix + ge + stem: ein-ge-kauft.",
+       "id": "a1-u8-l1-d5"
+      },
+      {
+       "kind": "gap",
+       "q": "Was ___ du gestern gemacht? (haben)",
+       "answers": [
+        "hast"
+       ],
+       "en": "What did you do yesterday?",
+       "why": "Perfekt = haben/sein in position 2 + participle at the end.",
+       "id": "a1-u8-l1-d6"
+      },
+      {
+       "kind": "spot",
+       "wrong": "Ich habe den Termin vergesst.",
+       "answer": "Ich habe den Termin vergessen.",
+       "why": "vergessen is irregular and has no ge-: vergessen.",
+       "id": "a1-u8-l1-d7"
+      },
+      {
+       "kind": "order",
+       "answer": "Ich habe gestern viel gearbeitet.",
+       "en": "I worked a lot yesterday.",
+       "why": "haben in position 2, participle at the end.",
+       "alts": [
+        "Gestern habe ich viel gearbeitet."
+       ],
+       "id": "a1-u8-l1-d8"
+      }
+     ]
+    },
+    {
+     "id": "a1-u8-l2",
+     "title": "Perfekt with \"sein\"",
+     "grammar": "g-perfekt-sein",
+     "source": "Aber Hallo! A1: 8.1 · Aber Hallo! B1: Das Perfekt · Wortschatz & Grammatik A1: I6 (p. 75)",
+     "words": [
+      {
+       "type": "verb",
+       "de": "gehen",
+       "en": "to go (on foot) / to walk",
+       "present3": "geht",
+       "perfekt": "ist gegangen",
+       "separable": false,
+       "irregular": true,
+       "exDe": "Ich bin nach Hause gegangen.",
+       "exEn": "I went home.",
+       "id": "w-gehen-to-go-on-foot"
+      },
+      {
+       "type": "verb",
+       "de": "bleiben",
+       "en": "to stay",
+       "present3": "bleibt",
+       "perfekt": "ist geblieben",
+       "separable": false,
+       "irregular": true,
+       "exDe": "Ich bin zu Hause geblieben.",
+       "exEn": "I stayed at home.",
+       "id": "w-bleiben-to-stay"
+      },
+      {
+       "type": "verb",
+       "de": "fliegen",
+       "en": "to fly",
+       "present3": "fliegt",
+       "perfekt": "ist geflogen",
+       "separable": false,
+       "irregular": true,
+       "exDe": "Wir sind nach Rom geflogen.",
+       "exEn": "We flew to Rome.",
+       "id": "w-fliegen-to-fly"
+      },
+      {
+       "type": "verb",
+       "de": "laufen",
+       "en": "to run",
+       "present3": "läuft",
+       "perfekt": "ist gelaufen",
+       "separable": false,
+       "irregular": true,
+       "exDe": "Ich bin 5 Kilometer gelaufen.",
+       "exEn": "I ran 5 kilometres.",
+       "id": "w-laufen-to-run"
+      },
+      {
+       "type": "verb",
+       "de": "reisen",
+       "en": "to travel",
+       "present3": "reist",
+       "perfekt": "ist gereist",
+       "separable": false,
+       "irregular": false,
+       "exDe": "Wir sind viel gereist.",
+       "exEn": "We travelled a lot.",
+       "id": "w-reisen-to-travel"
+      },
+      {
+       "type": "verb",
+       "de": "passieren",
+       "en": "to happen",
+       "present3": "passiert",
+       "perfekt": "ist passiert",
+       "separable": false,
+       "irregular": false,
+       "exDe": "Was ist passiert?",
+       "exEn": "What happened?",
+       "id": "w-passieren-to-happen"
+      },
+      {
+       "type": "verb",
+       "de": "werden",
+       "en": "to become",
+       "present3": "wird",
+       "perfekt": "ist geworden",
+       "separable": false,
+       "irregular": true,
+       "exDe": "Er ist Chef geworden.",
+       "exEn": "He became the boss.",
+       "id": "w-werden-to-become"
+      },
+      {
+       "type": "verb",
+       "de": "umziehen",
+       "en": "to move (house)",
+       "present3": "zieht um",
+       "perfekt": "ist umgezogen",
+       "separable": true,
+       "irregular": true,
+       "exDe": "Ich bin nach Dortmund umgezogen.",
+       "exEn": "I moved to Dortmund.",
+       "id": "w-umziehen-to-move-house"
+      },
+      {
+       "type": "verb",
+       "de": "einschlafen",
+       "en": "to fall asleep",
+       "present3": "schläft ein",
+       "perfekt": "ist eingeschlafen",
+       "separable": true,
+       "irregular": true,
+       "exDe": "Ich bin sofort eingeschlafen.",
+       "exEn": "I fell asleep immediately.",
+       "id": "w-einschlafen-to-fall-asleep"
+      },
+      {
+       "type": "verb",
+       "de": "schwimmen",
+       "en": "to swim",
+       "present3": "schwimmt",
+       "perfekt": "ist geschwommen",
+       "separable": false,
+       "irregular": true,
+       "exDe": "Wir sind im See geschwommen.",
+       "exEn": "We swam in the lake.",
+       "id": "w-schwimmen-to-swim"
+      },
+      {
+       "type": "noun",
+       "article": "das",
+       "de": "das Wochenende",
+       "noun": "Wochenende",
+       "plural": "die Wochenenden",
+       "en": "weekend",
+       "exDe": "Was hast du am Wochenende gemacht?",
+       "exEn": "What did you do at the weekend?",
+       "id": "w-das-wochenende-weekend"
+      }
+     ],
+     "drills": [
+      {
+       "kind": "gap",
+       "q": "Ich ___ nach Hause gegangen.",
+       "answers": [
+        "bin"
+       ],
+       "en": "I went home.",
+       "why": "Movement from A to B → sein.",
+       "id": "a1-u8-l2-d1"
+      },
+      {
+       "kind": "gap",
+       "q": "Wir ___ zu Hause geblieben.",
+       "answers": [
+        "sind"
+       ],
+       "en": "We stayed at home.",
+       "why": "bleiben and sein always use sein.",
+       "id": "a1-u8-l2-d2"
+      },
+      {
+       "kind": "gap",
+       "q": "Was ___ passiert?",
+       "answers": [
+        "ist"
+       ],
+       "en": "What happened?",
+       "why": "passieren → sein.",
+       "id": "a1-u8-l2-d3"
+      },
+      {
+       "kind": "gap",
+       "q": "Gestern ___ ich lange geschlafen.",
+       "answers": [
+        "habe"
+       ],
+       "en": "Yesterday I slept for a long time.",
+       "why": "schlafen: no movement, no change → haben.",
+       "id": "a1-u8-l2-d4"
+      },
+      {
+       "kind": "gap",
+       "q": "Er ist nach Berlin ___. (fliegen)",
+       "answers": [
+        "geflogen"
+       ],
+       "en": "He flew to Berlin.",
+       "why": "fliegen → geflogen.",
+       "id": "a1-u8-l2-d5"
+      },
+      {
+       "kind": "gap",
+       "q": "Ich bin nach Dortmund ___. (umziehen)",
+       "answers": [
+        "umgezogen"
+       ],
+       "en": "I moved to Dortmund.",
+       "why": "Separable: um-ge-zogen.",
+       "id": "a1-u8-l2-d6"
+      },
+      {
+       "kind": "spot",
+       "wrong": "Ich habe nach Köln gefahren.",
+       "answer": "Ich bin nach Köln gefahren.",
+       "why": "fahren (movement to a place) → sein.",
+       "id": "a1-u8-l2-d7"
+      },
+      {
+       "kind": "mc",
+       "q": "Perfekt of \"aufstehen\"",
+       "answer": "ich bin aufgestanden",
+       "options": [
+        "ich habe aufgestanden",
+        "ich bin aufgesteht"
+       ],
+       "why": "Change of state (lying → standing) → sein; irregular participle: aufgestanden.",
+       "id": "a1-u8-l2-d8"
+      }
+     ]
+    },
+    {
+     "id": "a1-u8-l3",
+     "title": "Prepositions with accusative",
+     "grammar": "g-prep-acc",
+     "source": "Your notes: Präpositionen · Aber Hallo! A1: 8.3 · Wortschatz & Grammatik A1: M5 (p. 93)",
+     "words": [
+      {
+       "type": "preposition",
+       "de": "durch",
+       "en": "through",
+       "exDe": "Wir gehen durch den Park.",
+       "exEn": "We walk through the park.",
+       "case": "Akkusativ",
+       "id": "w-durch-through"
+      },
+      {
+       "type": "preposition",
+       "de": "für",
+       "en": "for",
+       "exDe": "Das ist für dich.",
+       "exEn": "That's for you.",
+       "case": "Akkusativ",
+       "id": "w-fur-for"
+      },
+      {
+       "type": "preposition",
+       "de": "gegen",
+       "en": "against / around (time)",
+       "exDe": "Ich komme gegen 10 Uhr.",
+       "exEn": "I'll come around 10.",
+       "case": "Akkusativ",
+       "id": "w-gegen-against"
+      },
+      {
+       "type": "preposition",
+       "de": "ohne",
+       "en": "without",
+       "exDe": "Ich trinke Kaffee ohne Zucker.",
+       "exEn": "I drink coffee without sugar.",
+       "case": "Akkusativ",
+       "id": "w-ohne-without"
+      },
+      {
+       "type": "preposition",
+       "de": "um",
+       "en": "at (clock time) / around",
+       "exDe": "Die Besprechung beginnt um 9 Uhr.",
+       "exEn": "The meeting starts at 9.",
+       "case": "Akkusativ",
+       "id": "w-um-at-clock-time"
+      },
+      {
+       "type": "preposition",
+       "de": "entlang",
+       "en": "along (after the noun)",
+       "exDe": "Gehen Sie die Straße entlang.",
+       "exEn": "Go along the street.",
+       "case": "Akkusativ",
+       "id": "w-entlang-along-after-the"
+      },
+      {
+       "type": "noun",
+       "article": "der",
+       "de": "der Park",
+       "noun": "Park",
+       "plural": "die Parks",
+       "en": "park",
+       "exDe": "Der Park ist groß.",
+       "exEn": "The park is big.",
+       "id": "w-der-park-park"
+      },
+      {
+       "type": "noun",
+       "article": "der",
+       "de": "der Zucker",
+       "noun": "Zucker",
+       "plural": "",
+       "en": "sugar",
+       "exDe": "Ohne Zucker, bitte.",
+       "exEn": "Without sugar, please.",
+       "id": "w-der-zucker-sugar"
+      },
+      {
+       "type": "noun",
+       "article": "das",
+       "de": "das Geschenk",
+       "noun": "Geschenk",
+       "plural": "die Geschenke",
+       "en": "present / gift",
+       "exDe": "Das Geschenk ist für dich.",
+       "exEn": "The present is for you.",
+       "id": "w-das-geschenk-present"
+      },
+      {
+       "type": "noun",
+       "article": "die",
+       "de": "die Arbeit",
+       "noun": "Arbeit",
+       "plural": "die Arbeiten",
+       "en": "work",
+       "exDe": "Die Arbeit macht Spaß.",
+       "exEn": "I enjoy the work.",
+       "id": "w-die-arbeit-work"
+      }
+     ],
+     "drills": [
+      {
+       "kind": "gap",
+       "q": "Das Geschenk ist für ___ Chef. (the)",
+       "answers": [
+        "den"
+       ],
+       "en": "The present is for the boss.",
+       "why": "für + accusative: der → den.",
+       "id": "a1-u8-l3-d1"
+      },
+      {
+       "kind": "gap",
+       "q": "Ich gehe nie ohne ___ Handy aus dem Haus. (my)",
+       "answers": [
+        "mein"
+       ],
+       "en": "I never leave the house without my phone.",
+       "why": "ohne + accusative: das Handy → mein (neuter doesn't change).",
+       "id": "a1-u8-l3-d2"
+      },
+      {
+       "kind": "gap",
+       "q": "Wir gehen durch ___ Stadt. (the)",
+       "answers": [
+        "die"
+       ],
+       "en": "We walk through the town.",
+       "why": "durch + accusative: die Stadt (feminine doesn't change).",
+       "id": "a1-u8-l3-d3"
+      },
+      {
+       "kind": "gap",
+       "q": "Ich bin ___ den Vorschlag. (against)",
+       "answers": [
+        "gegen"
+       ],
+       "en": "I'm against the proposal.",
+       "why": "gegen = against.",
+       "id": "a1-u8-l3-d4"
+      },
+      {
+       "kind": "gap",
+       "q": "Die Besprechung ist ___ 14 Uhr. (at)",
+       "answers": [
+        "um"
+       ],
+       "en": "The meeting is at 2 pm.",
+       "why": "Clock time → um.",
+       "id": "a1-u8-l3-d5"
+      },
+      {
+       "kind": "gap",
+       "q": "Danke ___ die Hilfe! (for)",
+       "answers": [
+        "für"
+       ],
+       "en": "Thanks for the help!",
+       "why": "danke für + accusative.",
+       "id": "a1-u8-l3-d6"
+      },
+      {
+       "kind": "spot",
+       "wrong": "Das ist für dir.",
+       "answer": "Das ist für dich.",
+       "why": "für + accusative: dich (dir is dative).",
+       "id": "a1-u8-l3-d7"
+      },
+      {
+       "kind": "mc",
+       "q": "Which group always takes the accusative?",
+       "answer": "durch, für, gegen, ohne, um",
+       "options": [
+        "aus, bei, mit, nach, von",
+        "in, an, auf, unter, über"
+       ],
+       "why": "Memory trick \"DOGFU\": durch, ohne, gegen, für, um.",
+       "id": "a1-u8-l3-d8"
+      }
+     ]
+    },
+    {
+     "id": "a1-u8-l4",
+     "title": "Connecting sentences",
+     "grammar": "g-conjunctions",
+     "source": "Aber Hallo! A1: 8.2 · Wortschatz & Grammatik A1: P1–P2 (pp. 101–102)",
+     "words": [
+      {
+       "type": "conjunction",
+       "de": "und",
+       "en": "and",
+       "exDe": "Ich arbeite und lerne Deutsch.",
+       "exEn": "I work and learn German.",
+       "id": "w-und-and"
+      },
+      {
+       "type": "conjunction",
+       "de": "aber",
+       "en": "but",
+       "exDe": "Die Wohnung ist schön, aber teuer.",
+       "exEn": "The flat is nice but expensive.",
+       "id": "w-aber-but"
+      },
+      {
+       "type": "conjunction",
+       "de": "oder",
+       "en": "or",
+       "exDe": "Kaffee oder Tee?",
+       "exEn": "Coffee or tea?",
+       "id": "w-oder-or"
+      },
+      {
+       "type": "conjunction",
+       "de": "denn",
+       "en": "because (verb in position 2)",
+       "exDe": "Ich bleibe zu Hause, denn ich bin krank.",
+       "exEn": "I'm staying at home because I'm ill.",
+       "id": "w-denn-because-verb-in"
+      },
+      {
+       "type": "conjunction",
+       "de": "sondern",
+       "en": "but rather (after a negative)",
+       "exDe": "Ich komme nicht aus Spanien, sondern aus Italien.",
+       "exEn": "I'm not from Spain but from Italy.",
+       "id": "w-sondern-but-rather-afte"
+      },
+      {
+       "type": "adverb",
+       "de": "auch",
+       "en": "also / too",
+       "exDe": "Ich lerne auch Deutsch.",
+       "exEn": "I'm learning German too.",
+       "id": "w-auch-also"
+      },
+      {
+       "type": "adverb",
+       "de": "nur",
+       "en": "only",
+       "exDe": "Ich habe nur zehn Minuten.",
+       "exEn": "I only have ten minutes.",
+       "id": "w-nur-only"
+      },
+      {
+       "type": "adverb",
+       "de": "noch",
+       "en": "still / yet",
+       "exDe": "Bist du noch im Büro?",
+       "exEn": "Are you still in the office?",
+       "id": "w-noch-still"
+      },
+      {
+       "type": "adverb",
+       "de": "schon",
+       "en": "already",
+       "exDe": "Ich habe schon gegessen.",
+       "exEn": "I've already eaten.",
+       "id": "w-schon-already"
+      },
+      {
+       "type": "adverb",
+       "de": "leider",
+       "en": "unfortunately",
+       "exDe": "Leider habe ich keine Zeit.",
+       "exEn": "Unfortunately I don't have time.",
+       "id": "w-leider-unfortunately"
+      }
+     ],
+     "drills": [
+      {
+       "kind": "gap",
+       "q": "Ich bleibe zu Hause, ___ ich bin krank.",
+       "answers": [
+        "denn"
+       ],
+       "en": "I'm staying at home because I'm ill.",
+       "why": "denn gives a reason; normal word order follows.",
+       "id": "a1-u8-l4-d1"
+      },
+      {
+       "kind": "gap",
+       "q": "Das ist nicht mein Handy, ___ dein Handy.",
+       "answers": [
+        "sondern"
+       ],
+       "en": "That isn't my phone but yours.",
+       "why": "After a negative, \"sondern\" corrects: not X but Y.",
+       "id": "a1-u8-l4-d2"
+      },
+      {
+       "kind": "gap",
+       "q": "Ich möchte kommen, ___ ich habe keine Zeit.",
+       "answers": [
+        "aber"
+       ],
+       "en": "I'd like to come, but I have no time.",
+       "why": "aber = contrast.",
+       "id": "a1-u8-l4-d3"
+      },
+      {
+       "kind": "gap",
+       "q": "Leider ___ ich keine Zeit. (haben)",
+       "answers": [
+        "habe"
+       ],
+       "en": "Unfortunately I don't have time.",
+       "why": "Adverb first → verb in position 2, subject after it.",
+       "id": "a1-u8-l4-d4"
+      },
+      {
+       "kind": "order",
+       "answer": "Ich lerne Deutsch, denn ich wohne in Deutschland.",
+       "en": "I'm learning German because I live in Germany.",
+       "why": "After und / aber / oder / denn / sondern the word order does not change.",
+       "alts": [],
+       "id": "a1-u8-l4-d5"
+      },
+      {
+       "kind": "spot",
+       "wrong": "Ich bleibe zu Hause, denn bin ich krank.",
+       "answer": "Ich bleibe zu Hause, denn ich bin krank.",
+       "why": "denn does not change the word order: denn ich bin …",
+       "id": "a1-u8-l4-d6"
+      },
+      {
+       "kind": "mc",
+       "q": "\"aber, denn, und, sondern, oder\" stand at …",
+       "answer": "position 0 (word order unchanged)",
+       "options": [
+        "position 1 (verb comes next)",
+        "the end (verb goes to the end)"
+       ],
+       "why": "These five conjunctions don't count as a position (ADUSO).",
+       "id": "a1-u8-l4-d7"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a1-u9",
+   "title": "Where things are",
+   "goal": "Say where things are and where you put them (A1 → A2 bridge)",
+   "lessons": [
+    {
+     "id": "a1-u9-l1",
+     "title": "Two-way prepositions",
+     "grammar": "g-prep-two-way",
+     "source": "Your notes: Wechselpräpositionen · Aber Hallo! A2: 5.2 · Wortschatz & Grammatik A2: Q3 (p. 105)",
+     "words": [
+      {
+       "type": "preposition",
+       "de": "in",
+       "en": "in / into",
+       "exDe": "Ich bin im Büro.",
+       "exEn": "I'm in the office.",
+       "case": "Akkusativ (wohin?) / Dativ (wo?)",
+       "id": "w-in-in"
+      },
+      {
+       "type": "preposition",
+       "de": "an",
+       "en": "at / on (vertical surface)",
+       "exDe": "Das Bild hängt an der Wand.",
+       "exEn": "The picture hangs on the wall.",
+       "case": "Akkusativ (wohin?) / Dativ (wo?)",
+       "id": "w-an-at"
+      },
+      {
+       "type": "preposition",
+       "de": "auf",
+       "en": "on / onto (horizontal surface)",
+       "exDe": "Der Laptop liegt auf dem Tisch.",
+       "exEn": "The laptop is on the table.",
+       "case": "Akkusativ (wohin?) / Dativ (wo?)",
+       "id": "w-auf-on"
+      },
+      {
+       "type": "preposition",
+       "de": "unter",
+       "en": "under",
+       "exDe": "Die Tasche ist unter dem Stuhl.",
+       "exEn": "The bag is under the chair.",
+       "case": "Akkusativ (wohin?) / Dativ (wo?)",
+       "id": "w-unter-under"
+      },
+      {
+       "type": "preposition",
+       "de": "über",
+       "en": "over / above",
+       "exDe": "Die Lampe hängt über dem Tisch.",
+       "exEn": "The lamp hangs above the table.",
+       "case": "Akkusativ (wohin?) / Dativ (wo?)",
+       "id": "w-uber-over"
+      },
+      {
+       "type": "preposition",
+       "de": "vor",
+       "en": "in front of / before",
+       "exDe": "Ich warte vor dem Büro.",
+       "exEn": "I'm waiting in front of the office.",
+       "case": "Akkusativ (wohin?) / Dativ (wo?)",
+       "id": "w-vor-in-front-of"
+      },
+      {
+       "type": "preposition",
+       "de": "hinter",
+       "en": "behind",
+       "exDe": "Der Garten ist hinter dem Haus.",
+       "exEn": "The garden is behind the house.",
+       "case": "Akkusativ (wohin?) / Dativ (wo?)",
+       "id": "w-hinter-behind"
+      },
+      {
+       "type": "preposition",
+       "de": "neben",
+       "en": "next to / beside",
+       "exDe": "Die Bank ist neben der Post.",
+       "exEn": "The bank is next to the post office.",
+       "case": "Akkusativ (wohin?) / Dativ (wo?)",
+       "id": "w-neben-next-to"
+      },
+      {
+       "type": "preposition",
+       "de": "zwischen",
+       "en": "between",
+       "exDe": "Der Drucker steht zwischen den Schränken.",
+       "exEn": "The printer is between the cupboards.",
+       "case": "Akkusativ (wohin?) / Dativ (wo?)",
+       "id": "w-zwischen-between"
+      },
+      {
+       "type": "noun",
+       "article": "die",
+       "de": "die Wand",
+       "noun": "Wand",
+       "plural": "die Wände",
+       "en": "wall",
+       "exDe": "Die Wand ist weiß.",
+       "exEn": "The wall is white.",
+       "id": "w-die-wand-wall"
+      },
+      {
+       "type": "noun",
+       "article": "das",
+       "de": "das Büro",
+       "noun": "Büro",
+       "plural": "die Büros",
+       "en": "office",
+       "exDe": "Das Büro ist im 3. Stock.",
+       "exEn": "The office is on the 3rd floor.",
+       "id": "w-das-buro-office"
+      }
+     ],
+     "drills": [
+      {
+       "kind": "gap",
+       "q": "Ich gehe ___ Büro. (in + the)",
+       "answers": [
+        "ins"
+       ],
+       "en": "I'm going into the office.",
+       "why": "Direction (wohin?) → accusative: in das = ins.",
+       "id": "a1-u9-l1-d1"
+      },
+      {
+       "kind": "gap",
+       "q": "Ich bin ___ Büro. (in + the)",
+       "answers": [
+        "im"
+       ],
+       "en": "I'm in the office.",
+       "why": "Location (wo?) → dative: in dem = im.",
+       "id": "a1-u9-l1-d2"
+      },
+      {
+       "kind": "gap",
+       "q": "Ich lege das Handy auf ___ Tisch. (the)",
+       "answers": [
+        "den"
+       ],
+       "en": "I put the phone on the table.",
+       "why": "Movement (wohin?) → accusative: den Tisch.",
+       "id": "a1-u9-l1-d3"
+      },
+      {
+       "kind": "gap",
+       "q": "Das Handy liegt auf ___ Tisch. (the)",
+       "answers": [
+        "dem"
+       ],
+       "en": "The phone is on the table.",
+       "why": "Location (wo?) → dative: dem Tisch.",
+       "id": "a1-u9-l1-d4"
+      },
+      {
+       "kind": "gap",
+       "q": "Ich hänge das Bild an ___ Wand. (the)",
+       "answers": [
+        "die"
+       ],
+       "en": "I hang the picture on the wall.",
+       "why": "wohin? → accusative: die Wand.",
+       "id": "a1-u9-l1-d5"
+      },
+      {
+       "kind": "gap",
+       "q": "Das Bild hängt an ___ Wand. (the)",
+       "answers": [
+        "der"
+       ],
+       "en": "The picture hangs on the wall.",
+       "why": "wo? → dative: der Wand.",
+       "id": "a1-u9-l1-d6"
+      },
+      {
+       "kind": "mc",
+       "q": "\"am Montag\" – which case?",
+       "answer": "Dativ",
+       "options": [
+        "Akkusativ",
+        "Nominativ"
+       ],
+       "why": "Time expressions with two-way prepositions take the dative: am Montag, im Winter.",
+       "id": "a1-u9-l1-d7"
+      },
+      {
+       "kind": "spot",
+       "wrong": "Ich gehe in dem Park.",
+       "answer": "Ich gehe in den Park.",
+       "why": "Movement into → accusative: in den Park.",
+       "id": "a1-u9-l1-d8"
+      }
+     ]
+    },
+    {
+     "id": "a1-u9-l2",
+     "title": "Put and be: liegen / legen …",
+     "grammar": "g-position-verbs",
+     "source": "Aber Hallo! A2: 5.3 (Ähnliche Verben) · Your notes: most important verbs",
+     "words": [
+      {
+       "type": "verb",
+       "de": "liegen",
+       "en": "to lie (be lying)",
+       "present3": "liegt",
+       "perfekt": "hat gelegen",
+       "separable": false,
+       "irregular": true,
+       "exDe": "Das Buch liegt auf dem Tisch.",
+       "exEn": "The book is lying on the table.",
+       "id": "w-liegen-to-lie-be-lying"
+      },
+      {
+       "type": "verb",
+       "de": "legen",
+       "en": "to lay / to put (flat)",
+       "present3": "legt",
+       "perfekt": "hat gelegt",
+       "separable": false,
+       "irregular": false,
+       "exDe": "Ich lege das Buch auf den Tisch.",
+       "exEn": "I put the book on the table.",
+       "id": "w-legen-to-lay"
+      },
+      {
+       "type": "verb",
+       "de": "stehen",
+       "en": "to stand (be standing)",
+       "present3": "steht",
+       "perfekt": "hat gestanden",
+       "separable": false,
+       "irregular": true,
+       "exDe": "Die Flasche steht im Kühlschrank.",
+       "exEn": "The bottle is in the fridge.",
+       "id": "w-stehen-to-stand-be-sta"
+      },
+      {
+       "type": "verb",
+       "de": "stellen",
+       "en": "to put (upright) / to place",
+       "present3": "stellt",
+       "perfekt": "hat gestellt",
+       "separable": false,
+       "irregular": false,
+       "exDe": "Ich stelle die Flasche in den Kühlschrank.",
+       "exEn": "I put the bottle in the fridge.",
+       "id": "w-stellen-to-put-upright"
+      },
+      {
+       "type": "verb",
+       "de": "sitzen",
+       "en": "to sit (be sitting)",
+       "present3": "sitzt",
+       "perfekt": "hat gesessen",
+       "separable": false,
+       "irregular": true,
+       "exDe": "Er sitzt am Schreibtisch.",
+       "exEn": "He's sitting at the desk.",
+       "id": "w-sitzen-to-sit-be-sitti"
+      },
+      {
+       "type": "verb",
+       "de": "setzen",
+       "en": "to sit down (sich setzen) / to seat",
+       "present3": "setzt",
+       "perfekt": "hat gesetzt",
+       "separable": false,
+       "irregular": false,
+       "exDe": "Setz dich bitte!",
+       "exEn": "Please sit down!",
+       "id": "w-setzen-to-sit-down-sic"
+      },
+      {
+       "type": "verb",
+       "de": "hängen",
+       "en": "to hang (something up)",
+       "present3": "hängt",
+       "perfekt": "hat gehängt",
+       "separable": false,
+       "irregular": false,
+       "exDe": "Ich hänge die Jacke an die Tür.",
+       "exEn": "I hang the jacket on the door.",
+       "id": "w-hangen-to-hang-somethi"
+      },
+      {
+       "type": "noun",
+       "article": "die",
+       "de": "die Flasche",
+       "noun": "Flasche",
+       "plural": "die Flaschen",
+       "en": "bottle",
+       "exDe": "Die Flasche ist leer.",
+       "exEn": "The bottle is empty.",
+       "id": "w-die-flasche-bottle"
+      },
+      {
+       "type": "noun",
+       "article": "die",
+       "de": "die Jacke",
+       "noun": "Jacke",
+       "plural": "die Jacken",
+       "en": "jacket",
+       "exDe": "Wo ist meine Jacke?",
+       "exEn": "Where's my jacket?",
+       "id": "w-die-jacke-jacket"
+      },
+      {
+       "type": "noun",
+       "article": "das",
+       "de": "das Regal",
+       "noun": "Regal",
+       "plural": "die Regale",
+       "en": "shelf",
+       "exDe": "Die Ordner stehen im Regal.",
+       "exEn": "The folders are on the shelf.",
+       "id": "w-das-regal-shelf"
+      },
+      {
+       "type": "noun",
+       "article": "der",
+       "de": "der Ordner",
+       "noun": "Ordner",
+       "plural": "die Ordner",
+       "en": "folder / binder",
+       "exDe": "Der Ordner ist voll.",
+       "exEn": "The folder is full.",
+       "id": "w-der-ordner-folder"
+      }
+     ],
+     "drills": [
+      {
+       "kind": "gap",
+       "q": "Das Buch ___ auf dem Tisch. (to lie)",
+       "answers": [
+        "liegt"
+       ],
+       "en": "The book is lying on the table.",
+       "why": "Position (wo?) → liegen + dative.",
+       "id": "a1-u9-l2-d1"
+      },
+      {
+       "kind": "gap",
+       "q": "Ich ___ das Buch auf den Tisch. (to put flat)",
+       "answers": [
+        "lege"
+       ],
+       "en": "I put the book on the table.",
+       "why": "Action (wohin?) → legen + accusative.",
+       "id": "a1-u9-l2-d2"
+      },
+      {
+       "kind": "gap",
+       "q": "Ich ___ die Flasche in den Kühlschrank. (to put upright)",
+       "answers": [
+        "stelle"
+       ],
+       "en": "I put the bottle in the fridge.",
+       "why": "stellen + accusative.",
+       "id": "a1-u9-l2-d3"
+      },
+      {
+       "kind": "gap",
+       "q": "Die Ordner ___ im Regal. (to stand)",
+       "answers": [
+        "stehen"
+       ],
+       "en": "The folders are on the shelf.",
+       "why": "stehen + dative.",
+       "id": "a1-u9-l2-d4"
+      },
+      {
+       "kind": "gap",
+       "q": "Er ___ am Schreibtisch. (to sit)",
+       "answers": [
+        "sitzt"
+       ],
+       "en": "He's sitting at the desk.",
+       "why": "sitzen = position.",
+       "id": "a1-u9-l2-d5"
+      },
+      {
+       "kind": "spot",
+       "wrong": "Ich liege das Handy auf den Tisch.",
+       "answer": "Ich lege das Handy auf den Tisch.",
+       "why": "Putting something somewhere → legen (not liegen).",
+       "id": "a1-u9-l2-d6"
+      },
+      {
+       "kind": "mc",
+       "q": "Der Schlüssel ___ auf dem Tisch.",
+       "answer": "liegt",
+       "options": [
+        "legt",
+        "stellt"
+       ],
+       "why": "Position (wo?) → liegen.",
+       "id": "a1-u9-l2-d7"
+      },
+      {
+       "kind": "order",
+       "answer": "Ich stelle die Flasche auf den Tisch.",
+       "en": "I put the bottle on the table.",
+       "why": "stellen + accusative (wohin?).",
+       "alts": [
+        "Die Flasche stelle ich auf den Tisch."
+       ],
+       "id": "a1-u9-l2-d8"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

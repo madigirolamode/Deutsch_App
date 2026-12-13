@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Self-test</title>
+  <style>
+    body { font: 15px/1.5 -apple-system, sans-serif; padding: 16px; max-width: 700px; margin: auto; }
+    .pass { color: #1d7a46; } .fail { color: #c0392b; font-weight: 600; }
+    li { margin: 3px 0; }
+  </style>
+</head>
+<body>
+  <h1>Self-test</h1>
+  <p>Checks the spaced repetition, unlock logic and answer checking. Your saved progress is not touched.</p>
+  <p id="sum">Running…</p>
+  <ul id="out"></ul>
+  <script src="js/storage.js"></script>
+  <script src="js/checker.js"></script>
+  <script src="js/srs.js"></script>
+  <script src="js/content.js"></script>
+  <script src="js/exercises.js"></script>
+  <script src="js/search.js"></script>
+  <script src="js/tests.js"></script>
+</body>
+</html>
